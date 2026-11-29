@@ -1,0 +1,49 @@
+{"setores": {
+  "ecommerce": {
+    "prov": "A Black Friday cresceu só 3% em faturamento: sua margem aguenta vender mais pedidos com ticket menor?",
+    "quote": "O e-commerce faturou R$ 5,45 bilhões na sexta de Black Friday, alta de 3%, com ticket médio 5,5% menor, a R$ 519,79 (Neotrust, 28/11).",
+    "edi": [
+      "O fechamento da Neotrust confirma uma data de volume, não de valor: os pedidos subiram 10,5%, a 10,49 milhões, mas o faturamento avançou só 3%, longe dos +18,7% projetados para a sexta. Quinta e sexta somaram R$ 8,39 bilhões (+7,2%), com a véspera mais forte (+16,1%) que o dia principal.",
+      "Beleza e Perfumaria (+21,2%) e Eletrodomésticos (R$ 794,1 milhões, +6,1%) puxaram o resultado; Eletrônicos (-18,4%) e Informática (-13,9%) caíram. A noite concentrou 35,6% da receita da sexta, e a Cielo contou 13,2 milhões de transações na manhã do dia (+6,4%)."
+    ],
+    "acoes": [
+      {"ico": "🧮", "txt": "Refaça a conta de margem da Black Friday por pedido: o ticket médio caiu 5,5%."},
+      {"ico": "💄", "txt": "Reforce sortimento de beleza e eletrodomésticos na Cyber Monday e no Natal: foram as categorias que cresceram."},
+      {"ico": "🌙", "txt": "Concentre mídia e ofertas relâmpago à noite: 35,6% do faturamento da sexta saiu desse período."}
+    ]
+  },
+  "comercio": {
+    "prov": "Com Black Friday fraca em valor, seu estoque de Natal está dimensionado para famílias mais cautelosas?",
+    "quote": "O faturamento online da Black Friday subiu 3%, a R$ 5,45 bilhões, enquanto os pedidos cresceram 10,5% (Neotrust, 28/11).",
+    "edi": [
+      "A Black Friday de 27/11 confirmou o consumidor seletivo: mais compras, de menor valor, num mês em que a intenção de consumo das famílias caiu a 102,7 pontos (CNC) e a confiança do consumidor a 83,5, mínima desde agosto de 2022 (FGV). A inadimplência do crédito livre bateu recorde de 6,7% em outubro (BC).",
+      "Há alívio de custos: o dólar caiu 7,07% na semana, a R$ 5,5156, o que barateia importados para o Natal, e a Aneel manteve a bandeira verde em dezembro. O IPCA-15 de novembro ficou em 0,22%, mas a alimentação no domicílio subiu 2,02%."
+    ],
+    "acoes": [
+      {"ico": "📦", "txt": "Reduza pedidos de reposição em eletrônicos e informática, que caíram na Black Friday."},
+      {"ico": "💱", "txt": "Negocie importados do Natal com o dólar a R$ 5,52, após queda de 7% na semana."},
+      {"ico": "💳", "txt": "Segure crediário próprio a clientes novos: inadimplência do crédito livre em recorde de 6,7%."}
+    ]
+  },
+  "servicos": {
+    "prov": "Pagamentos e logística ganharam com mais pedidos e ticket menor: seu contrato de serviços cobra por volume ou por valor?",
+    "quote": "Os pedidos online da Black Friday subiram 10,5%, a 10,49 milhões, enquanto o faturamento cresceu 3% (Neotrust, 28/11).",
+    "edi": [
+      "Para logística, meios de pagamento e marketing digital, a Black Friday de 2026 gerou volume: 19 milhões de pedidos em quinta e sexta (+18,7%) e 13,2 milhões de transações na Cielo só na manhã de sexta (+6,4%). O valor por pedido, porém, caiu 5,5%, o que pressiona quem cobra comissão sobre venda.",
+      "O mercado de trabalho segue apertado, com desemprego de 5,1% e renda real 3,5% maior em 12 meses (IBGE, 27/11), e a inadimplência do crédito livre em 6,7% (BC). A transição na Fazenda começa na semana de 30/11, com o almoço da Febraban."
+    ],
+    "acoes": [
+      {"ico": "🚚", "txt": "Logística e pagamentos: revise tabelas para proteger margem com pedidos de menor valor."},
+      {"ico": "👥", "txt": "Planeje equipes do Natal cedo: desemprego em 5,1% encarece contratações temporárias."},
+      {"ico": "💳", "txt": "Aperte análise de crédito de clientes: atraso no crédito livre em recorde de 6,7%."}
+    ]
+  }
+ },
+ "panorama": {"acoes": [
+   {"ico": "🏛️", "txt": "Trabuco confirmado e defendido por Lula; transição na Fazenda começa na semana de 30/11, com o almoço da Febraban."},
+   {"ico": "💱", "txt": "Dólar a R$ 5,5156 após cair 7,07% na semana: janela para hedge de importações, sem contar com novas quedas."},
+   {"ico": "🏦", "txt": "Selic em 13,75% e crédito livre com inadimplência recorde de 6,7%: mantenha crédito a clientes seletivo."},
+   {"ico": "🛍️", "txt": "Black Friday online subiu só 3%, a R$ 5,45 bi, com ticket 5,5% menor: planeje o Natal com consumidor cauteloso."},
+   {"ico": "📈", "txt": "IGP-M de 1,24% em novembro, 6,26% em 12 meses: prepare-se para reajustes de aluguel e contratos."}
+ ]}
+}

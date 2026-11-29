@@ -766,6 +766,76 @@
           "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/dolar-cai-na-semana-e-derruba-precos-da-soja-no-brasil/"
         }
       ]
+    },
+    {
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ],
+      "titulo": "E-commerce fatura R$ 5,45 bi na Black Friday, alta de só 3%; ticket médio cai 5,5%",
+      "texto": "Neotrust (28/11): pedidos sobem 10,5%, a 10,49 milhões; ticket médio cai a R$ 519,79; quinta e sexta somam R$ 8,39 bi (+7,2%). Projeção para a sexta era de +18,7%.",
+      "palavra": "BlackFriday",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/"
+        },
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/"
+        },
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/11/28/1032358-vendas-online-na-black-friday-crescem-3-e-movimentam-r-545-bilhoes-aponta-neotrust"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Lula defende Trabuco em live; almoço da Febraban deve abrir a transição na Fazenda",
+      "texto": "Em 28/11, Lula disse que Trabuco terá a missão de recuperar a indústria e levar o comércio exterior a US$ 1 trilhão; Durigan e Galípolo devem dividir com ele o almoço anual da Febraban.",
+      "palavra": "Trabuco",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://otempo.com.br/politica/governo/2026/11/28/lula-banca-trabuco-na-fazenda-e-promete-brasil-vai-crescer-definitivamente"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/economia/almoco-da-febraban-deve-marcar-transicao-na-fazenda/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "construcao"
+      ],
+      "titulo": "CBIC, Secovi-SP e Abrainc pedem adiar em um ano a reforma tributária no setor imobiliário",
+      "texto": "Brasil 247/Estadão (28/11): entidades citam alíquotas indefinidas e custo da nota fiscal mensal em vendas parceladas; Fazenda mantém o cronograma, com CBS a partir de 2027.",
+      "palavra": "tributária",
+      "fontes": [
+        {
+          "nome": "Brasil 247",
+          "url": "https://brasil247.com/economia/setor-imobiliario-pressiona-por-adiamento-da-reforma-tributaria-para-2028"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Boi gordo sobe 0,38%, a R$ 398,20, e acumula 2,13% em novembro",
+      "texto": "Cepea, fechamento de 27/11 (Universo da Notícia, 28/11): suíno vivo no PR a R$ 4,28/kg, queda de 26,21% no mês; milho em Campinas a R$ 67,98 a saca.",
+      "palavra": "boi",
+      "fontes": [
+        {
+          "nome": "Universo da Notícia",
+          "url": "https://www.universodanoticia.com.br/noticia/mercado-financeiro-e-agropecuario-sabado-28-de-novembro-de-2026"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -842,7 +912,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 28/11/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 29/11/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -955,7 +1025,7 @@
       "acoes": [
         {
           "ico": "🏛️",
-          "txt": "Trabuco confirmado na Fazenda e superávit de R$ 52,3 bi em outubro: o risco fiscal percebido caiu nesta semana."
+          "txt": "Trabuco confirmado e defendido por Lula; transição na Fazenda começa na semana de 30/11, com o almoço da Febraban."
         },
         {
           "ico": "💱",
@@ -966,8 +1036,8 @@
           "txt": "Selic em 13,75% e crédito livre com inadimplência recorde de 6,7%: mantenha crédito a clientes seletivo."
         },
         {
-          "ico": "👥",
-          "txt": "Desemprego de 5,1% e renda real +3,5%: consumo tem suporte, mas a mão de obra fica mais cara."
+          "ico": "🛍️",
+          "txt": "Black Friday online subiu só 3%, a R$ 5,45 bi, com ticket 5,5% menor: planeje o Natal com consumidor cauteloso."
         },
         {
           "ico": "📈",
@@ -999,46 +1069,46 @@
         ]
       },
       "comercio": {
-        "prov": "Seu estoque pós-Black Friday está ajustado a famílias que cortam a intenção de consumo?",
-        "quote": "A intenção de consumo das famílias caiu 0,9% em novembro, a 102,7 pontos, quarta queda seguida (CNC, 25/11).",
+        "prov": "Com Black Friday fraca em valor, seu estoque de Natal está dimensionado para famílias mais cautelosas?",
+        "quote": "O faturamento online da Black Friday subiu 3%, a R$ 5,45 bilhões, enquanto os pedidos cresceram 10,5% (Neotrust, 28/11).",
         "edi": [
-          "A Black Friday de 27/11 chega com ICF em 102,7 e confiança do consumidor em 83,5, mínima desde agosto de 2022. O IPCA-15 de novembro subiu 0,22%, abaixo do esperado, mas a alimentação no domicílio avançou 2,02%, com tomate +38,92% e carnes +3,65%, o que aperta o orçamento de supermercado.",
-          "Na construção, cadeia de materiais e móveis, a sondagem CNI/CBIC aponta atividade a 44,2 pontos em outubro e expectativa de queda, sinal de demanda fraca para home centers. A Serasa já mostrava só 37,6% das PMEs esperando vender mais na data."
+          "A Black Friday de 27/11 confirmou o consumidor seletivo: mais compras, de menor valor, num mês em que a intenção de consumo das famílias caiu a 102,7 pontos (CNC) e a confiança do consumidor a 83,5, mínima desde agosto de 2022 (FGV). A inadimplência do crédito livre bateu recorde de 6,7% em outubro (BC).",
+          "Há alívio de custos: o dólar caiu 7,07% na semana, a R$ 5,5156, o que barateia importados para o Natal, e a Aneel manteve a bandeira verde em dezembro. O IPCA-15 de novembro ficou em 0,22%, mas a alimentação no domicílio subiu 2,02%."
         ],
         "acoes": [
           {
-            "ico": "🛒",
-            "txt": "Após a Black Friday, reduza pedidos de reposição em itens de baixo giro: o ICF caiu pela 4ª vez."
+            "ico": "📦",
+            "txt": "Reduza pedidos de reposição em eletrônicos e informática, que caíram na Black Friday."
           },
           {
-            "ico": "🥩",
-            "txt": "Supermercados: revejam margens de hortifrúti e carnes, que puxaram a alta de 2,02% da alimentação em casa."
+            "ico": "💱",
+            "txt": "Negocie importados do Natal com o dólar a R$ 5,52, após queda de 7% na semana."
           },
           {
-            "ico": "🧱",
-            "txt": "Varejo de materiais de construção: segure estoques, pois a atividade das obras está no menor nível para outubro desde 2016."
+            "ico": "💳",
+            "txt": "Segure crediário próprio a clientes novos: inadimplência do crédito livre em recorde de 6,7%."
           }
         ]
       },
       "servicos": {
-        "prov": "Seu quadro de pessoal está preparado para um mercado de trabalho no menor desemprego da série?",
-        "quote": "O desemprego ficou em 5,1% no trimestre até outubro, igualando a mínima da série, com renda média real de R$ 3.812 (IBGE, 27/11).",
+        "prov": "Pagamentos e logística ganharam com mais pedidos e ticket menor: seu contrato de serviços cobra por volume ou por valor?",
+        "quote": "Os pedidos online da Black Friday subiram 10,5%, a 10,49 milhões, enquanto o faturamento cresceu 3% (Neotrust, 28/11).",
         "edi": [
-          "A PNAD Contínua de 27/11 mostra 103,7 milhões de ocupados e renda real 3,5% maior em 12 meses: bom para a demanda por serviços, mas contratar fica mais caro e mais difícil. A Aneel manteve a bandeira verde em dezembro, aliviando a conta de luz de bares, restaurantes e escritórios.",
-          "No financeiro, o Banco Central apontou inadimplência recorde de 6,7% no crédito livre em outubro, com juro médio de 32,9% ao ano e concessões livres 5,1% menores no mês. O dólar caiu 7,07% na semana com Trabuco na Fazenda, o que barateia viagens e serviços contratados no exterior."
+          "Para logística, meios de pagamento e marketing digital, a Black Friday de 2026 gerou volume: 19 milhões de pedidos em quinta e sexta (+18,7%) e 13,2 milhões de transações na Cielo só na manhã de sexta (+6,4%). O valor por pedido, porém, caiu 5,5%, o que pressiona quem cobra comissão sobre venda.",
+          "O mercado de trabalho segue apertado, com desemprego de 5,1% e renda real 3,5% maior em 12 meses (IBGE, 27/11), e a inadimplência do crédito livre em 6,7% (BC). A transição na Fazenda começa na semana de 30/11, com o almoço da Febraban."
         ],
         "acoes": [
           {
+            "ico": "🚚",
+            "txt": "Logística e pagamentos: revise tabelas para proteger margem com pedidos de menor valor."
+          },
+          {
             "ico": "👥",
-            "txt": "Planeje retenção e reajustes: renda real sobe 3,5% e o desemprego está em 5,1%."
+            "txt": "Planeje equipes do Natal cedo: desemprego em 5,1% encarece contratações temporárias."
           },
           {
             "ico": "💳",
-            "txt": "Aperte cobrança e cadastro de clientes: atraso no crédito livre em recorde de 6,7%."
-          },
-          {
-            "ico": "✈️",
-            "txt": "Turismo e eventos: use o dólar mais baixo para fechar pacotes e fornecedores externos de 2027."
+            "txt": "Aperte análise de crédito de clientes: atraso no crédito livre em recorde de 6,7%."
           }
         ]
       },
@@ -1087,24 +1157,24 @@
         ]
       },
       "ecommerce": {
-        "prov": "O 11.11 dobrou a Black Friday passada na Shopee: sua operação está pronta para pedidos concentrados em poucos dias?",
-        "quote": "A Shopee informou que as vendas do 11.11 mais que dobraram em relação à Black Friday de 2025.",
+        "prov": "A Black Friday cresceu só 3% em faturamento: sua margem aguenta vender mais pedidos com ticket menor?",
+        "quote": "O e-commerce faturou R$ 5,45 bilhões na sexta de Black Friday, alta de 3%, com ticket médio 5,5% menor, a R$ 519,79 (Neotrust, 28/11).",
         "edi": [
-          "O 11.11 se confirmou como data forte: a Shopee relatou recorde, com Pix em 52% dos pedidos e pedidos no cartão de crédito 121% maiores; a Neotrust projetava R$ 3,17 bilhões no dia (+21%) e R$ 13,3 bilhões na Black Friday (+20,7%).",
-          "O ganho é concentrado nas plataformas: o e-commerce como um todo caiu 0,5% em outubro pela Cielo, o online do Magalu recuou 9,8% no 3T26 e o varejo físico ficou estável em setembro (+0,2%)."
+          "O fechamento da Neotrust confirma uma data de volume, não de valor: os pedidos subiram 10,5%, a 10,49 milhões, mas o faturamento avançou só 3%, longe dos +18,7% projetados para a sexta. Quinta e sexta somaram R$ 8,39 bilhões (+7,2%), com a véspera mais forte (+16,1%) que o dia principal.",
+          "Beleza e Perfumaria (+21,2%) e Eletrodomésticos (R$ 794,1 milhões, +6,1%) puxaram o resultado; Eletrônicos (-18,4%) e Informática (-13,9%) caíram. A noite concentrou 35,6% da receita da sexta, e a Cielo contou 13,2 milhões de transações na manhã do dia (+6,4%)."
         ],
         "acoes": [
           {
-            "ico": "🗓️",
-            "txt": "Recalibre estoque e verba da Black Friday (27/11) com o resultado do 11.11."
+            "ico": "🧮",
+            "txt": "Refaça a conta de margem da Black Friday por pedido: o ticket médio caiu 5,5%."
           },
           {
-            "ico": "💳",
-            "txt": "Ofereça parcelamento no cartão: foi a modalidade que mais cresceu no 11.11."
+            "ico": "💄",
+            "txt": "Reforce sortimento de beleza e eletrodomésticos na Cyber Monday e no Natal: foram as categorias que cresceram."
           },
           {
-            "ico": "💸",
-            "txt": "Limite cupons a itens de margem alta e frete grátis a tíquete mínimo."
+            "ico": "🌙",
+            "txt": "Concentre mídia e ofertas relâmpago à noite: 35,6% do faturamento da sexta saiu desse período."
           }
         ]
       }
@@ -1183,14 +1253,16 @@
       ]
     },
     "ecommerce": {
-      "tipo": "oportunidade",
-      "status": "em_curso",
-      "texto": "Black Friday online soma R$ 5,64 bi até 15h de 27/11 (+10,8%, Neotrust), ritmo abaixo dos +20,7% projetados.",
+      "tipo": "risco",
+      "status": "materializado",
+      "texto": "Black Friday online fatura R$ 5,45 bi em 27/11, alta de só 3% (Neotrust, 28/11), ante +18,7% projetados; ticket médio cai 5,5%.",
       "fontes": [
         "NC News",
         "Mobile Time",
         "Brasil em Folhas",
-        "CNN Brasil"
+        "CNN Brasil",
+        "Times Brasil",
+        "Tribuna do Sertão"
       ]
     },
     "combustiveis": {
@@ -1254,11 +1326,19 @@
         "Metrópoles"
       ],
       "materializado": true
+    },
+    "regulacao": {
+      "tipo": "risco",
+      "status": "monitorar",
+      "texto": "CBIC, Secovi-SP e Abrainc pedem adiar em um ano a reforma no imobiliário (28/11); Fazenda mantém CBS em 2027.",
+      "fontes": [
+        "Brasil 247"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 28/11/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 29/11/2026",
     "ipca": "0,14%|Mês · acum. ano 4,10% · 12m 4,63% · meta 3,0% (teto 4,5%) · IBGE out/26 · Projeç",
     "cambio": "R$ 5,54|Dólar PTAX venda · BCB · 27/11/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",

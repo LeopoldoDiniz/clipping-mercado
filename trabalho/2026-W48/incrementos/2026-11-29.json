@@ -1,0 +1,32 @@
+{
+  "clipping": [
+    {"setores": ["ecommerce", "comercio"],
+     "titulo": "E-commerce fatura R$ 5,45 bi na Black Friday, alta de só 3%; ticket médio cai 5,5%",
+     "texto": "Neotrust (28/11): pedidos sobem 10,5%, a 10,49 milhões; ticket médio cai a R$ 519,79; quinta e sexta somam R$ 8,39 bi (+7,2%). Projeção para a sexta era de +18,7%.",
+     "palavra": "BlackFriday",
+     "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/economia/money/negocios/black-friday-tem-leve-alta-no-faturamento-e-soma-r-545-bi-diz-pesquisa/"},
+                {"nome": "Times Brasil", "url": "https://timesbrasil.com.br/empresas-e-negocios/black-friday-neotrust-aponta-r-545-bilhoes-em-vendas-no-e-commerce/"},
+                {"nome": "Tribuna do Sertão", "url": "https://www.tribunadosertao.com.br/geral/2026/11/28/1032358-vendas-online-na-black-friday-crescem-3-e-movimentam-r-545-bilhoes-aponta-neotrust"}]},
+    {"setores": ["transversal", "industria"],
+     "titulo": "Lula defende Trabuco em live; almoço da Febraban deve abrir a transição na Fazenda",
+     "texto": "Em 28/11, Lula disse que Trabuco terá a missão de recuperar a indústria e levar o comércio exterior a US$ 1 trilhão; Durigan e Galípolo devem dividir com ele o almoço anual da Febraban.",
+     "palavra": "Trabuco",
+     "fontes": [{"nome": "O Tempo", "url": "https://otempo.com.br/politica/governo/2026/11/28/lula-banca-trabuco-na-fazenda-e-promete-brasil-vai-crescer-definitivamente"},
+                {"nome": "Brasil 247", "url": "https://www.brasil247.com/economia/almoco-da-febraban-deve-marcar-transicao-na-fazenda/"}]},
+    {"setores": ["construcao"],
+     "titulo": "CBIC, Secovi-SP e Abrainc pedem adiar em um ano a reforma tributária no setor imobiliário",
+     "texto": "Brasil 247/Estadão (28/11): entidades citam alíquotas indefinidas e custo da nota fiscal mensal em vendas parceladas; Fazenda mantém o cronograma, com CBS a partir de 2027.",
+     "palavra": "tributária",
+     "fontes": [{"nome": "Brasil 247", "url": "https://brasil247.com/economia/setor-imobiliario-pressiona-por-adiamento-da-reforma-tributaria-para-2028"}]},
+    {"setores": ["agro"],
+     "titulo": "Boi gordo sobe 0,38%, a R$ 398,20, e acumula 2,13% em novembro",
+     "texto": "Cepea, fechamento de 27/11 (Universo da Notícia, 28/11): suíno vivo no PR a R$ 4,28/kg, queda de 26,21% no mês; milho em Campinas a R$ 67,98 a saca.",
+     "palavra": "boi",
+     "fontes": [{"nome": "Universo da Notícia", "url": "https://www.universodanoticia.com.br/noticia/mercado-financeiro-e-agropecuario-sabado-28-de-novembro-de-2026"}]}
+  ],
+  "leituras_temas": {
+    "ecommerce": {"tipo": "risco", "status": "materializado", "texto": "Black Friday online fatura R$ 5,45 bi em 27/11, alta de só 3% (Neotrust, 28/11), ante +18,7% projetados; ticket médio cai 5,5%.", "fontes": ["CNN Brasil", "Times Brasil", "Tribuna do Sertão"]},
+    "regulacao": {"tipo": "risco", "status": "monitorar", "texto": "CBIC, Secovi-SP e Abrainc pedem adiar em um ano a reforma no imobiliário (28/11); Fazenda mantém CBS em 2027.", "fontes": ["Brasil 247"]}
+  },
+  "novos_temas": []
+}

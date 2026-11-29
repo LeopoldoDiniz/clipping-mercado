@@ -1,20 +1,17 @@
 {
-  "data": "2026-11-28",
+  "data": "2026-11-29",
   "setores": {
     "panorama": [
-      "indicador SELIC atualizado: 13,75% a.a.",
-      "indicador Câmbio (US$) atualizado: R$ 5,54",
-      "indicador Desemprego atualizado: 5,1%",
-      "tema materializou: fiscal",
-      "tema materializou: cambio"
+      "indicador SELIC atualizado: 13,75% a.a."
     ],
-    "industria": [
-      "tema materializou: fiscal",
-      "tema materializou: energia"
+    "ecommerce": [
+      "tema materializou: ecommerce"
+    ],
+    "comercio": [
+      "tema materializou: ecommerce"
     ],
     "servicos": [
-      "tema materializou: cambio",
-      "tema materializou: energia"
+      "tema materializou: ecommerce"
     ]
   }
 }

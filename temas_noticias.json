@@ -9738,6 +9738,40 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "E-commerce fatura R$ 5,45 bi na Black Friday, alta de só 3%; ticket médio cai 5,5%",
+    "palavra": "BlackFriday",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Lula defende Trabuco em live; almoço da Febraban deve abrir a transição na Fazenda",
+    "palavra": "Trabuco",
+    "tema": "fiscal",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "CBIC, Secovi-SP e Abrainc pedem adiar em um ano a reforma tributária no setor imobiliário",
+    "palavra": "tributária",
+    "tema": "regulacao",
+    "setores": [
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Boi gordo sobe 0,38%, a R$ 398,20, e acumula 2,13% em novembro",
+    "palavra": "boi",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

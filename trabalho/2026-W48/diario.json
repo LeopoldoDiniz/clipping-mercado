@@ -102,5 +102,25 @@
         "tema materializou: energia"
       ]
     }
+  },
+  {
+    "data": "2026-11-29",
+    "em": "2026-11-29T10:10:05.952545+00:00",
+    "noticias_novas": 4,
+    "total_semana": 46,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a."
+      ],
+      "ecommerce": [
+        "tema materializou: ecommerce"
+      ],
+      "comercio": [
+        "tema materializou: ecommerce"
+      ],
+      "servicos": [
+        "tema materializou: ecommerce"
+      ]
+    }
   }
 ]
