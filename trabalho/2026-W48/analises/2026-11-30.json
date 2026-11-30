@@ -1,0 +1,42 @@
+{"setores": {
+  "ecommerce": {
+    "prov": "A Black Friday cresceu só 3% em valor: a Cyber Monday vai repetir o padrão de mais pedidos e ticket menor?",
+    "quote": "A Cyber Monday de 30/11 deve movimentar R$ 1,8 bilhão em vendas online, alta nominal de 14% (Confi/Neotrust para a Folha, 29/11).",
+    "edi": [
+      "A Black Friday fechou como data de volume: R$ 5,45 bilhões na sexta, alta de 3%, com pedidos 10,5% maiores e ticket médio 5,5% menor (Neotrust, 28/11). Beleza (+21,2%) e eletrodomésticos (+6,1%) cresceram; eletrônicos (-18,4%) e informática (-13,9%) caíram.",
+      "Para a Cyber Monday, a projeção é de R$ 1,8 bilhão (+14%), apoiada em promoções estendidas e na 1ª parcela do 13º. A Receita confirmou a CBS a partir de 1º/01/2027, sem multa a erro de boa-fé no primeiro ano (29/11), o que exige notas ajustadas já no Natal."
+    ],
+    "acoes": [
+      {"ico": "🧮", "txt": "Acompanhe ticket médio na Cyber Monday: na Black Friday ele caiu 5,5%."},
+      {"ico": "💄", "txt": "Priorize beleza e eletrodomésticos nas vitrines de 30/11 e do Natal, categorias que cresceram."},
+      {"ico": "🧾", "txt": "Teste a emissão de notas com CBS antes de 1º/01/2027: a Receita descartou adiar a reforma."}
+    ]
+  },
+  "comercio": {
+    "prov": "Com Black Friday fraca em valor e CBS chegando em janeiro, seu Natal está planejado para margem ou para volume?",
+    "quote": "O faturamento online da Black Friday subiu 3%, a R$ 5,45 bilhões, enquanto os pedidos cresceram 10,5% (Neotrust, 28/11).",
+    "edi": [
+      "A Black Friday de 27/11 confirmou o consumidor seletivo, num mês com intenção de consumo das famílias em 102,7 pontos (CNC), confiança do consumidor em 83,5 (FGV) e inadimplência recorde de 6,7% no crédito livre (BC). A Cyber Monday deve somar R$ 1,8 bilhão online (+14%, projeção Neotrust).",
+      "A Receita descartou adiar a reforma tributária (29/11): a CBS começa em 1º/01/2027, sem multa a erros de boa-fé no primeiro ano. No custo, o dólar caiu 7,07% na semana, a R$ 5,5156, e a bandeira de energia segue verde em dezembro."
+    ],
+    "acoes": [
+      {"ico": "📦", "txt": "Reduza reposição de eletrônicos e informática, que caíram na Black Friday."},
+      {"ico": "🧾", "txt": "Revise cadastro fiscal de produtos para a CBS: a cobrança começa em 1º/01/2027."},
+      {"ico": "💳", "txt": "Segure crediário a clientes novos: inadimplência do crédito livre em recorde de 6,7%."}
+    ]
+  },
+  "servicos": {
+    "prov": "A reforma tributária começa em 33 dias: seus contratos de serviço já preveem a CBS no preço?",
+    "quote": "A Receita mantém a CBS em 1º/01/2027 e não multará erros de boa-fé no primeiro ano, com 22 milhões de CNPJs ativos (Gazeta do Povo, 29/11).",
+    "edi": [
+      "A Receita descartou adiar a reforma (29/11) e prevê cerca de 70 bilhões de documentos fiscais; o Serpro planeja R$ 3 bilhões em dois data centers até 2028, abrindo demanda para tecnologia e infraestrutura digital. Para logística e pagamentos, a Black Friday trouxe volume (+10,5% em pedidos) com ticket 5,5% menor.",
+      "No exterior, a vitória de PP e Vox na Espanha (187 de 350 cadeiras, 29/11) põe no radar Santander, Vivo e Neoenergia. No Brasil, desemprego de 5,1% (IBGE) e inadimplência de 6,7% (BC) seguem como pano de fundo."
+    ],
+    "acoes": [
+      {"ico": "🧾", "txt": "Inclua cláusula de repasse da CBS em contratos que vencem após 1º/01/2027."},
+      {"ico": "🚚", "txt": "Logística e pagamentos: revise tabelas para pedidos de menor valor."},
+      {"ico": "💻", "txt": "Fornecedores de TI: monitore editais do Serpro para os data centers de R$ 3 bilhões."}
+    ]
+  }
+ }
+}

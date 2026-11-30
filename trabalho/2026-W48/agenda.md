@@ -1,0 +1,16 @@
+- 30/11 (seg): Boletim Focus (BCB), às 8h25. primeiras projeções após a confirmação de Trabuco na Fazenda.
+- 30/11 (seg): Caged de outubro (MTE), às 14h30. mercado espera cerca de 100 mil vagas formais (InfoMoney).
+- 30/11 (seg): Cyber Monday. Confi/Neotrust projeta R$ 1,8 bilhão em vendas online, alta de 14% (Folha).
+- 01/12 (ter): almoço anual da Febraban, primeiro encontro de Trabuco e Durigan sobre a transição na Fazenda (G1/Brasil 247).
+- 02/12 (qua): PIB do 3º trimestre, Contas Nacionais Trimestrais (IBGE). IBC-Br do trimestre caiu 0,9%.
+- 03/12 (qui): Produção industrial (PIM) de outubro (IBGE). setembro caiu 0,8%.
+- 07/12 (seg): INCC de novembro (FGV). custo da construção.
+- 08/12 (ter): Pesquisa Mensal do Comércio de outubro (IBGE). setembro subiu 0,2%.
+- 08 e 09/12 (ter e qua): última reunião do Copom em 2026 (BCB). Selic em 13,75%.
+- 10/12 (qui): Pesquisa Mensal de Serviços de outubro (IBGE).
+- 11/12 (sex): IPCA de novembro (IBGE). IPCA-15 de novembro foi 0,22%.
+- 15/12 (ter): Levantamento Sistemático da Produção Agrícola de novembro (IBGE).
+- 16/12 (qua): jornada máxima cai para 42 horas semanais (Decreto 13.173/EC 141). fim da escala 6x1.
+- 23/12 (qua): início do recesso do Congresso; governo quer aprovar ao menos oito projetos econômicos antes, incluindo LDO de 2027 (G1).
+- 29/12 (ter): IGP-M de dezembro (FGV). novembro subiu 1,24%.
+- 01/01/2027 (sex): início da CBS da reforma tributária; Receita descarta adiamento e não multará erro de boa-fé no 1º ano (Gazeta do Povo).

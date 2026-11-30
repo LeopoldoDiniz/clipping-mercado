@@ -1,0 +1,14 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "industria"],
+     "titulo": "Opep+ congela cotas de petróleo até março de 2027 e adia decisão para junho",
+     "texto": "Em videoconferência de 29/11, grupo adiou pela 2ª vez no mês a definição do restante de 2027; Brent a US$ 95,09 na manhã de 30/11, ante pico de US$ 120 no ano.",
+     "palavra": "Opep",
+     "tema": "combustiveis",
+     "fontes": [{"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/30/opep-adia-decisao-cotas-petroleo-ate-junho"}]}
+  ],
+  "leituras_temas": {
+    "combustiveis": {"tipo": "risco", "status": "monitorar", "texto": "Opep+ congela cotas até março de 2027 (29/11); Brent a US$ 95,09 em 30/11, abaixo do pico de US$ 120 do ano.", "fontes": ["TV Sim Brasil"]}
+  },
+  "novos_temas": []
+}

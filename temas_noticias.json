@@ -9772,6 +9772,74 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Receita descarta adiar a reforma tributária e não multará erro de boa-fé no 1º ano da CBS",
+    "palavra": "tributária",
+    "tema": "regulacao",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos",
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Serpro prevê R$ 3 bilhões em dois data centers para a reforma tributária",
+    "palavra": "datacenters",
+    "tema": "digital",
+    "setores": [
+     "servicos",
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Trabuco diz em coluna que juro alto é o ponto central do Custo Brasil",
+    "palavra": "Trabuco",
+    "tema": "fiscal",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Lula cobra investimento acima de 20% do PIB; taxa atual é de 16,7%",
+    "palavra": "investimento",
+    "tema": "atividade",
+    "setores": [
+     "transversal",
+     "construcao",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Cyber Monday deve movimentar R$ 1,8 bilhão em vendas online, alta nominal de 14%",
+    "palavra": "CyberMonday",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Direita vence na Espanha com 187 de 350 cadeiras; Santander, Vivo e Neoenergia no radar",
+    "palavra": "Espanha",
+    "tema": "exterior",
+    "setores": [
+     "transversal",
+     "servicos"
+    ]
+   }
+  ],
+  "2026-W49": [
+   {
+    "titulo": "Opep+ congela cotas de petróleo até março de 2027 e adia decisão para junho",
+    "palavra": "Opep",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
    }
   ]
  }

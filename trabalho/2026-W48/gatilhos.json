@@ -1,9 +1,6 @@
 {
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "setores": {
-    "panorama": [
-      "indicador SELIC atualizado: 13,75% a.a."
-    ],
     "ecommerce": [
       "tema materializou: ecommerce"
     ],
@@ -11,7 +8,8 @@
       "tema materializou: ecommerce"
     ],
     "servicos": [
-      "tema materializou: ecommerce"
+      "tema materializou: ecommerce",
+      "3 notícias novas no setor"
     ]
   }
 }

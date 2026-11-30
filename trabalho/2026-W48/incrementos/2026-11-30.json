@@ -1,0 +1,43 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "comercio", "servicos", "construcao"],
+     "titulo": "Receita descarta adiar a reforma tributária e não multará erro de boa-fé no 1º ano da CBS",
+     "texto": "Barreirinhas (Gazeta do Povo, 29/11) mantém início em 1º/01/2027; 22 milhões de CNPJs ativos e cerca de 70 bilhões de documentos fiscais; cashback estimado pelo TCU em R$ 10 bi no 1º ano.",
+     "palavra": "tributária",
+     "fontes": [{"nome": "Gazeta do Povo", "url": "https://www.gazetadopovo.com.br/economia/receita-descarta-adiamento-promete-tolerancia-erros-inicio-reforma-tributaria/"}]},
+    {"setores": ["servicos", "transversal"],
+     "titulo": "Serpro prevê R$ 3 bilhões em dois data centers para a reforma tributária",
+     "texto": "Gazeta do Povo (29/11): unidades em Brasília e São Paulo até 2028, para até 110 bilhões de transações por ano; cerca de 60% do processamento do Serpro hoje é feito fora do país.",
+     "palavra": "datacenters",
+     "fontes": [{"nome": "Gazeta do Povo", "url": "https://www.gazetadopovo.com.br/economia/governo-preve-gastar-3-bilhoes-data-centers-reforma-tributaria/"}]},
+    {"setores": ["transversal", "industria"],
+     "titulo": "Trabuco diz em coluna que juro alto é o ponto central do Custo Brasil",
+     "texto": "Em coluna no Estadão (InfoMoney, 29/11), escrita antes do convite, cita estudo do MBC com Monitor Deloitte: entraves à competitividade custam R$ 3,5 trilhões por ano, 27,5% do PIB de 2025.",
+     "palavra": "Trabuco",
+     "fontes": [{"nome": "InfoMoney", "url": "https://www.infomoney.com.br/economia/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil/"}]},
+    {"setores": ["transversal", "construcao", "industria"],
+     "titulo": "Lula cobra investimento acima de 20% do PIB; taxa atual é de 16,7%",
+     "texto": "Em evento do MEC em Brasília, em 29/11, Lula citou os 21% do PIB de 2010 como referência e disse que o país precisa mudar o modelo econômico no próximo mandato.",
+     "palavra": "investimento",
+     "tema": "atividade",
+     "fontes": [{"nome": "Gazeta Brasil", "url": "https://gazetabrasil.com.br/politica/2026/11/29/lula-cobra-investimentos-acima-de-20-do-pib-e-diz-que-brasil-precisa-mudar-modelo-economico/"}]},
+    {"setores": ["ecommerce", "comercio"],
+     "titulo": "Cyber Monday deve movimentar R$ 1,8 bilhão em vendas online, alta nominal de 14%",
+     "texto": "Projeção da Confi/Neotrust para a Folha (29/11) para a segunda-feira 30/11; promoções da Black Friday estendidas e 1ª parcela do 13º devem sustentar as compras.",
+     "palavra": "CyberMonday",
+     "tema": "ecommerce",
+     "fontes": [{"nome": "Folha/Beloud", "url": "https://www.beloud.com/news/149927002"}]},
+    {"setores": ["transversal", "servicos"],
+     "titulo": "Direita vence na Espanha com 187 de 350 cadeiras; Santander, Vivo e Neoenergia no radar",
+     "texto": "PP e Vox somam 187 cadeiras com mais de 97% das urnas apuradas em 29/11 (maioria: 176); Exame avalia efeitos para as controladoras espanholas com operação no Brasil.",
+     "palavra": "Espanha",
+     "tema": "exterior",
+     "fontes": [{"nome": "Exame", "url": "https://exame.com/invest/mercados/santander-vivo-e-neoenergia-o-que-as-gigantes-espanholas-tem-a-ganhar-ou-perder-com-a-eleicao/"}]}
+  ],
+  "leituras_temas": {
+    "regulacao": {"tipo": "risco", "status": "em_curso", "texto": "Receita descarta adiar a reforma tributária (29/11): CBS começa em 1º/01/2027, sem multa a erro de boa-fé no 1º ano; imobiliário pedia adiamento.", "fontes": ["Gazeta do Povo", "Brasil 247"]},
+    "digital": {"tipo": "oportunidade", "status": "monitorar", "texto": "Serpro prevê R$ 3 bi em dois data centers até 2028 para processar até 110 bi de transações da reforma tributária (29/11).", "fontes": ["Gazeta do Povo"]},
+    "ecommerce": {"tipo": "risco", "status": "materializado", "texto": "Black Friday online fatura R$ 5,45 bi em 27/11, alta de só 3% (Neotrust); Cyber Monday projetada em R$ 1,8 bi, +14% (29/11).", "fontes": ["CNN Brasil", "Times Brasil", "Folha/Beloud"]}
+  },
+  "novos_temas": []
+}

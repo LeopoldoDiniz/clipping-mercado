@@ -1,5 +1,5 @@
 {
- "versao": 25,
+ "versao": 27,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -21,7 +21,7 @@
   "juros"
  ],
  "regra_incremento": "Claude cria tema novo sem pedir ok (decisão do usuário em 10/11/2026) quando um assunto sem tema se repete; registra versão e motivo em historico.",
- "ultimo_ciclo": "2026-W47",
+ "ultimo_ciclo": "2026-W48",
  "temas": [
   {
    "id": "juros",
@@ -822,7 +822,11 @@
   "ICI": "atividade",
   "suíno": "agro",
   "primário": "fiscal",
-  "Cielo": "consumo"
+  "Cielo": "consumo",
+  "investimento": "atividade",
+  "CyberMonday": "ecommerce",
+  "Espanha": "exterior",
+  "Opep": "combustiveis"
  },
  "leituras": [
   {
@@ -5249,6 +5253,212 @@
     "CBIC",
     "ND+"
    ]
+  },
+  {
+   "tema": "agro",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "Queda do dólar derruba soja em Paranaguá 1,40%, a R$ 166,81 (Cepea, 27/11); suíno vivo caiu mais de 20% no mês.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Canal Rural",
+    "O Tempo",
+    "Investing.com/Reuters",
+    "SiteBarra/Cepea",
+    "SiteBarra"
+   ]
+  },
+  {
+   "tema": "atividade",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "ICI sobe a 91,4 (FGV, 26/11), mas expectativas caem a 89,0; intenção de investimento da CNI em 50 pontos, mínima desde 2020.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Perfil News",
+    "IstoÉ Dinheiro"
+   ]
+  },
+  {
+   "tema": "cambio",
+   "periodo": "2026-W48",
+   "tipo": "oportunidade",
+   "texto": "Dólar cai 3,97% em 27/11, a R$ 5,5156, e 7,07% na semana, maior queda desde 2008; Ibovespa a 176.573 pontos.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Mix Vale",
+    "CNN Brasil",
+    "Correio do Estado",
+    "SBT News",
+    "Suno",
+    "Money Times"
+   ]
+  },
+  {
+   "tema": "combustiveis",
+   "periodo": "2026-W48",
+   "tipo": "oportunidade",
+   "texto": "Petrobras prevê US$ 122 bi de investimento em 2027-2031, US$ 23 bi em refino e fertilizantes (23/11).",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "Exame"
+   ]
+  },
+  {
+   "tema": "construcao",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "Atividade da construção a 44,2 pontos em outubro, pior para o mês desde 2016; confiança CNI 41,3 e FGV 85,8 em novembro.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "DGABC",
+    "Jornal do Comércio",
+    "O Povo"
+   ]
+  },
+  {
+   "tema": "consumo",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "Inadimplência do crédito livre em recorde de 6,7% e juro médio de 32,9% em outubro (BC, 27/11); Cielo vê Black Friday +6,4%.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "O Povo",
+    "Consumidor Moderno",
+    "CartaCapital",
+    "Forbes Brasil",
+    "Jornal do Comércio",
+    "Central do Varejo"
+   ]
+  },
+  {
+   "tema": "digital",
+   "periodo": "2026-W48",
+   "tipo": "oportunidade",
+   "texto": "Serpro prevê R$ 3 bi em dois data centers até 2028 para processar até 110 bi de transações da reforma tributária (29/11).",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "Gazeta do Povo"
+   ]
+  },
+  {
+   "tema": "ecommerce",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "Black Friday online fatura R$ 5,45 bi em 27/11, alta de só 3% (Neotrust); Cyber Monday projetada em R$ 1,8 bi, +14% (29/11).",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "NC News",
+    "Mobile Time",
+    "Brasil em Folhas",
+    "CNN Brasil",
+    "Times Brasil",
+    "Tribuna do Sertão",
+    "Folha/Beloud"
+   ]
+  },
+  {
+   "tema": "energia",
+   "periodo": "2026-W48",
+   "tipo": "oportunidade",
+   "texto": "Aneel mantém bandeira verde em dezembro (27/11), 3º mês seguido sem cobrança extra na conta de luz.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Agência Brasil",
+    "Metrópoles"
+   ]
+  },
+  {
+   "tema": "exterior",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "USTR propõe tarifa de 10% sobre aeronaves brasileiras (25/11), com possível vigência em janeiro; Embraer cai 4%.",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "O Povo",
+    "O Tempo",
+    "CNN Brasil"
+   ]
+  },
+  {
+   "tema": "fiscal",
+   "periodo": "2026-W48",
+   "tipo": "oportunidade",
+   "texto": "Trabuco confirmado na Fazenda (26/11) e superávit de R$ 52,3 bi em outubro, recorde para o mês; déficit do ano cai a R$ 37,9 bi.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Brasil 247",
+    "Esmael Morais",
+    "Mix Vale",
+    "InfoMoney",
+    "CNN Brasil",
+    "Correio do Estado",
+    "DGABC",
+    "Correio Braziliense"
+   ]
+  },
+  {
+   "tema": "inflacao",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "IGP-M sobe 1,24% em novembro, acima dos 0,94% esperados, e 6,26% em 12 meses (FGV, 27/11); IPCA-15 veio em 0,22%.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Piranot",
+    "IBGE",
+    "InfoMoney",
+    "O Povo",
+    "BM&C News"
+   ]
+  },
+  {
+   "tema": "juros",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "Focus de 23/11 eleva Selic de 2027 a 13%; Galípolo prioriza estabilidade de preços antes do Copom de dezembro.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Piranot",
+    "Correio Braziliense"
+   ]
+  },
+  {
+   "tema": "regulacao",
+   "periodo": "2026-W48",
+   "tipo": "risco",
+   "texto": "Receita descarta adiar a reforma tributária (29/11): CBS começa em 1º/01/2027, sem multa a erro de boa-fé no 1º ano; imobiliário pedia adiamento.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Brasil 247",
+    "Gazeta do Povo"
+   ]
+  },
+  {
+   "tema": "trabalho",
+   "periodo": "2026-W48",
+   "tipo": "oportunidade",
+   "texto": "Desemprego de 5,1% no trimestre até outubro iguala mínima da série; renda real de R$ 3.812, +3,5% (IBGE, 27/11).",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "ICL Notícias",
+    "InfoMoney",
+    "JB"
+   ]
   }
  ],
  "historico": [
@@ -5397,7 +5607,19 @@
    "data": "2026-11-28",
    "semana": "2026-W48",
    "motivo": "palavras novas: primário→fiscal, Cielo→consumo"
+  },
+  {
+   "versao": 26,
+   "data": "2026-11-30",
+   "semana": "2026-W48",
+   "motivo": "palavras novas: investimento→atividade, CyberMonday→ecommerce, Espanha→exterior"
+  },
+  {
+   "versao": 27,
+   "data": "2026-11-30",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: Opep→combustiveis"
   }
  ],
- "atualizado_em": "2026-11-29T10:09:53.090193+00:00"
+ "atualizado_em": "2026-11-30T10:12:08.319435+00:00"
 }
