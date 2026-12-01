@@ -1,0 +1,87 @@
+{"setores": {
+  "industria": {
+    "prov": "Emprego industrial já encolhe: sua fábrica está ajustando escala para o fim do 6x1 em 16/12?",
+    "quote": "O Caged de outubro criou só 3.271 vagas, o pior outubro desde 2020, com saldo negativo na indústria (MTE, 30/11).",
+    "edi": [
+      "A semana abre com sinal fraco para o emprego: o Caged de outubro somou 3.271 vagas, abaixo do piso das projeções (17 mil), e a indústria teve saldo negativo. A incerteza da economia medida pela FGV subiu 10,6 pontos em novembro, a 119,6, com o foco nas dúvidas fiscais do novo mandato.",
+      "No custo, o Focus de 30/11 levou o IPCA de 2026 a 5,17% e manteve a Selic em 13,75% no fim do ano; o dólar subiu 0,95%, a R$ 5,568. A Opep+ congelou cotas até março de 2027, com Brent a US$ 95,09 em 30/11. A Emenda 141/2026 reduz a jornada a 42 horas a partir de 16/12."
+    ],
+    "acoes": [
+      {"ico": "🗓️", "txt": "Feche as novas escalas de turno até 16/12 e envie ao eSocial até 15/01/2027."},
+      {"ico": "🛢️", "txt": "Aproveite o Brent abaixo de US$ 100 para negociar contratos de energia e insumos de 2027."},
+      {"ico": "👷", "txt": "Segure contratações não críticas até o PIB do 3º trimestre, em 02/12."}
+    ]
+  },
+  "comercio": {
+    "prov": "Loja física caiu 5,8% na Black Friday: seu Natal vai depender do online?",
+    "quote": "O ICVA mostrou alta nominal de 2,6% nas vendas da Black Friday, com lojas físicas em queda de 5,8% e e-commerce em alta de 21,4% (Cielo, 30/11).",
+    "edi": [
+      "O balanço da Cielo (30/11) confirma a migração para o online: no fim de semana da Black Friday o varejo total subiu só 0,8% nominal, com o físico em -6,0%. Supermercados (-6,1%) e móveis e eletro (-6,9%) recuaram; cosméticos (+7,4%) e turismo (+44,9%) cresceram.",
+      "O emprego no comércio ainda cresceu em outubro (+12.595 vagas no Caged), mas o total do país ficou em 3.271. Com o fim da escala 6x1 em 16/12, lojas terão de ajustar folgas em plena temporada de Natal; o Focus projeta IPCA de 5,17% em 2026."
+    ],
+    "acoes": [
+      {"ico": "🛒", "txt": "Leve estoque de Natal para o canal online, que cresceu 18,2% no fim de semana."},
+      {"ico": "🗓️", "txt": "Monte escalas de Natal já com 42 horas semanais e duas folgas, válidas desde 16/12."},
+      {"ico": "💄", "txt": "Reforce cosméticos e higiene, a única categoria de loja que cresceu nos dois cortes do ICVA."}
+    ]
+  },
+  "servicos": {
+    "prov": "Serviços seguram o emprego, mas por quanto tempo com jornada menor a partir de 16/12?",
+    "quote": "Serviços criaram 28.289 vagas em outubro, enquanto o saldo total do país foi de apenas 3.271 (Caged, 30/11).",
+    "edi": [
+      "Serviços foram o principal motor do emprego formal em outubro, num mês em que o país gerou só 3.271 vagas, o pior outubro desde 2020. Turismo e transporte lideraram a Black Friday no ICVA, com alta de 44,9% na sexta (Cielo, 30/11).",
+      "O eSocial deu prazo até 15/01/2027 para informar as novas jornadas da Emenda 141/2026, que limita a semana a 42 horas a partir de 16/12. A incerteza FGV em 119,6 e o Focus com IPCA de 5,17% mantêm o custo de capital alto."
+    ],
+    "acoes": [
+      {"ico": "🗓️", "txt": "Recalcule a cobertura de turnos e o custo por hora com 42 horas semanais."},
+      {"ico": "✈️", "txt": "Turismo: aproveite a demanda vista na Black Friday para vender pacotes de verão."},
+      {"ico": "🧾", "txt": "Atualize todos os vínculos no eSocial (evento S-2206) antes de 15/01/2027."}
+    ]
+  },
+  "agro": {
+    "prov": "Com quatro mercados novos e frango perto do recorde, sua exportação de 2027 está diversificada?",
+    "quote": "O Brasil abriu mercados para sorgo no Irã, trigo no Peru, amendoim na Nicarágua e carnes em São Cristóvão e Névis, somando 733 aberturas desde 2023 (30/11).",
+    "edi": [
+      "O Peru passou a aceitar trigo brasileiro em grão e importa mais de 2 milhões de toneladas por ano; o Irã, maior destino do milho brasileiro, abriu-se ao sorgo. O frango embarcou 512,8 mil t em outubro (+2,3%) e o Cepea vê exportação de 2026 perto de 6 milhões de t, mas a ração subiu.",
+      "No emprego, a agropecuária fechou 10.359 vagas em outubro (Caged), efeito sazonal de entressafra. O dólar a R$ 5,568 em 30/11 sustenta receita em reais, e o Focus projeta R$ 5,60 no fim do ano."
+    ],
+    "acoes": [
+      {"ico": "🌾", "txt": "Produtores de trigo do Sul: avaliem tradings com acesso ao Peru."},
+      {"ico": "🐔", "txt": "Avicultura: trave custo de milho e farelo antes da alta da ração avançar."},
+      {"ico": "💱", "txt": "Venda parte da safra a termo com dólar perto de R$ 5,60."}
+    ]
+  },
+  "construcao": {
+    "prov": "Construção já demite e a jornada cai a 42 horas em 16/12: seu cronograma de obra cabe na nova escala?",
+    "quote": "A construção civil teve saldo negativo de vagas em outubro, mês em que o Brasil criou só 3.271 empregos formais (Caged, 30/11).",
+    "edi": [
+      "O Caged de outubro mostrou construção e indústria com saldo negativo, num mês de 3.271 vagas no total. A Emenda 141/2026 entra em vigor em 16/12, com limite de 42 horas semanais e dois dias de repouso; o eSocial aceita a atualização até 15/01/2027.",
+      "No financiamento, o Focus manteve a Selic em 13,75% para o fim de 2026 e 13% em 2027, e elevou o IPCA de 2027 a 5,19%. A incerteza FGV subiu a 119,6 em novembro, o que pesa sobre lançamentos."
+    ],
+    "acoes": [
+      {"ico": "🗓️", "txt": "Refaça cronogramas de obra com 42 horas semanais a partir de 16/12."},
+      {"ico": "🏗️", "txt": "Priorize obras com funding contratado: a Selic segue em 13,75% até o fim do ano."},
+      {"ico": "🧾", "txt": "Envie as novas jornadas ao eSocial (S-2206) até 15/01/2027."}
+    ]
+  },
+  "ecommerce": {
+    "prov": "O online cresceu 21% na Black Friday pelo ICVA: sua operação aguenta o pico de Natal?",
+    "quote": "O e-commerce cresceu 21,4% na sexta da Black Friday e 18,2% no fim de semana, enquanto lojas físicas caíram 5,8% (ICVA/Cielo, 30/11).",
+    "edi": [
+      "O ICVA (nominal) mostra o online ganhando participação: +21,4% na sexta e +18,2% de sexta a domingo, contra -6,0% no físico. A Neotrust, que mede faturamento do e-commerce, registrou R$ 5,45 bilhões (+3%) na sexta, com ticket menor; as duas métricas diferem em base e cobertura.",
+      "Para o Natal, o dólar subiu 0,95% em 30/11, a R$ 5,568, encarecendo importados, e o Focus projeta R$ 5,60 no fim do ano. A jornada de 42 horas a partir de 16/12 afeta centros de distribuição e atendimento."
+    ],
+    "acoes": [
+      {"ico": "📦", "txt": "Dimensione CDs e atendimento para o Natal já com a jornada de 42 horas."},
+      {"ico": "💄", "txt": "Destaque cosméticos e turismo, categorias que cresceram no ICVA."},
+      {"ico": "💱", "txt": "Reprecifique importados com dólar projetado em R$ 5,60."}
+    ]
+  }
+ },
+ "panorama": {"acoes": [
+   {"ico": "👷", "txt": "Emprego travou: Caged de outubro criou só 3.271 vagas; revise metas de contratação."},
+   {"ico": "🗓️", "txt": "Escala 6x1 acaba em 16/12: atualize jornadas e envie ao eSocial até 15/01/2027."},
+   {"ico": "📈", "txt": "Focus eleva IPCA de 2026 a 5,17%; Selic fica em 13,75% no fim do ano."},
+   {"ico": "📊", "txt": "Acompanhe o PIB do 3º trimestre em 02/12 com a incerteza FGV em 119,6."}
+ ]}
+}

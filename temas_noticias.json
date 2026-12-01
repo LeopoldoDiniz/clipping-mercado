@@ -9840,6 +9840,78 @@
      "transversal",
      "industria"
     ]
+   },
+   {
+    "titulo": "Focus eleva IPCA de 2026 a 5,17% e mantém Selic em 13,75%",
+    "palavra": "Focus",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Caged cria só 3.271 vagas em outubro, pior outubro da série iniciada em 2020",
+    "palavra": "Caged",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "servicos",
+     "comercio",
+     "construcao",
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Dólar sobe 0,95%, a R$ 5,568; Ibovespa fecha novembro com alta de 6,21%",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Incerteza da economia sobe 10,6 pontos em novembro, a 119,6, diz FGV",
+    "palavra": "incerteza",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "ICVA: vendas da Black Friday sobem 2,6%, mas lojas físicas caem 5,8%",
+    "palavra": "ICVA",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "eSocial dá até 15/01/2027 para empresas informarem jornadas após fim da escala 6x1",
+    "palavra": "6x1",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "servicos",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Brasil abre mercados no Irã, Peru, Nicarágua e São Cristóvão e Névis",
+    "palavra": "aberturas",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Frango embarca 512,8 mil t em outubro, 2,3% acima de 2025; ração sobe",
+    "palavra": "aves",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }
