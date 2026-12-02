@@ -1,0 +1,77 @@
+{
+  "setores": {
+    "industria": {
+      "prov": "PMI em 43,4 e encomendas em queda livre: sua produção de dezembro já foi recalibrada?",
+      "quote": "O PMI industrial caiu de 46,1 para 43,4 em novembro, o pior nível desde maio de 2020 (S&P Global, 01/12).",
+      "edi": [
+        "A indústria entrou em dezembro em contração mais funda: o PMI da S&P Global recuou a 43,4, com a maior queda de novas encomendas em seis anos e meio, corte de emprego no ritmo mais forte em 13 meses e custos de insumos acelerando. Exportações caem pelo sétimo mês. O Caged de outubro já mostrava saldo negativo no setor.",
+        "Para o PIB do 3º trimestre, divulgado em 02/12, a mediana do mercado aponta queda de 0,3%, com transformação em -1,4% segundo o FGV Ibre. A fala de Trabuco em 01/12, sem medidas fiscais, levou o dólar a R$ 5,5865, o que encarece insumos importados."
+      ],
+      "acoes": [
+        {"ico": "📉", "txt": "Ajuste o plano de produção de dezembro e janeiro à carteira real de pedidos, não à meta anual."},
+        {"ico": "💵", "txt": "Proteja compras de insumos importados com o dólar acima de R$ 5,58."},
+        {"ico": "🗓️", "txt": "Feche as escalas de 42 horas até 16/12 e envie ao eSocial até 15/01/2027."}
+      ]
+    },
+    "comercio": {
+      "prov": "Confiança do varejo no menor nível desde 2021: seu estoque de Natal está do tamanho certo?",
+      "quote": "O Icec da CNC caiu a 95,7 pontos em novembro, menor nível desde maio de 2021, e 79,1% dos empresários dizem que a economia piorou (01/12).",
+      "edi": [
+        "O empresário do comércio chega ao Natal mais pessimista: o Icec recuou 0,9% no mês e 4,9% em um ano, a quinta queda seguida. A CNC cita a jornada 5x2 a partir de 16/12, a transição da reforma tributária em janeiro e as remessas internacionais, que cresceram 62,8% em volume.",
+        "Em Belo Horizonte, a CDL projeta Natal só 1,6% maior e pediu adiar a nova jornada para janeiro, já que o pico de vendas vai de 18 a 24/12. Na Black Friday, o ICVA mostrou lojas físicas em -5,8%, enquanto o PIB do 3º trimestre deve vir negativo."
+      ],
+      "acoes": [
+        {"ico": "📦", "txt": "Compre reposição de Natal em lotes menores e mais frequentes."},
+        {"ico": "🗓️", "txt": "Monte a escala de 18 a 24/12 já com 42 horas semanais e duas folgas."},
+        {"ico": "🛒", "txt": "Concentre ofertas no canal online, que cresceu enquanto a loja física caiu."}
+      ]
+    },
+    "servicos": {
+      "prov": "Querosene sobe pelo quinto mês e a economia esfria: seu preço de dezembro cobre o custo?",
+      "quote": "A Petrobras reajustou o querosene de aviação em 0,8% em 01/12, completando cinco altas mensais que somam cerca de 40% desde agosto.",
+      "edi": [
+        "Serviços seguem sustentando o emprego (28.289 vagas em outubro no Caged), mas o ambiente piora: a mediana do mercado prevê PIB do 3º trimestre em -0,3%, e o Ibovespa caiu 2,08% em 01/12 após a fala de Trabuco sem medidas fiscais concretas.",
+        "No custo, o querosene de aviação subiu de novo em dezembro e o repasse às passagens depende das aéreas, em plena alta temporada. A jornada de 42 horas vale a partir de 16/12, o que pressiona escalas em bares, restaurantes e turismo."
+      ],
+      "acoes": [
+        {"ico": "✈️", "txt": "Turismo: feche tarifas aéreas de janeiro antes de novos repasses de combustível."},
+        {"ico": "🗓️", "txt": "Recalcule a cobertura de turnos de fim de ano com 42 horas semanais."},
+        {"ico": "💰", "txt": "Revise preços de contratos anuais com reajuste pelo IPCA projetado em 5,17%."}
+      ]
+    },
+    "agro": {
+      "prov": "Arroba perto de R$ 400 com escalas folgando: hora de travar preço do boi?",
+      "quote": "A arroba em São Paulo recuou de R$ 401,50 para R$ 400,13 em 01/12, com escalas de abate mais confortáveis nos frigoríficos maiores (Safras & Mercado).",
+      "edi": [
+        "O boi abriu dezembro com leve recuo em SP, GO, MG e MS: grandes frigoríficos, com gado de parceria, testam preços menores, enquanto os menores seguem com escalas apertadas e a demanda ainda sustenta viés firme. O Brasil abriu quatro mercados em 30/11 e o frango exporta perto do recorde.",
+        "Para o PIB do 3º trimestre, divulgado em 02/12, analistas projetam agropecuária em -1,1%, efeito de entressafra. O dólar a R$ 5,5865 em 01/12 segue favorecendo a receita exportadora."
+      ],
+      "acoes": [
+        {"ico": "🐂", "txt": "Pecuaristas: avaliem travar parte da venda na B3 com o futuro de dezembro acima de R$ 400."},
+        {"ico": "💱", "txt": "Venda a termo parte da safra com o dólar perto de R$ 5,59."},
+        {"ico": "🌾", "txt": "Mapeie compradores nos mercados recém-abertos (Irã, Peru, Nicarágua)."}
+      ]
+    },
+    "construcao": {
+      "prov": "Construção deve ser a exceção positiva do PIB: sua obra aproveita o fôlego antes da jornada menor?",
+      "quote": "Analistas projetam alta de 1,7% da construção no PIB do 3º trimestre, enquanto a economia como um todo deve recuar 0,3% (projeções para 02/12).",
+      "edi": [
+        "A construção aparece como o setor que ainda cresce nas projeções para o PIB do 3º trimestre (+1,7%), em contraste com investimento total (-2,1%) e indústria de transformação (-1,4%). O Caged de outubro, porém, já registrou saldo negativo no setor.",
+        "O cenário de financiamento segue apertado, com Selic de 13,75% e Focus projetando IPCA de 5,17%. A jornada de 42 horas vale a partir de 16/12 e a transição da reforma tributária começa em janeiro, temas que o setor quer adiar."
+      ],
+      "acoes": [
+        {"ico": "🏗️", "txt": "Antecipe etapas críticas da obra para antes de 16/12, quando a jornada cai a 42 horas."},
+        {"ico": "🧾", "txt": "Simule o impacto do IBS/CBS nos contratos que viram o ano."},
+        {"ico": "💵", "txt": "Trave preço de aço e insumos importados com o dólar perto de R$ 5,59."}
+      ]
+    }
+  },
+  "panorama": {
+    "acoes": [
+      {"ico": "📉", "txt": "PMI industrial em 43,4 e PIB do 3º trimestre projetado em -0,3%: planeje dezembro com demanda mais fraca."},
+      {"ico": "🏛️", "txt": "Trabuco promete metas fiscais sem medidas; acompanhe o pacote da Fazenda antes de decisões de investimento."},
+      {"ico": "💵", "txt": "Dólar voltou a R$ 5,59 em 01/12: proteja compras importadas do 1º trimestre."},
+      {"ico": "🗓️", "txt": "Copom decide a Selic (13,75%) em 08 e 09/12."}
+    ]
+  }
+}

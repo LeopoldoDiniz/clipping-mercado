@@ -148,6 +148,137 @@
           "url": "https://agrimidia.com.br/avicultura-industrial/2026/11/30/frango-fecha-outubro-com-preco-e-exportacao-em-alta-mas-racao-sobe"
         }
       ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "PMI industrial cai a 43,4 em novembro, pior nível desde maio de 2020",
+      "texto": "S&P Global (01/12): índice recua de 46,1 para 43,4; novas encomendas têm a maior queda em seis anos e meio, emprego cai no ritmo mais forte em 13 meses e custos aceleram.",
+      "palavra": "PMI",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/pmi-retracao-da-industria-do-brasil-se-aprofunda-em-novembro-com-queda-da-demanda/"
+        },
+        {
+          "nome": "ADVFN",
+          "url": "https://br.advfn.com/jornal/2026/12/pmi-industrial-do-brasil-desaba-para-43-4-pontos-e-registra-pior-contracao-desde-maio-de-2020"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Trabuco promete cumprir metas fiscais, conter gastos e estabilizar a dívida",
+      "texto": "No almoço da Febraban (01/12), primeira fala como futuro ministro da Fazenda, defendeu harmonia com o BC e diálogo com Congresso e Judiciário, sem detalhar medidas nem prazos.",
+      "palavra": "Trabuco",
+      "fontes": [
+        {
+          "nome": "Jornal do Comércio",
+          "url": "https://www.jornaldocomercio.com/economia/2026/12/1272389-trabuco-diz-que-trabalho-na-fazenda-nao-comeca-do-zero-e-que-cumprir-meta-fiscal-e-compromisso.html"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/luiz-carlos-trabuco-evita-detalhar-plano-fiscal-e-decepciona-investidores/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 2,08% e dólar sobe a R$ 5,5865 após fala de Trabuco",
+      "texto": "Em 01/12, bolsa fechou a 174.631 pontos; bancos lideraram a queda. Pesou ainda a notícia de pacote fiscal paralelo da bancada do PT, de até R$ 1 trilhão, sem medidas detalhadas.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-despenca-208-apos-fala-de-trabuco-frustrar-mercado-dolar-sobe-a-r-558-com-pressao-dos-eua/"
+        },
+        {
+          "nome": "Bom Dia Mercado",
+          "url": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/fechamento-ibovespa-cai-2-com-realizacao-de-lucros-em-meio-a-ruido-fiscal-bb-sobe-28-2/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio"
+      ],
+      "titulo": "Confiança do comércio cai a 95,7 pontos, menor nível desde maio de 2021",
+      "texto": "Icec da CNC (01/12) recua 0,9% no mês e 4,9% no ano, quinta queda seguida; 79,1% veem economia pior. Citados: jornada 5x2, reforma tributária e remessas +62,8%.",
+      "palavra": "Icec",
+      "tema": "consumo",
+      "fontes": [
+        {
+          "nome": "Cada Minuto",
+          "url": "https://www.cadaminuto.com.br/noticia/2026/12/01/confianca-do-comercio-cai-ao-menor-nivel-em-cinco-anos-e-79-dos-empresarios-avaliam-que-economia-piorou"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "CDL/BH projeta Natal 1,6% maior e pede adiar a nova jornada para janeiro",
+      "texto": "Fim da escala 6x1 em 16/12 coincide com o pico de vendas (18 a 24/12); entidade teme que pequenos lojistas não se adequem e migrem para a informalidade (01/12).",
+      "palavra": "Natal",
+      "tema": "consumo",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/1/fim-da-escala-6x1-preocupa-comercio-de-bh-as-vesperas-do-natal-cdl-teme-informalidade"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "servicos"
+      ],
+      "titulo": "Petrobras eleva querosene de aviação em 0,8% em dezembro",
+      "texto": "Alta de cerca de R$ 0,05 por litro em 01/12, a menor de cinco altas mensais seguidas desde agosto, que somam perto de 40%; repasse às passagens depende das aéreas.",
+      "palavra": "querosene",
+      "tema": "combustiveis",
+      "fontes": [
+        {
+          "nome": "The Rio Times",
+          "url": "https://www.riotimesonline.com/petrobras-jet-fuel-price-december-2026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Arroba do boi recua a R$ 400,13 em SP com escalas mais folgadas",
+      "texto": "Em 01/12, médias caem em SP, GO, MG e MS; frigoríficos maiores, com gado de parceria, testam preços menores, diz a Safras & Mercado; demanda ainda sustenta viés firme.",
+      "palavra": "arroba",
+      "fontes": [
+        {
+          "nome": "Floresta Notícias/Canal Rural",
+          "url": "https://www.florestanoticias.com/2026/12/01/boi-gordo-precos-da-arroba-caem-em-funcao-de-escalas-mais-confortaveis/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria",
+        "agro",
+        "construcao"
+      ],
+      "titulo": "IBGE divulga PIB do 3º trimestre com mediana de queda de 0,3%",
+      "texto": "Projeções para 02/12 (9h): transformação -1,4% (FGV Ibre), agropecuária -1,1%, investimento -2,1%, construção +1,7%, consumo das famílias +0,6%. Seria a primeira queda trimestral em cinco anos.",
+      "palavra": "PIB",
+      "fontes": [
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2026/12/ibge-divulga-hoje-pib-com-previsao-de-queda-no-3-trimestre/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -224,7 +355,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 01/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 02/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -244,9 +375,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,55",
-      "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 30/11/2026",
+      "valor": "R$ 5,57",
+      "cor": "down",
+      "sub": "Dólar PTAX venda · BCB · 01/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -336,131 +467,131 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "👷",
-          "txt": "Emprego travou: Caged de outubro criou só 3.271 vagas; revise metas de contratação."
+          "ico": "📉",
+          "txt": "PMI industrial em 43,4 e PIB do 3º trimestre projetado em -0,3%: planeje dezembro com demanda mais fraca."
+        },
+        {
+          "ico": "🏛️",
+          "txt": "Trabuco promete metas fiscais sem medidas; acompanhe o pacote da Fazenda antes de decisões de investimento."
+        },
+        {
+          "ico": "💵",
+          "txt": "Dólar voltou a R$ 5,59 em 01/12: proteja compras importadas do 1º trimestre."
         },
         {
           "ico": "🗓️",
-          "txt": "Escala 6x1 acaba em 16/12: atualize jornadas e envie ao eSocial até 15/01/2027."
-        },
-        {
-          "ico": "📈",
-          "txt": "Focus eleva IPCA de 2026 a 5,17%; Selic fica em 13,75% no fim do ano."
-        },
-        {
-          "ico": "📊",
-          "txt": "Acompanhe o PIB do 3º trimestre em 02/12 com a incerteza FGV em 119,6."
+          "txt": "Copom decide a Selic (13,75%) em 08 e 09/12."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "Emprego industrial já encolhe: sua fábrica está ajustando escala para o fim do 6x1 em 16/12?",
-        "quote": "O Caged de outubro criou só 3.271 vagas, o pior outubro desde 2020, com saldo negativo na indústria (MTE, 30/11).",
+        "prov": "PMI em 43,4 e encomendas em queda livre: sua produção de dezembro já foi recalibrada?",
+        "quote": "O PMI industrial caiu de 46,1 para 43,4 em novembro, o pior nível desde maio de 2020 (S&P Global, 01/12).",
         "edi": [
-          "A semana abre com sinal fraco para o emprego: o Caged de outubro somou 3.271 vagas, abaixo do piso das projeções (17 mil), e a indústria teve saldo negativo. A incerteza da economia medida pela FGV subiu 10,6 pontos em novembro, a 119,6, com o foco nas dúvidas fiscais do novo mandato.",
-          "No custo, o Focus de 30/11 levou o IPCA de 2026 a 5,17% e manteve a Selic em 13,75% no fim do ano; o dólar subiu 0,95%, a R$ 5,568. A Opep+ congelou cotas até março de 2027, com Brent a US$ 95,09 em 30/11. A Emenda 141/2026 reduz a jornada a 42 horas a partir de 16/12."
+          "A indústria entrou em dezembro em contração mais funda: o PMI da S&P Global recuou a 43,4, com a maior queda de novas encomendas em seis anos e meio, corte de emprego no ritmo mais forte em 13 meses e custos de insumos acelerando. Exportações caem pelo sétimo mês. O Caged de outubro já mostrava saldo negativo no setor.",
+          "Para o PIB do 3º trimestre, divulgado em 02/12, a mediana do mercado aponta queda de 0,3%, com transformação em -1,4% segundo o FGV Ibre. A fala de Trabuco em 01/12, sem medidas fiscais, levou o dólar a R$ 5,5865, o que encarece insumos importados."
         ],
         "acoes": [
           {
+            "ico": "📉",
+            "txt": "Ajuste o plano de produção de dezembro e janeiro à carteira real de pedidos, não à meta anual."
+          },
+          {
+            "ico": "💵",
+            "txt": "Proteja compras de insumos importados com o dólar acima de R$ 5,58."
+          },
+          {
             "ico": "🗓️",
-            "txt": "Feche as novas escalas de turno até 16/12 e envie ao eSocial até 15/01/2027."
-          },
-          {
-            "ico": "🛢️",
-            "txt": "Aproveite o Brent abaixo de US$ 100 para negociar contratos de energia e insumos de 2027."
-          },
-          {
-            "ico": "👷",
-            "txt": "Segure contratações não críticas até o PIB do 3º trimestre, em 02/12."
+            "txt": "Feche as escalas de 42 horas até 16/12 e envie ao eSocial até 15/01/2027."
           }
         ]
       },
       "comercio": {
-        "prov": "Loja física caiu 5,8% na Black Friday: seu Natal vai depender do online?",
-        "quote": "O ICVA mostrou alta nominal de 2,6% nas vendas da Black Friday, com lojas físicas em queda de 5,8% e e-commerce em alta de 21,4% (Cielo, 30/11).",
+        "prov": "Confiança do varejo no menor nível desde 2021: seu estoque de Natal está do tamanho certo?",
+        "quote": "O Icec da CNC caiu a 95,7 pontos em novembro, menor nível desde maio de 2021, e 79,1% dos empresários dizem que a economia piorou (01/12).",
         "edi": [
-          "O balanço da Cielo (30/11) confirma a migração para o online: no fim de semana da Black Friday o varejo total subiu só 0,8% nominal, com o físico em -6,0%. Supermercados (-6,1%) e móveis e eletro (-6,9%) recuaram; cosméticos (+7,4%) e turismo (+44,9%) cresceram.",
-          "O emprego no comércio ainda cresceu em outubro (+12.595 vagas no Caged), mas o total do país ficou em 3.271. Com o fim da escala 6x1 em 16/12, lojas terão de ajustar folgas em plena temporada de Natal; o Focus projeta IPCA de 5,17% em 2026."
+          "O empresário do comércio chega ao Natal mais pessimista: o Icec recuou 0,9% no mês e 4,9% em um ano, a quinta queda seguida. A CNC cita a jornada 5x2 a partir de 16/12, a transição da reforma tributária em janeiro e as remessas internacionais, que cresceram 62,8% em volume.",
+          "Em Belo Horizonte, a CDL projeta Natal só 1,6% maior e pediu adiar a nova jornada para janeiro, já que o pico de vendas vai de 18 a 24/12. Na Black Friday, o ICVA mostrou lojas físicas em -5,8%, enquanto o PIB do 3º trimestre deve vir negativo."
         ],
         "acoes": [
           {
-            "ico": "🛒",
-            "txt": "Leve estoque de Natal para o canal online, que cresceu 18,2% no fim de semana."
+            "ico": "📦",
+            "txt": "Compre reposição de Natal em lotes menores e mais frequentes."
           },
           {
             "ico": "🗓️",
-            "txt": "Monte escalas de Natal já com 42 horas semanais e duas folgas, válidas desde 16/12."
+            "txt": "Monte a escala de 18 a 24/12 já com 42 horas semanais e duas folgas."
           },
           {
-            "ico": "💄",
-            "txt": "Reforce cosméticos e higiene, a única categoria de loja que cresceu nos dois cortes do ICVA."
+            "ico": "🛒",
+            "txt": "Concentre ofertas no canal online, que cresceu enquanto a loja física caiu."
           }
         ]
       },
       "servicos": {
-        "prov": "Serviços seguram o emprego, mas por quanto tempo com jornada menor a partir de 16/12?",
-        "quote": "Serviços criaram 28.289 vagas em outubro, enquanto o saldo total do país foi de apenas 3.271 (Caged, 30/11).",
+        "prov": "Querosene sobe pelo quinto mês e a economia esfria: seu preço de dezembro cobre o custo?",
+        "quote": "A Petrobras reajustou o querosene de aviação em 0,8% em 01/12, completando cinco altas mensais que somam cerca de 40% desde agosto.",
         "edi": [
-          "Serviços foram o principal motor do emprego formal em outubro, num mês em que o país gerou só 3.271 vagas, o pior outubro desde 2020. Turismo e transporte lideraram a Black Friday no ICVA, com alta de 44,9% na sexta (Cielo, 30/11).",
-          "O eSocial deu prazo até 15/01/2027 para informar as novas jornadas da Emenda 141/2026, que limita a semana a 42 horas a partir de 16/12. A incerteza FGV em 119,6 e o Focus com IPCA de 5,17% mantêm o custo de capital alto."
+          "Serviços seguem sustentando o emprego (28.289 vagas em outubro no Caged), mas o ambiente piora: a mediana do mercado prevê PIB do 3º trimestre em -0,3%, e o Ibovespa caiu 2,08% em 01/12 após a fala de Trabuco sem medidas fiscais concretas.",
+          "No custo, o querosene de aviação subiu de novo em dezembro e o repasse às passagens depende das aéreas, em plena alta temporada. A jornada de 42 horas vale a partir de 16/12, o que pressiona escalas em bares, restaurantes e turismo."
         ],
         "acoes": [
           {
-            "ico": "🗓️",
-            "txt": "Recalcule a cobertura de turnos e o custo por hora com 42 horas semanais."
-          },
-          {
             "ico": "✈️",
-            "txt": "Turismo: aproveite a demanda vista na Black Friday para vender pacotes de verão."
+            "txt": "Turismo: feche tarifas aéreas de janeiro antes de novos repasses de combustível."
           },
           {
-            "ico": "🧾",
-            "txt": "Atualize todos os vínculos no eSocial (evento S-2206) antes de 15/01/2027."
+            "ico": "🗓️",
+            "txt": "Recalcule a cobertura de turnos de fim de ano com 42 horas semanais."
+          },
+          {
+            "ico": "💰",
+            "txt": "Revise preços de contratos anuais com reajuste pelo IPCA projetado em 5,17%."
           }
         ]
       },
       "agro": {
-        "prov": "Com quatro mercados novos e frango perto do recorde, sua exportação de 2027 está diversificada?",
-        "quote": "O Brasil abriu mercados para sorgo no Irã, trigo no Peru, amendoim na Nicarágua e carnes em São Cristóvão e Névis, somando 733 aberturas desde 2023 (30/11).",
+        "prov": "Arroba perto de R$ 400 com escalas folgando: hora de travar preço do boi?",
+        "quote": "A arroba em São Paulo recuou de R$ 401,50 para R$ 400,13 em 01/12, com escalas de abate mais confortáveis nos frigoríficos maiores (Safras & Mercado).",
         "edi": [
-          "O Peru passou a aceitar trigo brasileiro em grão e importa mais de 2 milhões de toneladas por ano; o Irã, maior destino do milho brasileiro, abriu-se ao sorgo. O frango embarcou 512,8 mil t em outubro (+2,3%) e o Cepea vê exportação de 2026 perto de 6 milhões de t, mas a ração subiu.",
-          "No emprego, a agropecuária fechou 10.359 vagas em outubro (Caged), efeito sazonal de entressafra. O dólar a R$ 5,568 em 30/11 sustenta receita em reais, e o Focus projeta R$ 5,60 no fim do ano."
+          "O boi abriu dezembro com leve recuo em SP, GO, MG e MS: grandes frigoríficos, com gado de parceria, testam preços menores, enquanto os menores seguem com escalas apertadas e a demanda ainda sustenta viés firme. O Brasil abriu quatro mercados em 30/11 e o frango exporta perto do recorde.",
+          "Para o PIB do 3º trimestre, divulgado em 02/12, analistas projetam agropecuária em -1,1%, efeito de entressafra. O dólar a R$ 5,5865 em 01/12 segue favorecendo a receita exportadora."
         ],
         "acoes": [
           {
-            "ico": "🌾",
-            "txt": "Produtores de trigo do Sul: avaliem tradings com acesso ao Peru."
-          },
-          {
-            "ico": "🐔",
-            "txt": "Avicultura: trave custo de milho e farelo antes da alta da ração avançar."
+            "ico": "🐂",
+            "txt": "Pecuaristas: avaliem travar parte da venda na B3 com o futuro de dezembro acima de R$ 400."
           },
           {
             "ico": "💱",
-            "txt": "Venda parte da safra a termo com dólar perto de R$ 5,60."
+            "txt": "Venda a termo parte da safra com o dólar perto de R$ 5,59."
+          },
+          {
+            "ico": "🌾",
+            "txt": "Mapeie compradores nos mercados recém-abertos (Irã, Peru, Nicarágua)."
           }
         ]
       },
       "construcao": {
-        "prov": "Construção já demite e a jornada cai a 42 horas em 16/12: seu cronograma de obra cabe na nova escala?",
-        "quote": "A construção civil teve saldo negativo de vagas em outubro, mês em que o Brasil criou só 3.271 empregos formais (Caged, 30/11).",
+        "prov": "Construção deve ser a exceção positiva do PIB: sua obra aproveita o fôlego antes da jornada menor?",
+        "quote": "Analistas projetam alta de 1,7% da construção no PIB do 3º trimestre, enquanto a economia como um todo deve recuar 0,3% (projeções para 02/12).",
         "edi": [
-          "O Caged de outubro mostrou construção e indústria com saldo negativo, num mês de 3.271 vagas no total. A Emenda 141/2026 entra em vigor em 16/12, com limite de 42 horas semanais e dois dias de repouso; o eSocial aceita a atualização até 15/01/2027.",
-          "No financiamento, o Focus manteve a Selic em 13,75% para o fim de 2026 e 13% em 2027, e elevou o IPCA de 2027 a 5,19%. A incerteza FGV subiu a 119,6 em novembro, o que pesa sobre lançamentos."
+          "A construção aparece como o setor que ainda cresce nas projeções para o PIB do 3º trimestre (+1,7%), em contraste com investimento total (-2,1%) e indústria de transformação (-1,4%). O Caged de outubro, porém, já registrou saldo negativo no setor.",
+          "O cenário de financiamento segue apertado, com Selic de 13,75% e Focus projetando IPCA de 5,17%. A jornada de 42 horas vale a partir de 16/12 e a transição da reforma tributária começa em janeiro, temas que o setor quer adiar."
         ],
         "acoes": [
           {
-            "ico": "🗓️",
-            "txt": "Refaça cronogramas de obra com 42 horas semanais a partir de 16/12."
-          },
-          {
             "ico": "🏗️",
-            "txt": "Priorize obras com funding contratado: a Selic segue em 13,75% até o fim do ano."
+            "txt": "Antecipe etapas críticas da obra para antes de 16/12, quando a jornada cai a 42 horas."
           },
           {
             "ico": "🧾",
-            "txt": "Envie as novas jornadas ao eSocial (S-2206) até 15/01/2027."
+            "txt": "Simule o impacto do IBS/CBS nos contratos que viram o ano."
+          },
+          {
+            "ico": "💵",
+            "txt": "Trave preço de aço e insumos importados com o dólar perto de R$ 5,59."
           }
         ]
       },
@@ -492,9 +623,10 @@
     "combustiveis": {
       "tipo": "risco",
       "status": "monitorar",
-      "texto": "Opep+ congela cotas até março de 2027 (29/11); Brent a US$ 95,09 em 30/11, abaixo do pico de US$ 120 do ano.",
+      "texto": "Querosene de aviação sobe 0,8% em 01/12; cinco altas desde agosto somam cerca de 40%.",
       "fontes": [
-        "TV Sim Brasil"
+        "TV Sim Brasil",
+        "The Rio Times"
       ]
     },
     "juros": {
@@ -516,27 +648,33 @@
     },
     "cambio": {
       "tipo": "risco",
-      "status": "monitorar",
-      "texto": "Dólar sobe 0,95% em 30/11, a R$ 5,568, e fecha novembro com alta de 2,28%; Ibovespa +6,21% no mês.",
+      "status": "em_curso",
+      "texto": "Em 01/12 dólar sobe a R$ 5,5865 e Ibovespa cai 2,08%, a 174.631 pontos, após fala de Trabuco.",
       "fontes": [
-        "Diário do Grande ABC"
+        "Diário do Grande ABC",
+        "Times Brasil"
       ]
     },
     "fiscal": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Incerteza FGV salta 10,6 pontos em novembro, a 119,6, puxada por dúvidas sobre a política fiscal do novo mandato.",
+      "texto": "Trabuco promete metas e dívida estável em 01/12, sem medidas; pacote paralelo do PT de até R$ 1 trilhão gera ruído.",
       "fontes": [
-        "O Povo"
+        "O Povo",
+        "Jornal do Comércio",
+        "Times Brasil"
       ]
     },
     "consumo": {
       "tipo": "risco",
       "status": "materializado",
-      "texto": "ICVA: Black Friday cresce só 2,6% nominal em 27/11; lojas físicas caem 5,8% e supermercados 6,1%.",
+      "texto": "Icec da CNC cai a 95,7 em novembro, menor desde 2021; CDL/BH projeta Natal só 1,6% maior.",
       "fontes": [
-        "Cielo"
-      ]
+        "Cielo",
+        "Cada Minuto",
+        "O Tempo"
+      ],
+      "materializado": true
     },
     "ecommerce": {
       "tipo": "oportunidade",
@@ -549,18 +687,28 @@
     "agro": {
       "tipo": "oportunidade",
       "status": "em_curso",
-      "texto": "Quatro mercados abertos em 30/11 (733 desde 2023); frango exporta 512,8 mil t em outubro, +2,3%.",
+      "texto": "Arroba recua a R$ 400,13 em SP em 01/12 com escalas folgadas, mas segue perto do recorde.",
       "fontes": [
         "NX1",
-        "Agrimídia"
+        "Agrimídia",
+        "Floresta Notícias"
+      ]
+    },
+    "atividade": {
+      "tipo": "risco",
+      "status": "materializado",
+      "texto": "PMI industrial cai a 43,4 em novembro, pior desde maio de 2020; mercado projeta PIB do 3º trimestre -0,3% (divulgação em 02/12).",
+      "fontes": [
+        "S&P Global",
+        "Brasil em Folhas"
       ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 01/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 02/12/2026",
     "ipca": "0,14%|Mês · acum. ano 4,10% · 12m 4,63% · meta 3,0% (teto 4,5%) · IBGE out/26 · Projeç",
-    "cambio": "R$ 5,55|Dólar PTAX venda · BCB · 30/11/2026",
+    "cambio": "R$ 5,57|Dólar PTAX venda · BCB · 01/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,2%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE set/26",
     "pim": "-0,8%|Produção física m/m · acum. ano 0,4% · IBGE set/26",

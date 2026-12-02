@@ -9912,6 +9912,74 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "PMI industrial cai a 43,4 em novembro, pior nível desde maio de 2020",
+    "palavra": "PMI",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Trabuco promete cumprir metas fiscais, conter gastos e estabilizar a dívida",
+    "palavra": "Trabuco",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 2,08% e dólar sobe a R$ 5,5865 após fala de Trabuco",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Confiança do comércio cai a 95,7 pontos, menor nível desde maio de 2021",
+    "palavra": "Icec",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "CDL/BH projeta Natal 1,6% maior e pede adiar a nova jornada para janeiro",
+    "palavra": "Natal",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Petrobras eleva querosene de aviação em 0,8% em dezembro",
+    "palavra": "querosene",
+    "tema": "combustiveis",
+    "setores": [
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Arroba do boi recua a R$ 400,13 em SP com escalas mais folgadas",
+    "palavra": "arroba",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "IBGE divulga PIB do 3º trimestre com mediana de queda de 0,3%",
+    "palavra": "PIB",
+    "tema": "atividade",
+    "setores": [
+     "transversal",
+     "industria",
+     "agro",
+     "construcao"
+    ]
    }
   ]
  }

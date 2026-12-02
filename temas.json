@@ -1,5 +1,5 @@
 {
- "versao": 28,
+ "versao": 29,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -827,7 +827,10 @@
   "CyberMonday": "ecommerce",
   "Espanha": "exterior",
   "Opep": "combustiveis",
-  "aberturas": "agro"
+  "aberturas": "agro",
+  "Icec": "consumo",
+  "Natal": "consumo",
+  "querosene": "combustiveis"
  },
  "leituras": [
   {
@@ -5626,7 +5629,13 @@
    "data": "2026-12-01",
    "semana": "2026-W49",
    "motivo": "palavras novas: aberturas→agro"
+  },
+  {
+   "versao": 29,
+   "data": "2026-12-02",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: Icec→consumo, Natal→consumo, querosene→combustiveis"
   }
  ],
- "atualizado_em": "2026-12-01T10:09:48.725577+00:00"
+ "atualizado_em": "2026-12-02T10:10:26.001796+00:00"
 }
