@@ -9980,6 +9980,79 @@
      "agro",
      "construcao"
     ]
+   },
+   {
+    "titulo": "PIB recua 0,4% no 3º trimestre, primeira queda desde 2021",
+    "palavra": "PIB",
+    "tema": "atividade",
+    "setores": [
+     "transversal",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Comércio cai 1,3% no PIB do 3º tri e consumo das famílias recua 0,1%",
+    "palavra": "comércio",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "PIB da construção cresce 2% no 3º tri; CBIC mantém alta de 1,2% em 2026",
+    "palavra": "construção",
+    "tema": "construcao",
+    "setores": [
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Soja cai 3,09% em Minas, a R$ 152,50; café recua a R$ 1.675",
+    "palavra": "soja",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Governo prepara PEC para conter despesas obrigatórias e quer votar ainda em 2026",
+    "palavra": "PEC",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 1,15%, a 172.625 pontos, após PIB; dólar fica em R$ 5,5873",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "IPC-Fipe sobe 0,50% em novembro e acumula 3,90% em 12 meses",
+    "palavra": "IPC-Fipe",
+    "tema": "inflacao",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Indústria sobe 1,0% no 3º tri, mas transformação cai 0,2% pela quarta vez",
+    "palavra": "transformação",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Agropecuária cresce 0,6% no 3º trimestre e 6,5% em um ano",
+    "palavra": "agropecuária",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

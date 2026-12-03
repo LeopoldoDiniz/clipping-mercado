@@ -1,0 +1,16 @@
+{
+  "clipping": [
+    {"setores": ["industria"], "titulo": "Indústria sobe 1,0% no 3º tri, mas transformação cai 0,2% pela quarta vez",
+     "texto": "No PIB de 02/12, alta veio de eletricidade, gás e água, extrativas e construção; extrativa cresce 11,6% em um ano com petróleo e gás.",
+     "palavra": "transformação", "tema": "atividade",
+     "fontes": [{"nome": "Click Petróleo e Gás", "url": "https://clickpetroleoegas.com.br/pib-recua-04-no-3o-trimestre-mas-extracao-de-petroleo-e-gas-faz-industria-extrativa-crescer-116-em-um-ano-flpc96"},
+                {"nome": "Brasil em Folhas", "url": "https://brasilemfolhas.com.br/2026/12/pib-da-industria-cresce-1-no-terceiro-trimestre-de-2026/"}]},
+    {"setores": ["agro"], "titulo": "Agropecuária cresce 0,6% no 3º trimestre e 6,5% em um ano",
+     "texto": "IBGE (02/12): café +20,1%, cana +5,1% e milho +2,7% compensam trigo -32,3%, laranja e algodão; no acumulado até setembro, agro lidera com +5,8%.",
+     "palavra": "agropecuária",
+     "fontes": [{"nome": "Canal Rural", "url": "https://www.canalrural.com.br/economia/pib-da-agropecuaria-avanca-06-no-terceiro-trimestre-de-2026/"},
+                {"nome": "MilkPoint", "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/pib-brasileiro-recua-04-no-terceiro-trimestre-mas-agropecuaria-cresce-06-243152/"}]}
+  ],
+  "leituras_temas": {},
+  "novos_temas": []
+}

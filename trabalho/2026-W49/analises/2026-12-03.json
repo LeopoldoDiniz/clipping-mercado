@@ -1,0 +1,48 @@
+{
+  "setores": {
+    "industria": {
+      "prov": "PIB confirma a quarta queda seguida da transformação: seu plano de 2027 ainda supõe retomada?",
+      "quote": "A indústria de transformação caiu 0,2% no 3º trimestre, a quarta queda trimestral seguida, enquanto o PIB recuou 0,4% (IBGE, 02/12).",
+      "edi": ["O PIB do 3º trimestre mostrou indústria geral em alta de 1,0%, mas puxada por eletricidade, gás e água, extrativas (+11,6% em um ano com petróleo e gás) e construção. A transformação recuou 0,2% e o investimento caiu 0,7%, com a taxa de investimento em 16,8% do PIB, abaixo dos 17,1% de um ano antes.", "O 4º trimestre começou pior: o PMI de novembro caiu a 43,4, o menor desde maio de 2020, com encomendas em queda. O governo prepara uma PEC de contenção de despesas, ainda sem valores, e o Copom decide a Selic de 13,75% em 08 e 09/12."],
+      "acoes": [{"ico": "📉", "txt": "Revise o orçamento de 2027 com base de demanda estável ou em queda, não de retomada."}, {"ico": "🏭", "txt": "Adie investimentos em capacidade nova; priorize manutenção e produtividade."}, {"ico": "🗓️", "txt": "Acompanhe o Copom de 08 e 09/12 antes de contratar crédito de longo prazo."}]
+    },
+    "comercio": {
+      "prov": "Comércio puxou a queda do PIB: seu Natal está planejado para um consumidor endividado?",
+      "quote": "O comércio recuou 1,3% no 3º trimestre e foi a atividade que mais pesou na queda de 0,4% do PIB (IBGE, 02/12).",
+      "edi": ["O consumo das famílias caiu 0,1%, segundo recuo seguido, e em setembro 29% da renda das famílias foi para juros e parcelas, nível recorde. O IPC-Fipe acelerou a 0,50% em novembro, com alimentação em alta de 1,16%, o que aperta ainda mais o orçamento.", "A confiança do comércio (Icec) já estava em 95,7 pontos, menor desde 2021, e a CDL/BH projeta Natal só 1,6% maior. A jornada de 42 horas a partir de 16/12 coincide com o pico de vendas de 18 a 24/12."],
+      "acoes": [{"ico": "📦", "txt": "Mantenha estoques de Natal enxutos e reponha em lotes menores."}, {"ico": "💳", "txt": "Ofereça parcelamento sem juros só onde a margem comporta; endividamento é recorde."}, {"ico": "🗓️", "txt": "Feche as escalas de 18 a 24/12 já com 42 horas semanais."}]
+    },
+    "servicos": {
+      "prov": "Serviços deixaram de segurar o PIB: sua empresa já sente a demanda cair?",
+      "quote": "Os serviços caíram 0,4% no 3º trimestre, com informação e comunicação em -2,3% (IBGE, 02/12).",
+      "edi": ["O setor, maior peso do PIB, foi o principal responsável pela primeira queda trimestral da economia desde 2021: comércio -1,3%, informação e comunicação -2,3% e administração pública -0,4%. Na comparação anual, o PIB ainda cresce 1,1%, mas analistas já falam em risco de recessão técnica se o 4º trimestre não reagir.", "Custos seguem pressionando: o IPC-Fipe de novembro subiu 0,50%, com despesas pessoais em 0,97%, e o querosene de aviação teve a quinta alta seguida em 01/12. O Ibovespa caiu 1,15% em 02/12 após o PIB."],
+      "acoes": [{"ico": "📊", "txt": "Monitore cancelamentos e renovações de contratos semanalmente até janeiro."}, {"ico": "💰", "txt": "Reajuste preços de dezembro olhando o IPC-Fipe de 0,50% e o custo da jornada menor."}, {"ico": "🗓️", "txt": "Ajuste escalas de turismo e alimentação fora do lar à jornada de 16/12."}]
+    },
+    "agro": {
+      "prov": "Agro foi um dos poucos a crescer no 3º tri: hora de travar margem antes da virada de ano?",
+      "quote": "A agropecuária cresceu 0,6% no 3º trimestre e 6,5% sobre um ano antes, com café em alta de 20,1% (IBGE, 02/12).",
+      "edi": ["O setor contrariou as projeções de queda (-1,1%) e liderou o acumulado do ano, com alta de 5,8% até setembro. Café, cana e milho compensaram perdas em trigo (-32,3%), laranja e algodão.", "No mercado físico, o dia 02/12 foi de baixa em Minas: soja -3,09%, a R$ 152,50, e café -1,41%, a R$ 1.675 a saca (BBM). A arroba em SP oscila perto de R$ 400 e o dólar ao redor de R$ 5,59 segue favorecendo a receita exportadora."],
+      "acoes": [{"ico": "🌱", "txt": "Venda a termo parte da soja da nova safra com o dólar perto de R$ 5,59."}, {"ico": "☕", "txt": "Cafeicultores: aproveitem a alta de 18% no ano para travar parte da próxima safra."}, {"ico": "🐂", "txt": "Avalie hedge da arroba na B3 enquanto o preço segue perto de R$ 400."}]
+    },
+    "construcao": {
+      "prov": "Construção cresceu 2% com o PIB em queda: o fôlego dura com juros de 13,75%?",
+      "quote": "O PIB da construção cresceu 2% no 3º trimestre, enquanto a economia recuou 0,4% (IBGE, 02/12); a CBIC manteve projeção de 1,2% para 2026.",
+      "edi": ["Infraestrutura e habitação popular sustentam o setor: a alta de 2% veio sobre o 2º trimestre e sobre o 3º trimestre de 2025. Mas a sondagem CNI/CBIC caiu a 45,9 pontos, e 40% dos empresários apontam os juros como principal problema, maior fatia desde 2023.", "O investimento total da economia recuou 0,7% no trimestre. A jornada de 42 horas a partir de 16/12 e a transição da reforma tributária em janeiro pressionam custos e cronogramas."],
+      "acoes": [{"ico": "🏗️", "txt": "Priorize obras de infraestrutura e MCMV, que sustentam a demanda."}, {"ico": "📅", "txt": "Antecipe etapas críticas para antes de 16/12, quando a jornada cai a 42 horas."}, {"ico": "💰", "txt": "Revise o financiamento de lançamentos de médio e alto padrão com Selic de 13,75%."}]
+    },
+    "ecommerce": {
+      "prov": "Consumo das famílias caiu de novo no 3º tri: o online segue ganhando fatia no Natal?",
+      "quote": "O consumo das famílias recuou 0,1% no 3º trimestre, o segundo recuo seguido, e o comércio caiu 1,3% (IBGE, 02/12).",
+      "edi": ["O PIB confirmou o consumo enfraquecido, mas a Black Friday mostrou o online ganhando participação: +21,4% no ICVA na sexta, contra -5,8% das lojas físicas. O ticket médio menor indica consumidor mais seletivo e endividado, com 29% da renda comprometida com juros e parcelas.", "A alimentação subiu 1,16% no IPC-Fipe de novembro, competindo pelo orçamento de presentes. A jornada de 42 horas a partir de 16/12 afeta centros de distribuição no pico do Natal."],
+      "acoes": [{"ico": "📦", "txt": "Dimensione CDs e atendimento para o Natal já com a jornada de 42 horas."}, {"ico": "🎁", "txt": "Foque em itens de ticket médio baixo e frete grátis por valor mínimo."}, {"ico": "💳", "txt": "Teste Pix com desconto contra parcelamento longo para preservar margem."}]
+    }
+  },
+  "panorama": {
+    "acoes": [
+      {"ico": "📉", "txt": "PIB caiu 0,4% no 3º trimestre, primeira queda desde 2021: planeje o início de 2027 sem contar com retomada."},
+      {"ico": "🏛️", "txt": "Governo prepara PEC de contenção de despesas para votar ainda em 2026; acompanhe o texto."},
+      {"ico": "🛒", "txt": "Comércio (-1,3%) e consumo (-0,1%) recuaram: Natal tende a ser mais fraco."},
+      {"ico": "🗓️", "txt": "Copom decide a Selic (13,75%) em 08 e 09/12."}
+    ]
+  }
+}

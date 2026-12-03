@@ -1,5 +1,5 @@
 {
- "versao": 29,
+ "versao": 31,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -830,7 +830,9 @@
   "aberturas": "agro",
   "Icec": "consumo",
   "Natal": "consumo",
-  "querosene": "combustiveis"
+  "querosene": "combustiveis",
+  "IPC-Fipe": "inflacao",
+  "transformação": "atividade"
  },
  "leituras": [
   {
@@ -5635,7 +5637,19 @@
    "data": "2026-12-02",
    "semana": "2026-W49",
    "motivo": "palavras novas: Icec→consumo, Natal→consumo, querosene→combustiveis"
+  },
+  {
+   "versao": 30,
+   "data": "2026-12-03",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: IPC-Fipe→inflacao"
+  },
+  {
+   "versao": 31,
+   "data": "2026-12-03",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: transformação→atividade"
   }
  ],
- "atualizado_em": "2026-12-02T10:10:26.001796+00:00"
+ "atualizado_em": "2026-12-03T10:10:56.489512+00:00"
 }
