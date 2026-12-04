@@ -1,0 +1,38 @@
+{"setores": {
+  "industria": {
+    "prov": "Produção caiu pelo sexto mês e voltou abaixo do pré-pandemia: seu estoque está dimensionado para isso?",
+    "quote": "A produção industrial caiu 0,2% em outubro, contra expectativa de alta de 0,5%, e acumula perda de 4,5% desde maio (IBGE, 03/12).",
+    "edi": ["Na comparação com outubro de 2025 a queda foi de 2,8%, a pior da sequência, e o ano já está em -0,1%. Bens duráveis caíram 2,6% e bens de capital 0,8%; veículos (-2,0%) e metalurgia (-3,4%) lideraram as perdas entre 15 dos 25 ramos em queda. O PIB do 3º trimestre já mostrara a quarta queda seguida da transformação.", "Novembro não aponta virada: o PMI industrial caiu a 43,4, pior desde maio de 2020. O dólar subiu 1,77% em 03/12, a R$ 5,6864, encarecendo insumos importados, e o Copom decide a Selic de 13,75% em 08 e 09/12."],
+    "acoes": [{"ico": "📦", "txt": "Reduza estoques de produto acabado; a demanda de duráveis segue em queda."}, {"ico": "💱", "txt": "Proteja compras de insumos importados com o dólar acima de R$ 5,68."}, {"ico": "🗓️", "txt": "Acompanhe o Copom de 08 e 09/12 antes de contratar crédito de longo prazo."}]
+  },
+  "comercio": {
+    "prov": "CNC prevê Natal quase estável: seu plano de vendas ainda supõe crescimento?",
+    "quote": "A CNC projeta Natal de R$ 103,7 bilhões, alta real de só 0,4% sobre 2025, com 103,3 mil temporários (03/12).",
+    "edi": ["A projeção confirma o quadro do PIB, em que o comércio caiu 1,3% no 3º trimestre e o consumo das famílias recuou 0,1%. Vestuário deve liderar com R$ 36,3 bilhões e supermercados com R$ 32,3 bilhões; a efetivação de temporários, de 3,2%, é a menor em sete anos.", "O dólar a R$ 5,6864 em 03/12 pressiona importados, e a produção de duráveis caiu 2,6% em outubro. A jornada de 42 horas a partir de 16/12 coincide com o pico de vendas."],
+    "acoes": [{"ico": "📦", "txt": "Mantenha estoques de Natal enxutos e reponha em lotes menores."}, {"ico": "👕", "txt": "Concentre ações promocionais em vestuário e supermercado, que lideram a projeção."}, {"ico": "🗓️", "txt": "Feche as escalas de 18 a 24/12 já com 42 horas semanais."}]
+  },
+  "servicos": {
+    "prov": "PMI de serviços melhorou, mas segue abaixo de 50: sua carteira de pedidos acompanha?",
+    "quote": "O PMI de serviços subiu a 46,8 em novembro, de 44,5, mas os novos pedidos caíram no ritmo mais forte desde meados de 2020 (S&P Global, 03/12).",
+    "edi": ["É o terceiro mês de contração. A S&P Global cita demanda fraca, inflação elevada e concorrência; os custos operacionais subiram no maior ritmo em três meses e o otimismo caiu ao menor nível em cinco meses. No PIB do 3º trimestre, serviços recuaram 0,4%.", "O dólar subiu 1,77% em 03/12, a R$ 5,6864, e a bolsa caiu pela terceira sessão com a tensão fiscal, o que tende a adiar decisões de contratação de serviços por empresas."],
+    "acoes": [{"ico": "📊", "txt": "Monitore cancelamentos e renovações de contratos semanalmente até janeiro."}, {"ico": "💰", "txt": "Repasse custos de forma seletiva; demanda fraca limita reajustes amplos."}, {"ico": "🗓️", "txt": "Ajuste escalas de turismo e alimentação fora do lar à jornada de 16/12."}]
+  },
+  "agro": {
+    "prov": "Arroba com maior média real em 32 anos: hora de travar preço?",
+    "quote": "O boi gordo teve média de R$ 394,55 por arroba em novembro, a maior em termos reais desde 1994 (Cepea, 03/12).",
+    "edi": ["A alta foi de 3,95% sobre outubro, sustentada por oferta curta e exportações; em 03/12 o indicador ficou em R$ 397,70. Suíno caiu em SC e PR e o frango ficou estável. Soja em Paranaguá recuou 0,14%, a R$ 165,91, e o trigo segue estável ou em queda.", "O dólar a R$ 5,6864 em 03/12 favorece a receita exportadora. O risco é de custo: o diesel da Petrobras está 239 dias sem reajuste, com defasagem de 11% a 25% e Brent a US$ 95, e a subvenção vale só até o fim de dezembro."],
+    "acoes": [{"ico": "🐂", "txt": "Avalie hedge da arroba na B3 com o preço perto de R$ 400."}, {"ico": "🌱", "txt": "Venda a termo parte da soja aproveitando o dólar acima de R$ 5,68."}, {"ico": "⛽", "txt": "Antecipe compra de diesel para a colheita antes do fim da subvenção em dezembro."}]
+  },
+  "construcao": {
+    "prov": "Construção cresce, mas a indústria de insumos encolhe: seus custos de obra estão travados?",
+    "quote": "O PIB da construção cresceu 2% no 3º trimestre, mas a produção industrial caiu 0,2% em outubro e 2,8% em um ano (IBGE, 03/12).",
+    "edi": ["Infraestrutura e habitação popular sustentam o setor, e a CBIC mantém projeção de 1,2% para 2026. A sondagem CNI/CBIC, porém, caiu a 45,9 pontos, com 40% dos empresários citando juros como principal problema.", "O dólar subiu 1,77% em 03/12, a R$ 5,6864, e a defasagem do diesel (11% a 25%) é risco de custo para frete e máquinas. A jornada de 42 horas a partir de 16/12 pressiona cronogramas."],
+    "acoes": [{"ico": "🏗️", "txt": "Priorize obras de infraestrutura e MCMV, que sustentam a demanda."}, {"ico": "📑", "txt": "Feche contratos de aço e insumos importados antes de nova alta do dólar."}, {"ico": "📅", "txt": "Antecipe etapas críticas para antes de 16/12, quando a jornada cai a 42 horas."}]
+  }
+},
+"panorama": {"acoes": [
+  {"ico": "🏭", "txt": "Produção industrial caiu 0,2% em outubro e voltou abaixo do pré-pandemia: o 4º trimestre começa fraco."},
+  {"ico": "💱", "txt": "Dólar subiu 1,77%, a R$ 5,6864, em 03/12 com dúvidas sobre o pacote fiscal: proteja compras em moeda estrangeira."},
+  {"ico": "🛒", "txt": "CNC projeta Natal de R$ 103,7 bi, alta real de 0,4%: planeje vendas de fim de ano sem crescimento."},
+  {"ico": "🗓️", "txt": "Copom decide a Selic (13,75%) em 08 e 09/12."}
+]}}

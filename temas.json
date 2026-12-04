@@ -1,5 +1,5 @@
 {
- "versao": 31,
+ "versao": 32,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -832,7 +832,8 @@
   "Natal": "consumo",
   "querosene": "combustiveis",
   "IPC-Fipe": "inflacao",
-  "transformação": "atividade"
+  "transformação": "atividade",
+  "pisos": "fiscal"
  },
  "leituras": [
   {
@@ -5649,7 +5650,13 @@
    "data": "2026-12-03",
    "semana": "2026-W49",
    "motivo": "palavras novas: transformação→atividade"
+  },
+  {
+   "versao": 32,
+   "data": "2026-12-04",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: pisos→fiscal"
   }
  ],
- "atualizado_em": "2026-12-03T10:10:56.489512+00:00"
+ "atualizado_em": "2026-12-04T10:08:37.029594+00:00"
 }

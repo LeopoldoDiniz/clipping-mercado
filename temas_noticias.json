@@ -10053,6 +10053,79 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Produção industrial cai 0,2% em outubro e fica abaixo do pré-pandemia",
+    "palavra": "PIM",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "PMI de serviços sobe a 46,8 em novembro, mas segue em contração",
+    "palavra": "PMI",
+    "tema": "atividade",
+    "setores": [
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "CNC projeta Natal de R$ 103,7 bilhões, alta real de só 0,4%",
+    "palavra": "Natal",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Mercado Livre diz ter 40% a 43% do e-commerce, mais que o dobro da Shopee",
+    "palavra": "MercadoLivre",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Dólar sobe 1,77%, a R$ 5,6864, e Ibovespa cai 1,11% com tensão fiscal",
+    "palavra": "dólar",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Planalto nega ter cogitado pôr saúde e educação sob teto do arcabouço",
+    "palavra": "pisos",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Brent a US$ 95 pressiona diesel da Petrobras, sem reajuste há 239 dias",
+    "palavra": "diesel",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Boi gordo tem em novembro maior média real em 32 anos, R$ 394,55",
+    "palavra": "boi",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Soja em Paranaguá recua 0,14%, a R$ 165,91; trigo estável no Paraná",
+    "palavra": "soja",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

@@ -117,5 +117,37 @@
     "noticias_novas": 2,
     "total_semana": 26,
     "gatilhos": {}
+  },
+  {
+    "data": "2026-12-04",
+    "em": "2026-12-04T10:08:46.991010+00:00",
+    "noticias_novas": 9,
+    "total_semana": 35,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,61",
+        "tema materializou: atividade",
+        "tema materializou: cambio"
+      ],
+      "industria": [
+        "indicador PIM (Indústria) atualizado: -0,2%",
+        "tema materializou: atividade"
+      ],
+      "servicos": [
+        "tema materializou: atividade",
+        "tema materializou: cambio"
+      ],
+      "agro": [
+        "tema materializou: atividade",
+        "3 notícias novas no setor"
+      ],
+      "construcao": [
+        "tema materializou: atividade"
+      ],
+      "comercio": [
+        "tema materializou: atividade"
+      ]
+    }
   }
 ]
