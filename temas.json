@@ -1,5 +1,5 @@
 {
- "versao": 32,
+ "versao": 33,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -833,7 +833,9 @@
   "querosene": "combustiveis",
   "IPC-Fipe": "inflacao",
   "transformação": "atividade",
-  "pisos": "fiscal"
+  "pisos": "fiscal",
+  "pobreza": "trabalho",
+  "Anec": "agro"
  },
  "leituras": [
   {
@@ -5656,7 +5658,13 @@
    "data": "2026-12-04",
    "semana": "2026-W49",
    "motivo": "palavras novas: pisos→fiscal"
+  },
+  {
+   "versao": 33,
+   "data": "2026-12-05",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: pobreza→trabalho, Anec→agro"
   }
  ],
- "atualizado_em": "2026-12-04T10:08:37.029594+00:00"
+ "atualizado_em": "2026-12-05T10:08:50.224156+00:00"
 }

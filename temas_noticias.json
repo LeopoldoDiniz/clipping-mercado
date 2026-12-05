@@ -10126,6 +10126,72 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,25%, quarta baixa seguida, e dólar sobe a R$ 5,708",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Governo adia para a próxima semana o envio da segunda etapa do pacote fiscal",
+    "palavra": "PEC",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Pobreza cai a 24,8% em 2025, menor nível desde 2012, diz IBGE",
+    "palavra": "pobreza",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Diesel S-10 cai 0,4% nas bombas, a R$ 7,19; gasolina estável em R$ 6,47",
+    "palavra": "ANP",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "TikTok Shop cresce 520% na Black Friday da Social Digital Commerce",
+    "palavra": "TikTok",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Anec corta exportação de milho de 2026 para 41 milhões de t; soja vai a 114 milhões",
+    "palavra": "Anec",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Milho recua em todas as praças na semana; média nacional cai 2,42%, a R$ 63,75",
+    "palavra": "milho",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Turismo movimenta R$ 7,7 bilhões na economia fluminense, diz IFec RJ",
+    "palavra": "turismo",
+    "tema": "atividade",
+    "setores": [
+     "servicos"
+    ]
    }
   ]
  }

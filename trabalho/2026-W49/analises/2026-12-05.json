@@ -1,0 +1,86 @@
+{"setores": {
+  "industria": {
+    "prov": "Pacote fiscal adiado e dólar a R$ 5,70: suas compras de insumo importado estão protegidas?",
+    "quote": "O dólar subiu 3,50% na semana e fechou a R$ 5,708 em 04/12, quinta alta seguida, após o adiamento do pacote fiscal (InfoMoney).",
+    "edi": [
+      "A semana combinou atividade fraca e câmbio pior: a produção industrial caiu 0,2% em outubro, perdeu 4,5% desde maio, e o PMI industrial de novembro foi a 43,4, pior desde maio de 2020. Em 04/12 o governo adiou para a semana seguinte a segunda etapa do pacote fiscal, e o Ibovespa fechou a semana com queda de 3,56%.",
+      "A Síntese de Indicadores Sociais mostrou pobreza de 24,8% em 2025, a menor desde 2012, o que sustenta a demanda de bens básicos. O Copom decide a Selic de 13,75% em 08 e 09/12."
+    ],
+    "acoes": [
+      {"ico": "💱", "txt": "Proteja compras de insumos importados com o dólar acima de R$ 5,70."},
+      {"ico": "📦", "txt": "Mantenha estoques de duráveis enxutos; a produção segue em queda."},
+      {"ico": "🗓️", "txt": "Acompanhe o pacote fiscal (previsto para 07/12) e o Copom de 08 e 09/12 antes de contratar crédito longo."}
+    ]
+  },
+  "comercio": {
+    "prov": "Menos pobreza, Natal fraco: onde está o consumidor de dezembro?",
+    "quote": "A pobreza caiu a 24,8% em 2025, menor nível desde 2012, com 3,4 milhões de pessoas a menos nessa condição (IBGE, 04/12).",
+    "edi": [
+      "A renda do trabalho responde por 75,1% do rendimento dos domicílios, o que dá base para o consumo popular. No curto prazo, porém, a CNC projeta Natal de R$ 103,7 bilhões, alta real de só 0,4%, e o comércio caiu 1,3% no PIB do 3º trimestre.",
+      "O dólar a R$ 5,708 em 04/12 encarece importados, e o diesel S-10 caiu 0,4% nas bombas, a R$ 7,19, aliviando pouco o frete. A jornada de 42 horas vale a partir de 16/12, no pico de vendas."
+    ],
+    "acoes": [
+      {"ico": "🛒", "txt": "Reforce mix de itens básicos e ticket baixo para o público de menor renda."},
+      {"ico": "📦", "txt": "Reponha estoques de Natal em lotes menores; a projeção real é de +0,4%."},
+      {"ico": "🗓️", "txt": "Feche as escalas de 18 a 24/12 já com 42 horas semanais."}
+    ]
+  },
+  "servicos": {
+    "prov": "Turismo gera bilhões no Rio, mas o setor segue em contração: sua temporada está precificada?",
+    "quote": "O turismo movimentou R$ 7,7 bilhões na economia fluminense e contribuiu com R$ 3,7 bilhões para o PIB do estado (IFec RJ, 04/12).",
+    "edi": [
+      "O dado regional contrasta com o PMI de serviços de novembro, 46,8, ainda em contração, com novos pedidos caindo no ritmo mais forte desde meados de 2020. A pobreza em 24,8% em 2025, a menor desde 2012, amplia a base de consumidores de serviços pessoais.",
+      "O mercado financeiro piorou: Ibovespa caiu 3,56% na semana e o dólar subiu 3,50%, a R$ 5,708, com o pacote fiscal adiado para a semana de 07/12."
+    ],
+    "acoes": [
+      {"ico": "🏨", "txt": "Ajuste tarifas da alta temporada com base em ocupação, não em reajuste linear."},
+      {"ico": "📊", "txt": "Monitore cancelamentos de contratos corporativos semanalmente até janeiro."},
+      {"ico": "🗓️", "txt": "Ajuste escalas de turismo e alimentação fora do lar à jornada de 16/12."}
+    ]
+  },
+  "agro": {
+    "prov": "Milho cai em todas as praças e exportação é revista para baixo: vale segurar o grão?",
+    "quote": "A Anec cortou a exportação de milho de 2026 para 41 milhões de toneladas; de janeiro a outubro foram 25,1 milhões, 4,6 milhões a menos que em 2025 (04/12).",
+    "edi": [
+      "O preço médio do milho caiu 2,42% na semana, a R$ 63,75 por saca, com quedas de até 5,45% em Rondonópolis (Safras, 04/12). A soja vai na direção oposta: 107,4 milhões de toneladas embarcadas até outubro e projeção de 114 milhões no ano.",
+      "O boi gordo teve em novembro a maior média real em 32 anos, R$ 394,55. O dólar a R$ 5,708 ajuda a receita exportadora, e o diesel S-10 recuou 0,4%, a R$ 7,19, mas a subvenção vence no fim de dezembro."
+    ],
+    "acoes": [
+      {"ico": "🌽", "txt": "Escalone vendas de milho e avalie armazenagem enquanto a paridade de exportação está fraca."},
+      {"ico": "🌱", "txt": "Venda a termo parte da soja aproveitando o dólar acima de R$ 5,70."},
+      {"ico": "⛽", "txt": "Antecipe compra de diesel para a colheita antes do fim da subvenção em dezembro."}
+    ]
+  },
+  "construcao": {
+    "prov": "Juros e dólar sobem com pacote adiado: seu cronograma aguenta financiamento mais caro?",
+    "quote": "O Ibovespa perdeu 3,56% na semana e o dólar subiu 3,50%, a R$ 5,708, em 04/12, com o pacote fiscal adiado (InfoMoney).",
+    "edi": [
+      "O PIB da construção cresceu 2% no 3º trimestre e a CBIC mantém alta de 1,2% em 2026, sustentada por infraestrutura e MCMV. A queda da pobreza a 24,8% em 2025 (IBGE, 04/12) reforça a demanda de habitação popular.",
+      "O risco está no custo: dólar acima de R$ 5,70 encarece aço e insumos importados, e a jornada de 42 horas a partir de 16/12 pressiona cronogramas. O Copom decide a Selic de 13,75% em 08 e 09/12."
+    ],
+    "acoes": [
+      {"ico": "🏗️", "txt": "Priorize obras de MCMV e infraestrutura, que sustentam a demanda."},
+      {"ico": "📑", "txt": "Feche contratos de aço e insumos importados antes de nova alta do dólar."},
+      {"ico": "📅", "txt": "Antecipe etapas críticas para antes de 16/12, quando a jornada cai a 42 horas."}
+    ]
+  },
+  "ecommerce": {
+    "prov": "TikTok Shop cresce 520% na Black Friday: o social commerce já está no seu plano de Natal?",
+    "quote": "A Social Digital Commerce registrou alta de 520% nas vendas diárias no TikTok Shop e de 1.000% na Amazon entre 22 e 30/11, ante o fim de outubro (Mercado & Consumo, 04/12).",
+    "edi": [
+      "No Mercado Livre a alta foi de 260%, e o faturamento diário da operação subiu 324%, com 95% dos pedidos faturados no mesmo dia. O resultado de operadoras contrasta com a média do mercado: a Neotrust apurou alta de só 4,4% nos quatro dias da Black Friday.",
+      "O dólar a R$ 5,708 em 04/12 encarece eletrônicos importados, e a jornada de 42 horas a partir de 16/12 afeta centros de distribuição no pico do Natal."
+    ],
+    "acoes": [
+      {"ico": "📱", "txt": "Teste live commerce e vitrine no TikTok Shop para a campanha de Natal."},
+      {"ico": "📦", "txt": "Dimensione CDs e atendimento para o Natal já com a jornada de 42 horas."},
+      {"ico": "💱", "txt": "Revise preços de importados com o dólar acima de R$ 5,70."}
+    ]
+  }
+},
+"panorama": {"acoes": [
+  {"ico": "💱", "txt": "Dólar subiu 3,50% na semana, a R$ 5,708, e Ibovespa caiu 3,56% com o pacote fiscal adiado: proteja compras em moeda estrangeira."},
+  {"ico": "🏛️", "txt": "Segunda etapa do pacote fiscal deve chegar ao Congresso na semana de 07/12, antes do recesso de 17/12."},
+  {"ico": "👥", "txt": "Pobreza caiu a 24,8% em 2025, menor desde 2012 (IBGE): base de consumo popular mais larga."},
+  {"ico": "🗓️", "txt": "Copom decide a Selic (13,75%) em 08 e 09/12; IPCA de novembro sai em 11/12."}
+]}}
