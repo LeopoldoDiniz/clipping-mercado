@@ -1,0 +1,36 @@
+{
+  "clipping": [
+    {"setores": ["transversal"], "titulo": "Economistas veem risco crescente de recessão técnica em 2027; XP corta PIB a 0,3%",
+     "texto": "Estadão/Seu Dinheiro (05/12): após PIB do 3º tri -0,4%, consenso prevê nova contração de 0,2% em 2027; XP reduziu PIB 2027 de 1% para 0,3%; quatro ou cinco casas já projetam queda.",
+     "palavra": "recessão", "tema": "atividade",
+     "fontes": [{"nome": "Seu Dinheiro", "url": "https://www.seudinheiro.com/2026/economia/da-desaceleracao-a-recessao-economistas-veem-risco-crescente-para-a-economia-brasileira-em-2027-mlim/"}]},
+    {"setores": ["transversal"], "titulo": "OCDE corta crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027",
+     "texto": "OCDE (05/12) cita condições financeiras restritivas, juros altos e inflação; prevê inflação média de 4,7% em 2026 e recuperação a 2% só em 2028, enquanto eleva o PIB mundial a 3,2%.",
+     "palavra": "OCDE", "tema": "atividade",
+     "fontes": [{"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/05/ocde-reduz-previsao-crescimento-brasil"},
+                {"nome": "Brasil em Folhas", "url": "https://brasilemfolhas.com.br/2026/12/ocde-reduz-projecoes-de-crescimento-do-pib-do-brasil/"}]},
+    {"setores": ["transversal", "industria", "agro"], "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro",
+     "texto": "Secex/MDIC: exportações de US$ 35 bi (+24,4%) e importações de US$ 27,4 bi (+22,2%); agropecuária exportou 19,1% mais. Superávit acumulado no ano chega a US$ 78,5 bi.",
+     "palavra": "balança", "tema": "exterior",
+     "fontes": [{"nome": "AC24 Agro", "url": "https://ac24agro.com/2026/12/05/superavit-brasil-novembro-2026/"}]},
+    {"setores": ["agro", "transversal"], "titulo": "Exportações aos EUA sobem 45,5% em novembro, puxadas por carne bovina (+178%)",
+     "texto": "Secex (05/12): vendas aos EUA somam US$ 3,77 bi; mesmo assim, Brasil tem déficit de US$ 352 milhões no mês e US$ 5,5 bi de janeiro a novembro com o país.",
+     "palavra": "EUA", "tema": "exterior",
+     "fontes": [{"nome": "O Cafezinho", "url": "https://www.ocafezinho.com/2026-12-05/brasil-vende-455-mais-aos-eua-em-novembro-mas-mantem-deficit"},
+                {"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/05/exportacoes-brasil-eua-sobem-45-5-novembro"}]},
+    {"setores": ["transversal", "industria"], "titulo": "Lula acusa sócios do Mercosul de violar o bloco e propõe rever regras de origem",
+     "texto": "Na 69ª cúpula (04/12), Lula disse que acordos individuais, como o da Argentina com os EUA, cruzam 'linha vermelha'; propôs mais controle alfandegário e rever linhas da Tarifa Externa Comum.",
+     "palavra": "Mercosul", "tema": "exterior",
+     "fontes": [{"nome": "Tribuna do Sertão", "url": "https://www.tribunadosertao.com.br/financas/2026/12/05/1037903-lula-critica-paises-do-mercosul-e-ameaca-rever-acordos-comerciais"}]},
+    {"setores": ["agro"], "titulo": "Chuva até 80% abaixo da média no Matopiba ameaça soja 2026/27",
+     "texto": "EarthDaily (23/11 a 02/12): Mato Grosso teve chuva 30% a 50% abaixo da média histórica, com umidade do solo baixa; Paraná, Goiás e MS estão acima da média.",
+     "palavra": "chuva", "tema": "agro",
+     "fontes": [{"nome": "Dinheiro Rural", "url": "https://dinheirorural.com.br/falta-chuva-soja-mato-grosso-matopiba-safra-2026-2027"}]}
+  ],
+  "leituras_temas": {
+    "atividade": {"tipo": "risco", "status": "materializado", "texto": "OCDE corta PIB 2026 a 1,8% e 2027 a 1,6% (05/12); XP reduz 2027 a 0,3% e economistas veem risco de recessão técnica.", "fontes": ["OCDE", "Seu Dinheiro"]},
+    "exterior": {"tipo": "oportunidade", "status": "materializado", "texto": "Balança tem superávit de US$ 7,7 bi em novembro, exportações +24,4%; vendas aos EUA +45,5% com carne +178% (Secex, 04/12).", "fontes": ["Secex/MDIC"]},
+    "agro": {"tipo": "risco", "status": "monitorar", "texto": "Chuva 30% a 50% abaixo da média em MT e até 80% no Matopiba (EarthDaily, 23/11 a 02/12) ameaça soja 2026/27.", "fontes": ["Dinheiro Rural", "EarthDaily"]}
+  },
+  "novos_temas": []
+}

@@ -10192,6 +10192,58 @@
     "setores": [
      "servicos"
     ]
+   },
+   {
+    "titulo": "Economistas veem risco crescente de recessão técnica em 2027; XP corta PIB a 0,3%",
+    "palavra": "recessão",
+    "tema": "atividade",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "OCDE corta crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027",
+    "palavra": "OCDE",
+    "tema": "atividade",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro",
+    "palavra": "balança",
+    "tema": "exterior",
+    "setores": [
+     "transversal",
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Exportações aos EUA sobem 45,5% em novembro, puxadas por carne bovina (+178%)",
+    "palavra": "EUA",
+    "tema": "exterior",
+    "setores": [
+     "agro",
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Lula acusa sócios do Mercosul de violar o bloco e propõe rever regras de origem",
+    "palavra": "Mercosul",
+    "tema": "exterior",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Chuva até 80% abaixo da média no Matopiba ameaça soja 2026/27",
+    "palavra": "chuva",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

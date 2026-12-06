@@ -1,0 +1,73 @@
+{"setores": {
+  "industria": {
+    "prov": "OCDE e XP cortam o PIB e a balança bate US$ 7,7 bi: dá para compensar o mercado interno com exportação?",
+    "quote": "A balança comercial teve superávit de US$ 7,7 bilhões em novembro, com exportações de US$ 35 bilhões, alta de 24,4% (Secex/MDIC, 04/12).",
+    "edi": [
+      "O mercado interno esfria: a produção industrial caiu 0,2% em outubro, o PMI industrial de novembro ficou em 43,4 e a OCDE cortou o PIB do Brasil para 1,8% em 2026 e 1,6% em 2027 (05/12). A XP reduziu o PIB de 2027 de 1% para 0,3%, e economistas já veem risco de recessão técnica.",
+      "Lá fora há espaço: as exportações subiram 24,4% em novembro e as vendas aos EUA, 45,5%. Na cúpula de 04/12, Lula propôs rever regras de origem do Mercosul e linhas da Tarifa Externa Comum, tema a acompanhar para quem importa insumos da região. O Copom decide a Selic de 13,75% em 08 e 09/12."
+    ],
+    "acoes": [
+      {"ico": "🚢", "txt": "Avalie redirecionar parte da produção para exportação com o dólar acima de R$ 5,70."},
+      {"ico": "📦", "txt": "Planeje 2027 com PIB perto de zero; mantenha estoques e investimentos enxutos."},
+      {"ico": "🌎", "txt": "Mapeie insumos do Mercosul expostos a mudança nas regras de origem."}
+    ]
+  },
+  "comercio": {
+    "prov": "OCDE corta o PIB e economistas falam em recessão em 2027: seu plano de compras do 1º trimestre já considera isso?",
+    "quote": "A OCDE reduziu o crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027, citando juros altos e condições financeiras restritivas (05/12).",
+    "edi": [
+      "Economistas ouvidos pelo Estadão (05/12) projetam nova contração trimestral de 0,2% em 2027, e a Manchester vê consumo das famílias entre +0,3% e -0,5% no ano. O comércio já caiu 1,3% no PIB do 3º trimestre e a CNC projeta Natal com alta real de só 0,4%.",
+      "A pobreza em 24,8% em 2025 (IBGE) sustenta o consumo popular, mas o endividamento torna o consumo mais sensível ao crédito. A jornada de 42 horas vale a partir de 16/12."
+    ],
+    "acoes": [
+      {"ico": "🛒", "txt": "Priorize itens básicos e ticket baixo; o consumo de 2027 tende a ficar estagnado."},
+      {"ico": "💳", "txt": "Aperte a análise de crédito no crediário com o endividamento elevado."},
+      {"ico": "📦", "txt": "Compre para o 1º trimestre de 2027 em lotes menores."}
+    ]
+  },
+  "servicos": {
+    "prov": "Cortes de PIB em série e PMI em contração: sua carteira de contratos aguenta 2027?",
+    "quote": "A XP reduziu de 1% para 0,3% a projeção do PIB de 2027, e economistas veem risco crescente de recessão técnica (Seu Dinheiro, 05/12).",
+    "edi": [
+      "O PMI de serviços de novembro ficou em 46,8, ainda em contração, e a OCDE cortou o PIB do Brasil para 1,8% em 2026 e 1,6% em 2027 (05/12). A recuperação a 2% só aparece em 2028 nas projeções da organização.",
+      "Serviços ligados ao comércio exterior têm suporte: exportações subiram 24,4% em novembro, com superávit de US$ 7,7 bilhões. O Copom decide a Selic de 13,75% em 08 e 09/12."
+    ],
+    "acoes": [
+      {"ico": "📊", "txt": "Revise metas de 2027 com cenário de PIB entre 0% e 1%."},
+      {"ico": "🤝", "txt": "Renove contratos corporativos agora, com prazos mais longos."},
+      {"ico": "🚚", "txt": "Ofereça logística e serviços a exportadores, segmento em alta."}
+    ]
+  },
+  "agro": {
+    "prov": "Carne dispara nos EUA, mas falta chuva no Matopiba: sua soja está protegida?",
+    "quote": "As exportações aos EUA subiram 45,5% em novembro, a US$ 3,77 bilhões, puxadas pela carne bovina, que cresceu 178% (Secex, 04/12).",
+    "edi": [
+      "A agropecuária exportou 19,1% mais em novembro e a balança teve superávit de US$ 7,7 bilhões. O boi gordo teve em novembro a maior média real em 32 anos, R$ 394,55, sustentado pela demanda externa.",
+      "O risco é climático: entre 23/11 e 02/12 choveu 30% a 50% abaixo da média em Mato Grosso e até 80% abaixo no Matopiba (EarthDaily). O milho caiu 2,42% na semana, a R$ 63,75, e a Anec cortou a exportação do grão para 41 milhões de t."
+    ],
+    "acoes": [
+      {"ico": "🌧️", "txt": "Monitore umidade do solo em MT e Matopiba e revise seguro e venda antecipada."},
+      {"ico": "🐂", "txt": "Aproveite a demanda dos EUA para negociar lotes de boi com prêmio."},
+      {"ico": "🌽", "txt": "Escalone vendas de milho enquanto a paridade de exportação está fraca."}
+    ]
+  },
+  "construcao": {
+    "prov": "PIB de 2027 perto de zero: seus lançamentos dependem de crédito que pode encarecer?",
+    "quote": "A OCDE cortou o crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027, citando juros altos (05/12).",
+    "edi": [
+      "O PIB da construção cresceu 2% no 3º trimestre e a CBIC mantém 1,2% em 2026, com MCMV e infraestrutura. Para 2027, porém, a XP reduziu o PIB de 1% para 0,3% e o consenso prevê nova contração de 0,2% em um trimestre (Seu Dinheiro, 05/12).",
+      "O dólar acima de R$ 5,70 encarece aço e insumos importados. O Copom decide a Selic de 13,75% em 08 e 09/12, e a jornada de 42 horas começa em 16/12."
+    ],
+    "acoes": [
+      {"ico": "🏗️", "txt": "Concentre lançamentos de 2027 no MCMV, menos sensível ao ciclo."},
+      {"ico": "📑", "txt": "Trave preços de aço e insumos importados antes de nova alta do dólar."},
+      {"ico": "💰", "txt": "Reforce caixa para um 2027 de PIB perto de zero."}
+    ]
+  }
+},
+"panorama": {"acoes": [
+  {"ico": "📉", "txt": "OCDE cortou o PIB do Brasil a 1,8% em 2026 e 1,6% em 2027; XP vê 0,3% em 2027 e há risco de recessão técnica."},
+  {"ico": "🚢", "txt": "Balança teve superávit de US$ 7,7 bi em novembro, exportações +24,4%; vendas aos EUA +45,5%."},
+  {"ico": "🏛️", "txt": "Segunda etapa do pacote fiscal deve chegar ao Congresso na semana de 07/12."},
+  {"ico": "🗓️", "txt": "Copom decide a Selic (13,75%) em 08 e 09/12; IPCA de novembro sai em 11/12."}
+]}}
