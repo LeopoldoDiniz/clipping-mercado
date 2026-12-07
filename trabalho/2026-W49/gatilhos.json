@@ -1,29 +1,4 @@
 {
-  "data": "2026-12-06",
-  "setores": {
-    "panorama": [
-      "indicador SELIC atualizado: 13,75% a.a.",
-      "tema materializou: atividade",
-      "tema materializou: exterior"
-    ],
-    "industria": [
-      "tema materializou: atividade",
-      "tema materializou: exterior"
-    ],
-    "servicos": [
-      "tema materializou: atividade",
-      "tema materializou: exterior"
-    ],
-    "agro": [
-      "tema materializou: atividade",
-      "tema materializou: exterior",
-      "3 notícias novas no setor"
-    ],
-    "construcao": [
-      "tema materializou: atividade"
-    ],
-    "comercio": [
-      "tema materializou: atividade"
-    ]
-  }
+  "data": "2026-12-07",
+  "setores": {}
 }

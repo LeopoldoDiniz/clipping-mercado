@@ -1,0 +1,106 @@
+{
+ "clipping": [
+  {
+   "setores": [
+    "transversal",
+    "agro"
+   ],
+   "titulo": "Pacote fiscal prevê CSLL de bancos a 25% e IR mínimo de 10% a grandes produtores rurais",
+   "texto": "O Globo (07/12): pacote de até R$ 80 bi eleva CSLL dos bancos de 20% para 25%, cria IR mínimo de 10% a rurais com renda acima de R$ 600 mil e trava gasto real.",
+   "palavra": "CSLL",
+   "tema": "fiscal",
+   "fontes": [
+    {
+     "nome": "Brasil 247",
+     "url": "https://www.brasil247.com/economia/pacote-fiscal-preve-aumento-de-impostos-sobre-bancos-e-grandes-produtores-rurais/"
+    },
+    {
+     "nome": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/12/governo-apresenta-pacote-fiscal-com-impacto-de-ate-r-80-bilhoes/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Analistas esperam Selic mantida em 13,75% no último Copom do ano; Fed pode subir juros",
+   "texto": "Correio Braziliense (07/12): mediana do PIB 2027 está em 0,9%; XP vê Selic a 12,50% no fim de 2027. Fed, em 3,75%-4%, pode subir 0,25 ponto em 09/12.",
+   "palavra": "Copom",
+   "tema": "juros",
+   "fontes": [
+    {
+     "nome": "Correio Braziliense",
+     "url": "https://www.correiobraziliense.com.br/economia/2026/12/7550010-bc-deve-manter-selic-enquanto-fed-pode-elevar-juros-nos-eua.html"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "construcao"
+   ],
+   "titulo": "Construtoras freiam lançamentos para 2027; classe média já cai 36% no ano",
+   "texto": "Folha (07/12): SindusCon-SP prevê menos lançamentos em 2027, até no econômico; confiança da construção (FGV) caiu 4,9 pontos, a 85,8, em novembro e INCC-M soma 6,77% em 12 meses.",
+   "palavra": "lançamentos",
+   "tema": "construcao",
+   "fontes": [
+    {
+     "nome": "Blog do Roberto Gonçalves/Folha",
+     "url": "https://www.blogdorobertoararipina.com.br/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-e-dolar-alto/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "industria"
+   ],
+   "titulo": "Jornada de 42 horas custará até R$ 1,2 bilhão ao ano à indústria de MT, estima Fiemt",
+   "texto": "Diário de Cuiabá (07/12): 85% dos vínculos industriais de MT têm de 41 a 44 horas; compensar com hora extra elevaria a folha estadual em R$ 5,1 bi (14,9%). Mudança começa em 16/12.",
+   "palavra": "6x1",
+   "tema": "trabalho",
+   "fontes": [
+    {
+     "nome": "Digoreste Notícias/Diário de Cuiabá",
+     "url": "https://www.digorestenoticias.com.br/mt-mudanca-comeca-dia-16-reducao-da-jornada-mobiliza-a-industria-de-mato-grosso/07/12/2026/"
+    }
+   ]
+  }
+ ],
+ "leituras_temas": {
+  "fiscal": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Pacote de R$ 70 bi a R$ 80 bi (O Globo, 07/12) eleva CSLL de bancos a 25% e cria IR mínimo rural; dívida bruta em 83,7% do PIB.",
+   "fontes": [
+    "O Globo",
+    "Brasil 247"
+   ]
+  },
+  "juros": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Consenso vê Selic mantida em 13,75% no Copom de 09/12 e cortes só no 2º semestre de 2027 (Correio Braziliense, 07/12).",
+   "fontes": [
+    "Correio Braziliense"
+   ]
+  },
+  "construcao": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "SindusCon-SP prevê menos lançamentos em 2027 (07/12); confiança da construção cai a 85,8 em novembro (FGV).",
+   "fontes": [
+    "Folha",
+    "FGV"
+   ]
+  },
+  "trabalho": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Jornada de 42 horas a partir de 16/12 custará R$ 800 mi a R$ 1,2 bi/ano à indústria de MT (Fiemt, 07/12).",
+   "fontes": [
+    "Fiemt"
+   ]
+  }
+ },
+ "novos_temas": []
+}

@@ -1,0 +1,15 @@
+- 07/12 (seg): Boletim Focus (BCB), às 8h25. último antes do Copom; IPCA 2026 projetado em 5,17%.
+- 07/12 (seg): INCC-M de novembro (FGV). custo da construção acumula 6,77% em 12 meses (Folha).
+- 08/12 (ter): Pesquisa Mensal do Comércio de outubro (IBGE). setembro subiu 0,2%.
+- 08 e 09/12 (ter e qua): última reunião do Copom em 2026 (BCB), decisão no dia 9. Selic em 13,75%; consenso é manutenção (Correio Braziliense).
+- 09/12 (qua): decisão de juros do Fed nos EUA, hoje entre 3,75% e 4%; parte do mercado espera alta (Correio Braziliense).
+- 10/12 (qui): Pesquisa Mensal de Serviços de outubro (IBGE).
+- 11/12 (sex): IPCA de novembro e SINAPI de novembro (IBGE). IPCA de outubro foi 0,14%.
+- 15/12 (ter): Levantamento Sistemático da Produção Agrícola de novembro (IBGE).
+- 15/12 (ter): ata do Copom (BCB), às 8h (Economia Dicas).
+- 16/12 (qua): jornada máxima cai para 42 horas semanais (EC 141). sem acordo até 15/12, vale 8h24 em cinco dias (liminar do STF).
+- 23/12 (qua): início do recesso do Congresso; governo tenta votar a PEC de contenção de despesas antes (G1).
+- 29/12 (ter): PNAD Contínua do trimestre set-out-nov (IBGE). desemprego em 5,1%.
+- 01/01/2027 (sex): início da CBS da reforma tributária (Receita Federal).
+- 06/01/2027 (qua): IPP de novembro (IBGE). outubro subiu 0,98%.
+- 07/01/2027 (qui): Produção industrial (PIM) de novembro (IBGE). outubro caiu 0,2%.

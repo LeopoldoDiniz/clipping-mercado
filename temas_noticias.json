@@ -10244,6 +10244,58 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Feijão acumula alta de 58,88% em 12 meses e lidera ganhos do agro mineiro",
+    "palavra": "feijão",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Abiacom projeta e-commerce de R$ 33,34 bilhões no Natal, alta de 24%",
+    "palavra": "Abiacom",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
+   }
+  ],
+  "2026-W50": [
+   {
+    "titulo": "Pacote fiscal prevê CSLL de bancos a 25% e IR mínimo de 10% a grandes produtores rurais",
+    "palavra": "CSLL",
+    "tema": "fiscal",
+    "setores": [
+     "transversal",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Analistas esperam Selic mantida em 13,75% no último Copom do ano; Fed pode subir juros",
+    "palavra": "Copom",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Construtoras freiam lançamentos para 2027; classe média já cai 36% no ano",
+    "palavra": "lançamentos",
+    "tema": "construcao",
+    "setores": [
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Jornada de 42 horas custará até R$ 1,2 bilhão ao ano à indústria de MT, estima Fiemt",
+    "palavra": "6x1",
+    "tema": "trabalho",
+    "setores": [
+     "industria"
+    ]
    }
   ]
  }

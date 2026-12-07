@@ -1,0 +1,16 @@
+{
+  "clipping": [
+    {"setores": ["agro"], "titulo": "Feijão acumula alta de 58,88% em 12 meses e lidera ganhos do agro mineiro",
+     "texto": "O Tempo (06/12): feijão estável a R$ 340,96 a saca no Noroeste de MG, +53,21% no ano; milho cai 0,64%, a R$ 62,00, e soja recua 0,50%, a R$ 154,50, no Triângulo.",
+     "palavra": "feijão", "tema": "agro",
+     "fontes": [{"nome": "O Tempo", "url": "https://www.otempo.com.br/agro/2026/12/6/cotacoes-do-agro-em-minas-06-12-2026"}]},
+    {"setores": ["ecommerce", "comercio"], "titulo": "Abiacom projeta e-commerce de R$ 33,34 bilhões no Natal, alta de 24%",
+     "texto": "Abiacom (06/12): pedidos devem subir de 38,27 milhões para 50,19 milhões no Natal de 2026, mas o tíquete médio cai de R$ 700,70 para R$ 664,30.",
+     "palavra": "Abiacom", "tema": "ecommerce",
+     "fontes": [{"nome": "BocaNoticias", "url": "https://boca.com.br/economia/ecommerce-brasileiro-natal-2026"}]}
+  ],
+  "leituras_temas": {
+    "ecommerce": {"tipo": "oportunidade", "status": "monitorar", "texto": "Abiacom projeta Natal online de R$ 33,34 bi (+24%) e 50,19 milhões de pedidos (06/12), com tíquete menor, R$ 664,30.", "fontes": ["Abiacom"]}
+  },
+  "novos_temas": []
+}

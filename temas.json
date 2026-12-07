@@ -1,5 +1,5 @@
 {
- "versao": 34,
+ "versao": 36,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -21,7 +21,7 @@
   "juros"
  ],
  "regra_incremento": "Claude cria tema novo sem pedir ok (decisão do usuário em 10/11/2026) quando um assunto sem tema se repete; registra versão e motivo em historico.",
- "ultimo_ciclo": "2026-W48",
+ "ultimo_ciclo": "2026-W49",
  "temas": [
   {
    "id": "juros",
@@ -839,7 +839,10 @@
   "recessão": "atividade",
   "OCDE": "atividade",
   "Mercosul": "exterior",
-  "chuva": "agro"
+  "chuva": "agro",
+  "feijão": "agro",
+  "Abiacom": "ecommerce",
+  "CSLL": "fiscal"
  },
  "leituras": [
   {
@@ -5472,6 +5475,173 @@
     "InfoMoney",
     "JB"
    ]
+  },
+  {
+   "tema": "agro",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "Chuva 30% a 50% abaixo da média em MT e até 80% no Matopiba (EarthDaily, 23/11 a 02/12) ameaça soja 2026/27.",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "NX1",
+    "Agrimídia",
+    "Floresta Notícias",
+    "InfoMoney",
+    "O Tempo",
+    "Cepea",
+    "Anec",
+    "Safras",
+    "Dinheiro Rural",
+    "EarthDaily"
+   ]
+  },
+  {
+   "tema": "atividade",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "OCDE corta PIB 2026 a 1,8% e 2027 a 1,6% (05/12); XP reduz 2027 a 0,3% e economistas veem risco de recessão técnica.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "S&P Global",
+    "Brasil em Folhas",
+    "IBGE",
+    "InfoMoney",
+    "OCDE",
+    "Seu Dinheiro"
+   ]
+  },
+  {
+   "tema": "cambio",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "Dólar sobe 3,50% na semana, a R$ 5,708, e Ibovespa cai 3,56%, a 170.284 pontos (04/12).",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Diário do Grande ABC",
+    "Times Brasil",
+    "O Repórter",
+    "Exame",
+    "InfoMoney"
+   ]
+  },
+  {
+   "tema": "combustiveis",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "Diesel S-10 cai 0,4% nas bombas, a R$ 7,19, e gasolina fica em R$ 6,47 (ANP, 04/12), apesar da defasagem na refinaria.",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "TV Sim Brasil",
+    "The Rio Times",
+    "ANP"
+   ]
+  },
+  {
+   "tema": "construcao",
+   "periodo": "2026-W49",
+   "tipo": "oportunidade",
+   "texto": "PIB da construção cresce 2% no 3º tri (02/12) com infraestrutura; CBIC mantém 1,2% em 2026.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "CBIC"
+   ]
+  },
+  {
+   "tema": "consumo",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "CNC projeta Natal de R$ 103,7 bi, alta real de só 0,4% (03/12), com menos temporários.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Cielo",
+    "Cada Minuto",
+    "O Tempo",
+    "InfoMoney",
+    "Gazeta do Povo",
+    "CNC"
+   ]
+  },
+  {
+   "tema": "ecommerce",
+   "periodo": "2026-W49",
+   "tipo": "oportunidade",
+   "texto": "Abiacom projeta Natal online de R$ 33,34 bi (+24%) e 50,19 milhões de pedidos (06/12), com tíquete menor, R$ 664,30.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Cielo",
+    "TV Sim Brasil",
+    "Mercado & Consumo",
+    "Abiacom"
+   ]
+  },
+  {
+   "tema": "exterior",
+   "periodo": "2026-W49",
+   "tipo": "oportunidade",
+   "texto": "Balança tem superávit de US$ 7,7 bi em novembro, exportações +24,4%; vendas aos EUA +45,5% com carne +178% (Secex, 04/12).",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Secex/MDIC"
+   ]
+  },
+  {
+   "tema": "fiscal",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "Segunda etapa do pacote fiscal adiada para a semana de 07/12; economia de até R$ 70 bi/ano sem números oficiais (CNN, 04/12).",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "O Povo",
+    "Jornal do Comércio",
+    "Times Brasil",
+    "O Tempo",
+    "InfoMoney",
+    "CNN Brasil"
+   ]
+  },
+  {
+   "tema": "inflacao",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "IPC-Fipe acelera a 0,50% em novembro e 3,90% em 12 meses (02/12), com alimentação +1,16%.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Repórter Diário"
+   ]
+  },
+  {
+   "tema": "juros",
+   "periodo": "2026-W49",
+   "tipo": "risco",
+   "texto": "Focus de 30/11 eleva IPCA 2026 a 5,17% e 2027 a 5,19% (7ª alta); Selic projetada em 13,75% no fim de 2026.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "InfoMoney"
+   ]
+  },
+  {
+   "tema": "trabalho",
+   "periodo": "2026-W49",
+   "tipo": "oportunidade",
+   "texto": "Pobreza cai a 24,8% em 2025, menor desde 2012, com 3,4 milhões a menos de pobres (IBGE, 04/12).",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "O Povo",
+    "eSocial",
+    "IBGE"
+   ]
   }
  ],
  "historico": [
@@ -5674,7 +5844,19 @@
    "data": "2026-12-06",
    "semana": "2026-W49",
    "motivo": "palavras novas: recessão→atividade, OCDE→atividade, Mercosul→exterior, chuva→agro"
+  },
+  {
+   "versao": 35,
+   "data": "2026-12-07",
+   "semana": "2026-W49",
+   "motivo": "palavras novas: feijão→agro, Abiacom→ecommerce"
+  },
+  {
+   "versao": 36,
+   "data": "2026-12-07",
+   "semana": "2026-W50",
+   "motivo": "palavras novas: CSLL→fiscal"
   }
  ],
- "atualizado_em": "2026-12-06T10:09:43.919140+00:00"
+ "atualizado_em": "2026-12-07T10:10:41.694578+00:00"
 }
