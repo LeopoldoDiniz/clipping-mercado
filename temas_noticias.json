@@ -10296,6 +10296,65 @@
     "setores": [
      "industria"
     ]
+   },
+   {
+    "titulo": "Pacote fiscal prevê R$ 100,4 bilhões em 2027, corte de 30% em emendas e teto de gasto de 1,8%",
+    "palavra": "ajuste-fiscal",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Pacote cria Cide sobre big techs com arrecadação de R$ 7 bilhões em 2027",
+    "palavra": "bigtechs",
+    "tema": "regulacao",
+    "setores": [
+     "ecommerce",
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Focus eleva IPCA de 2026 a 5,18% e corta PIB de 2027 a 0,71%",
+    "palavra": "Focus",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,83%, a 168.866 pontos, após pacote fiscal; dólar recua a R$ 5,69",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "IGP-DI sobe 1,70% em novembro e acumula 6,80% em 12 meses",
+    "palavra": "IGP-DI",
+    "tema": "inflacao",
+    "setores": [
+     "transversal",
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Milho exporta recorde de 6,9 milhões de t em novembro, mas preço recua",
+    "palavra": "milho",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "MCMV responde por 60% dos lançamentos em Fortaleza em ano de vendas recordes",
+    "palavra": "MCMV",
+    "tema": "construcao",
+    "setores": [
+     "construcao"
+    ]
    }
   ]
  }
