@@ -17,5 +17,20 @@
         "indicador Câmbio (US$) atualizado: R$ 5,67"
       ]
     }
+  },
+  {
+    "data": "2026-12-09",
+    "em": "2026-12-09T10:08:57.496962+00:00",
+    "noticias_novas": 7,
+    "total_semana": 18,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,77"
+      ],
+      "comercio": [
+        "indicador Varejo (PMC) atualizado: 0,1%"
+      ]
+    }
   }
 ]

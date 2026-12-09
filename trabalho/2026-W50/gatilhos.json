@@ -1,9 +1,12 @@
 {
-  "data": "2026-12-08",
+  "data": "2026-12-09",
   "setores": {
     "panorama": [
       "indicador SELIC atualizado: 13,75% a.a.",
-      "indicador Câmbio (US$) atualizado: R$ 5,67"
+      "indicador Câmbio (US$) atualizado: R$ 5,77"
+    ],
+    "comercio": [
+      "indicador Varejo (PMC) atualizado: 0,1%"
     ]
   }
 }

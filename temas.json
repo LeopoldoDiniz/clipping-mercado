@@ -1,5 +1,5 @@
 {
- "versao": 36,
+ "versao": 37,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -842,7 +842,8 @@
   "chuva": "agro",
   "feijão": "agro",
   "Abiacom": "ecommerce",
-  "CSLL": "fiscal"
+  "CSLL": "fiscal",
+  "EUDR": "exterior"
  },
  "leituras": [
   {
@@ -5856,7 +5857,13 @@
    "data": "2026-12-07",
    "semana": "2026-W50",
    "motivo": "palavras novas: CSLL→fiscal"
+  },
+  {
+   "versao": 37,
+   "data": "2026-12-09",
+   "semana": "2026-W50",
+   "motivo": "palavras novas: EUDR→exterior"
   }
  ],
- "atualizado_em": "2026-12-08T10:08:30.318076+00:00"
+ "atualizado_em": "2026-12-09T10:08:48.032645+00:00"
 }

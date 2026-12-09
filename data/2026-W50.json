@@ -2,7 +2,7 @@
   "periodo": "2026-W50",
   "label": "Semana 50 · Dezembro 2026",
   "status": "em_andamento",
-  "gerado_em": "2026-12-08T10:09:10.038928",
+  "gerado_em": "2026-12-09T10:09:30.378094",
   "editorial": {
     "texto": "O ajuste fiscal e a reunião do Copom ditam as próximas semanas. A projeção anterior se confirmou só em parte: o PIB veio fraco, como esperado, mas o câmbio não ficou abaixo de R$ 5,70, porque o adiamento do pacote fiscal levou o dólar a subir 3,50% na semana, a R$ 5,708. A segunda etapa do pacote, estimada em até R$ 70 bilhões por ano, deve ser apresentada nesta semana. Se vier com números claros e boa recepção no Congresso antes do recesso de 23 de dezembro, o cenário mais provável é de dólar mais calmo; se houver novo atraso, a tendência é de câmbio pressionado. A Selic, o juro básico, deve seguir em 13,75% no Copom de 8 e 9 de dezembro, já que o Focus projeta IPCA de 5,17% em 2026, acima do teto de 4,5%. O IPCA de novembro sai em 11 de dezembro. Com o PIB em queda de 0,4% no terceiro trimestre e a OCDE prevendo crescimento de 1,8% em 2026 e 1,6% em 2027, o risco é de juro alto por mais tempo com atividade fraca. Em 16 de dezembro, a jornada máxima cai para 42 horas semanais.\n\nPor setor, a tendência é a seguinte. Na indústria, com o PMI, índice de compras das fábricas, em 43,4 pontos, pior desde 2020, o cenário provável é de produção contida em dezembro; reveja turnos para a nova jornada. No comércio e nos serviços, a CNC projeta Natal com alta real de só 0,4%; compre com cautela e evite estoque parado. No agro, a chuva até 80% abaixo da média no Matopiba é o principal risco para a soja; acompanhe o levantamento do IBGE de 15 de dezembro. Na construção, a confiança caiu a 85,8 pontos e o setor prevê menos lançamentos em 2027; priorize obras já contratadas. No e-commerce, a Abiacom projeta Natal online de R$ 33,34 bilhões, alta de 24%, com tíquete médio menor; proteja a margem no frete.\n\nNa semana, o PIB caiu 0,4% no terceiro trimestre, primeira queda desde 2021, a produção industrial recuou 0,2% em outubro, o Ibovespa perdeu 3,56% e a balança comercial teve superávit de US$ 7,7 bilhões em novembro.",
     "gerado_em": "2026-12-07T10:10:01.716674",
@@ -185,6 +185,118 @@
           "url": "https://diariodonordeste.verdesmares.com.br/negocios/em-ano-com-recorde-de-vendas-60-dos-lancamentos-de-imoveis-em-fortaleza-sao-do-mcmv-1.3808611"
         }
       ]
+    },
+    {
+      "setores": [
+        "comercio"
+      ],
+      "titulo": "Varejo sobe 0,1% em outubro, com sete de oito atividades em queda",
+      "texto": "PMC/IBGE (08/12): vendas do varejo +0,1% em outubro ante setembro e +1,7% em 12 meses; só supermercados cresceram (+1,1%); informática -6,1%; ampliado -0,8%.",
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/vendas-no-varejo-variam-01-em-outubro-e-17-em-12-meses-diz-ibge"
+        },
+        {
+          "nome": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/economia/2026/12/1061783-vendas-do-comercio-brasileiro-sobem-01-em-outubro-diz-ibge.html"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 0,68%, a 167.726 pontos, e dólar sobe a R$ 5,72 com dúvida fiscal",
+      "texto": "Em 08/12, Ibovespa recuou 0,68%, a 167.726 pontos, e o dólar subiu 0,58%, a R$ 5,7246, após passar de R$ 5,80 no dia, com ceticismo sobre o pacote fiscal.",
+      "fontes": [
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-fecha-57246-ibovespa-cai-068-pacote-fiscal"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-pacote-fiscal-super-quarta/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio",
+        "ecommerce"
+      ],
+      "titulo": "Abecs/Datafolha: presentes de Natal devem movimentar R$ 57,5 bilhões",
+      "texto": "Pesquisa Abecs/Datafolha (08/12): R$ 57,5 bi em presentes (+8%); gasto médio de R$ 547; Pix lidera pagamentos (51%); 63% preferem loja física e 43% o online.",
+      "fontes": [
+        {
+          "nome": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/08/12/2026/noticias-varejo/varejo-deve-movimentar-r-575-bilhoes-com-presentes-de-natal/"
+        },
+        {
+          "nome": "Let's Money",
+          "url": "https://www.letsmoney.com.br/noticias/abecs-datafolha-natal-2026-compras-cartao-pix/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Exportação de carne bovina cai 32,3% por dia útil no início de dezembro; preço sobe 20%",
+      "texto": "Secex: 37,56 mil t nos 4 primeiros dias úteis de dezembro, média diária -32,3% ante dez/25, a US$ 6.726/t (+20%). Abiec: US$ 17,46 bi até novembro (+7,8%), volume -6,5%.",
+      "fontes": [
+        {
+          "nome": "Portal do Agronegócio",
+          "url": "https://www.portaldoagronegocio.com.br/pecuaria/bovinos-de-corte/noticias/exportacoes-de-carne-bovina-caem-32-3-por-dia-util-no-inicio-de-dezembro-e-preco-sobe-20-em-um-ano"
+        },
+        {
+          "nome": "Folha Agrícola",
+          "url": "https://folhaagricola.com.br/2026/12/08/exportacoes-de-carne-bovina-somam-us-1746-bilhoes-ate-novembro-apesar-de-queda-no-volume/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "UE discute frango brasileiro em 8 e 9/12; lei antidesmatamento vale a partir de 30/12",
+      "texto": "Comitê europeu avalia em 8-9/12 retomar importação de frango e mel, suspensa desde 03/09; EUDR entra em vigor em 30/12 para médios e grandes operadores, afetando soja, café e carne.",
+      "fontes": [
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/08/brasil-denuncia-protecionismo-ue-lei-antidesmate-carnes/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Trabuco deve preparar novo ajuste fiscal para março de 2027",
+      "texto": "Futuro ministro da Fazenda, com posse prevista para janeiro, sinaliza nova rodada de ajuste em março, após pacote de R$ 100,4 bi (R$ 78,4 bi em corte de despesas); calendário não confirmado.",
+      "fontes": [
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/08/trabuco-deve-preparar-novo/"
+        },
+        {
+          "nome": "Diário do Poder",
+          "url": "https://diariodopoder.com.br/brasil-e-regioes/e12-brasil/trabuco-sinaliza-novo-pacote-fiscal-para-marco-do-ano-que-vem"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Alcolumbre quer PEC do ajuste fiscal como 1º item no Senado em 9/12",
+      "texto": "Em 08/12, Alcolumbre disse querer votar a PEC do ajuste em 09/12, sessão às 16h; corte de 30% em emendas ainda negociado, com opções de 20% ou 24%.",
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/ajuste-fiscal-alcolumbre-diz-desejar-que-pec-seja-1o-item-da-pauta-na-4a"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -261,7 +373,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 08/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 09/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -281,9 +393,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,67",
+      "valor": "R$ 5,77",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 07/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 08/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -295,9 +407,9 @@
     },
     {
       "label": "Varejo (PMC)",
-      "valor": "0,2%",
+      "valor": "0,1%",
       "cor": "neutral",
-      "sub": "Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE set/26",
+      "sub": "Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
       "fonte": "IBGE",
       "acum_ano": 1.7
     },
@@ -480,19 +592,19 @@
       "acoes": [
         {
           "ico": "🏛️",
-          "txt": "Pacote fiscal de 07/12 prevê R$ 100,4 bi em 2027, teto de gasto real de 1,8% e CSLL de bancos a 25%; tramitação no Congresso define o efeito."
-        },
-        {
-          "ico": "📈",
-          "txt": "Focus de 07/12 eleva IPCA 2026 a 5,18% e 2027 a 5,32%; IGP-DI de novembro sobe 1,70%. Revise reajustes de contratos indexados."
+          "txt": "Senado pode votar a PEC do ajuste fiscal em 09/12; Trabuco sinaliza nova rodada de medidas em março de 2027."
         },
         {
           "ico": "💱",
-          "txt": "Dólar fechou em R$ 5,69 e Ibovespa caiu 0,83% em 07/12 após o pacote; PIB 2027 projetado caiu a 0,71%."
+          "txt": "Dólar subiu a R$ 5,72 e Ibovespa caiu 0,68% em 08/12 com ceticismo sobre o pacote; proteja compras em moeda estrangeira."
+        },
+        {
+          "ico": "🛒",
+          "txt": "Varejo subiu só 0,1% em outubro (IBGE); Natal deve movimentar R$ 57,5 bi em presentes, segundo Abecs/Datafolha."
         },
         {
           "ico": "🗓️",
-          "txt": "Copom decide a Selic (13,75%) em 09/12, mesmo dia em que o Fed pode subir juros; IPCA de novembro sai em 11/12."
+          "txt": "Copom decide a Selic (13,75%) hoje, 09/12, mesmo dia do Fed; IPCA de novembro sai em 11/12."
         }
       ]
     },
@@ -520,24 +632,24 @@
         ]
       },
       "comercio": {
-        "prov": "OCDE corta o PIB e economistas falam em recessão em 2027: seu plano de compras do 1º trimestre já considera isso?",
-        "quote": "A OCDE reduziu o crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027, citando juros altos e condições financeiras restritivas (05/12).",
+        "prov": "O varejo andou de lado pelo terceiro mês e só o supermercado cresce: seu mix de Natal está apostando no item certo?",
+        "quote": "As vendas do varejo subiram 0,1% em outubro, com sete das oito atividades em queda e só supermercados em alta, de 1,1% (IBGE, 08/12).",
         "edi": [
-          "Economistas ouvidos pelo Estadão (05/12) projetam nova contração trimestral de 0,2% em 2027, e a Manchester vê consumo das famílias entre +0,3% e -0,5% no ano. O comércio já caiu 1,3% no PIB do 3º trimestre e a CNC projeta Natal com alta real de só 0,4%.",
-          "A pobreza em 24,8% em 2025 (IBGE) sustenta o consumo popular, mas o endividamento torna o consumo mais sensível ao crédito. A jornada de 42 horas vale a partir de 16/12."
+          "A PMC de outubro confirma o varejo estagnado: +0,1% no mês, terceiro resultado perto de zero, e +1,7% em 12 meses. O ampliado recuou 0,8%. Caíram informática e comunicação (-6,1%), livros e papelaria (-2,2%), vestuário e calçados (-1,5%) e móveis e eletrodomésticos (-1,4%); só o setor de supermercados, alimentos e bebidas subiu (1,1%).",
+          "Para o Natal, a Abecs/Datafolha (08/12) projeta R$ 57,5 bilhões em presentes, alta de 8%, gasto médio de R$ 547 e roupas e calçados à frente (61%). A CNC é mais cautelosa, com alta real de 0,4%. O Pix lidera os pagamentos (51%), e o dólar voltou a R$ 5,72 em 08/12, o que encarece reposição de importados."
         ],
         "acoes": [
           {
-            "ico": "🛒",
-            "txt": "Priorize itens básicos e ticket baixo; o consumo de 2027 tende a ficar estagnado."
+            "ico": "👕",
+            "txt": "Concentre estoque de Natal em roupas, calçados e brinquedos, os itens mais citados na pesquisa Abecs/Datafolha."
           },
           {
             "ico": "💳",
-            "txt": "Aperte a análise de crédito no crediário com o endividamento elevado."
+            "txt": "Ofereça Pix com desconto: é o meio preferido por 51% dos compradores de Natal."
           },
           {
-            "ico": "📦",
-            "txt": "Compre para o 1º trimestre de 2027 em lotes menores."
+            "ico": "📉",
+            "txt": "Evite reforçar estoque de eletrônicos e informática, categoria que caiu 6,1% em outubro."
           }
         ]
       },
@@ -643,19 +755,19 @@
         "agro"
       ],
       "status": "em_curso",
-      "relevancia": 87.5,
-      "severidade": 7.5,
+      "relevancia": 89.5,
+      "severidade": 7.9,
       "iminencia": 10.0,
-      "ultima_observacao": "Pacote de 07/12 soma R$ 100,4 bi em 2027 e limita gasto real a 1,8%; Ibovespa cai 0,83% com dúvida sobre alcance.",
+      "ultima_observacao": "PEC do ajuste pode ir a voto no Senado em 09/12; Trabuco sinaliza nova rodada em março; Ibovespa cai 0,68% em 08/12.",
       "periodo_observacao": "2026-W50",
       "data_identificacao": "2026-W14",
       "origem": "real",
       "direcao": "esquentando",
-      "noticias_semana": 2
+      "noticias_semana": 4
     },
     {
       "id": "tema-agro",
-      "tipo": "oportunidade",
+      "tipo": "risco",
       "titulo": "Safra, clima e agro",
       "dimensao": "E",
       "setores": [
@@ -666,30 +778,34 @@
       "relevancia": 75.0,
       "severidade": 10.0,
       "iminencia": 5.0,
-      "ultima_observacao": "Exportação de milho bate 6,9 Mt em novembro (+37,44%), melhor mês do ano, mas saca recua na B3.",
+      "ultima_observacao": "Carne bovina embarca 32,3% menos por dia útil no início de dezembro, mas preço sobe 20%; receita até novembro US$ 17,46 bi.",
       "periodo_observacao": "2026-W50",
       "data_identificacao": "2026-W01",
       "origem": "real",
       "direcao": "esfriando",
-      "noticias_semana": 1
+      "noticias_semana": 2
     },
     {
-      "id": "tema-construcao",
+      "id": "tema-consumo",
       "tipo": "risco",
-      "titulo": "Construção e mercado imobiliário",
+      "titulo": "Consumo, renda e endividamento",
       "dimensao": "E",
       "setores": [
-        "construcao"
+        "comercio",
+        "ecommerce",
+        "servicos",
+        "industria",
+        "transversal"
       ],
       "status": "em_curso",
-      "relevancia": 69.5,
-      "severidade": 3.9,
-      "iminencia": 10.0,
-      "ultima_observacao": "SindusCon-SP prevê menos lançamentos em 2027 (07/12); confiança da construção cai a 85,8 em novembro (FGV).",
+      "relevancia": 54.5,
+      "severidade": 5.9,
+      "iminencia": 5.0,
+      "ultima_observacao": "Varejo sobe só 0,1% em outubro (PMC, 08/12), com 7 de 8 atividades em queda; Abecs projeta R$ 57,5 bi em presentes de Natal.",
       "periodo_observacao": "2026-W50",
-      "data_identificacao": "2026-W02",
+      "data_identificacao": "2026-W03",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 2
     },
     {
@@ -700,34 +816,15 @@
       "setores": [
         "transversal"
       ],
-      "status": "materializado",
-      "relevancia": 65.0,
-      "severidade": 5.4,
-      "iminencia": 5.0,
-      "ultima_observacao": "Dólar sobe 3,50% na semana, a R$ 5,708, e Ibovespa cai 3,56%, a 170.284 pontos (04/12).",
-      "periodo_observacao": "2026-W49",
-      "data_identificacao": "2026-W01",
-      "origem": "real",
-      "direcao": "estável",
-      "noticias_semana": 1
-    },
-    {
-      "id": "tema-juros",
-      "tipo": "risco",
-      "titulo": "Juros e política monetária",
-      "dimensao": "E",
-      "setores": [
-        "transversal"
-      ],
       "status": "em_curso",
-      "relevancia": 60.5,
-      "severidade": 2.1,
-      "iminencia": 10.0,
-      "ultima_observacao": "Focus de 07/12 mantém Selic em 13,75% e eleva IPCA 2027 a 5,32%; Copom decide em 09/12.",
+      "relevancia": 52.5,
+      "severidade": 5.5,
+      "iminencia": 5.0,
+      "ultima_observacao": "Dólar sobe 0,58%, a R$ 5,7246, e Ibovespa cai a 167.726 pontos em 08/12 com ceticismo sobre o pacote fiscal.",
       "periodo_observacao": "2026-W50",
       "data_identificacao": "2026-W01",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 2
     },
     {
@@ -743,8 +840,8 @@
         "agro"
       ],
       "status": "materializado",
-      "relevancia": 46.9,
-      "severidade": 7.5,
+      "relevancia": 45.0,
+      "severidade": 7.2,
       "iminencia": 0.0,
       "ultima_observacao": "OCDE corta PIB 2026 a 1,8% e 2027 a 1,6% (05/12); XP reduz 2027 a 0,3% e economistas veem risco de recessão técnica.",
       "periodo_observacao": "2026-W49",
@@ -752,6 +849,44 @@
       "origem": "real",
       "direcao": "esfriando",
       "noticias_semana": 0
+    },
+    {
+      "id": "tema-construcao",
+      "tipo": "risco",
+      "titulo": "Construção e mercado imobiliário",
+      "dimensao": "E",
+      "setores": [
+        "construcao"
+      ],
+      "status": "em_curso",
+      "relevancia": 44.0,
+      "severidade": 3.8,
+      "iminencia": 5.0,
+      "ultima_observacao": "SindusCon-SP prevê menos lançamentos em 2027 (07/12); confiança da construção cai a 85,8 em novembro (FGV).",
+      "periodo_observacao": "2026-W50",
+      "data_identificacao": "2026-W02",
+      "origem": "real",
+      "direcao": "esquentando",
+      "noticias_semana": 2
+    },
+    {
+      "id": "tema-juros",
+      "tipo": "risco",
+      "titulo": "Juros e política monetária",
+      "dimensao": "E",
+      "setores": [
+        "transversal"
+      ],
+      "status": "em_curso",
+      "relevancia": 35.5,
+      "severidade": 2.1,
+      "iminencia": 5.0,
+      "ultima_observacao": "Focus de 07/12 mantém Selic em 13,75% e eleva IPCA 2027 a 5,32%; Copom decide em 09/12.",
+      "periodo_observacao": "2026-W50",
+      "data_identificacao": "2026-W01",
+      "origem": "real",
+      "direcao": "esquentando",
+      "noticias_semana": 2
     },
     {
       "id": "tema-trabalho",
@@ -767,60 +902,37 @@
         "agro"
       ],
       "status": "em_curso",
-      "relevancia": 41.0,
-      "severidade": 3.2,
-      "iminencia": 5.0,
+      "relevancia": 28.0,
+      "severidade": 3.1,
+      "iminencia": 2.5,
       "ultima_observacao": "Jornada de 42 horas a partir de 16/12 custará R$ 800 mi a R$ 1,2 bi/ano à indústria de MT (Fiemt, 07/12).",
       "periodo_observacao": "2026-W50",
       "data_identificacao": "2026-W05",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 1
     },
     {
-      "id": "tema-inflacao",
+      "id": "tema-exterior",
       "tipo": "risco",
-      "titulo": "Inflação e preços",
+      "titulo": "Comércio exterior e tarifas",
       "dimensao": "E",
       "setores": [
+        "agro",
         "transversal",
         "industria",
-        "agro",
-        "construcao"
+        "servicos"
       ],
-      "status": "em_curso",
-      "relevancia": 34.0,
-      "severidade": 1.8,
-      "iminencia": 5.0,
-      "ultima_observacao": "IGP-DI sobe 1,70% em novembro (6,80% em 12 meses) e Focus eleva IPCA 2026 a 5,18% (07/12).",
+      "status": "monitorar",
+      "relevancia": 26.5,
+      "severidade": 2.8,
+      "iminencia": 2.5,
+      "ultima_observacao": "UE discute frango em 8-9/12 e lei antidesmatamento passa a valer em 30/12 para soja, café e carne.",
       "periodo_observacao": "2026-W50",
       "data_identificacao": "2026-W01",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 1
-    },
-    {
-      "id": "tema-consumo",
-      "tipo": "risco",
-      "titulo": "Consumo, renda e endividamento",
-      "dimensao": "E",
-      "setores": [
-        "comercio",
-        "servicos",
-        "ecommerce",
-        "industria",
-        "transversal"
-      ],
-      "status": "materializado",
-      "relevancia": 33.8,
-      "severidade": 5.4,
-      "iminencia": 0.0,
-      "ultima_observacao": "CNC projeta Natal de R$ 103,7 bi, alta real de só 0,4% (03/12), com menos temporários.",
-      "periodo_observacao": "2026-W49",
-      "data_identificacao": "2026-W03",
-      "origem": "real",
-      "direcao": "esfriando",
-      "noticias_semana": 0
     }
   ]
 }

@@ -10355,6 +10355,63 @@
     "setores": [
      "construcao"
     ]
+   },
+   {
+    "titulo": "Varejo sobe 0,1% em outubro, com sete de oito atividades em queda",
+    "palavra": "PMC",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,68%, a 167.726 pontos, e dólar sobe a R$ 5,72 com dúvida fiscal",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Abecs/Datafolha: presentes de Natal devem movimentar R$ 57,5 bilhões",
+    "palavra": "Natal",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Exportação de carne bovina cai 32,3% por dia útil no início de dezembro; preço sobe 20%",
+    "palavra": "carne",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "UE discute frango brasileiro em 8 e 9/12; lei antidesmatamento vale a partir de 30/12",
+    "palavra": "EUDR",
+    "tema": "exterior",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Trabuco deve preparar novo ajuste fiscal para março de 2027",
+    "palavra": "Trabuco",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Alcolumbre quer PEC do ajuste fiscal como 1º item no Senado em 9/12",
+    "palavra": "PEC",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
    }
   ]
  }

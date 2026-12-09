@@ -1,0 +1,21 @@
+{"setores": {
+  "comercio": {
+    "prov": "O varejo andou de lado pelo terceiro mês e só o supermercado cresce: seu mix de Natal está apostando no item certo?",
+    "quote": "As vendas do varejo subiram 0,1% em outubro, com sete das oito atividades em queda e só supermercados em alta, de 1,1% (IBGE, 08/12).",
+    "edi": [
+      "A PMC de outubro confirma o varejo estagnado: +0,1% no mês, terceiro resultado perto de zero, e +1,7% em 12 meses. O ampliado recuou 0,8%. Caíram informática e comunicação (-6,1%), livros e papelaria (-2,2%), vestuário e calçados (-1,5%) e móveis e eletrodomésticos (-1,4%); só o setor de supermercados, alimentos e bebidas subiu (1,1%).",
+      "Para o Natal, a Abecs/Datafolha (08/12) projeta R$ 57,5 bilhões em presentes, alta de 8%, gasto médio de R$ 547 e roupas e calçados à frente (61%). A CNC é mais cautelosa, com alta real de 0,4%. O Pix lidera os pagamentos (51%), e o dólar voltou a R$ 5,72 em 08/12, o que encarece reposição de importados."
+    ],
+    "acoes": [
+      {"ico": "👕", "txt": "Concentre estoque de Natal em roupas, calçados e brinquedos, os itens mais citados na pesquisa Abecs/Datafolha."},
+      {"ico": "💳", "txt": "Ofereça Pix com desconto: é o meio preferido por 51% dos compradores de Natal."},
+      {"ico": "📉", "txt": "Evite reforçar estoque de eletrônicos e informática, categoria que caiu 6,1% em outubro."}
+    ]
+  }
+ },
+ "panorama": {"acoes": [
+  {"ico": "🏛️", "txt": "Senado pode votar a PEC do ajuste fiscal em 09/12; Trabuco sinaliza nova rodada de medidas em março de 2027."},
+  {"ico": "💱", "txt": "Dólar subiu a R$ 5,72 e Ibovespa caiu 0,68% em 08/12 com ceticismo sobre o pacote; proteja compras em moeda estrangeira."},
+  {"ico": "🛒", "txt": "Varejo subiu só 0,1% em outubro (IBGE); Natal deve movimentar R$ 57,5 bi em presentes, segundo Abecs/Datafolha."},
+  {"ico": "🗓️", "txt": "Copom decide a Selic (13,75%) hoje, 09/12, mesmo dia do Fed; IPCA de novembro sai em 11/12."}
+ ]}}
