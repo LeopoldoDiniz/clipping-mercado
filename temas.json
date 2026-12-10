@@ -1,5 +1,5 @@
 {
- "versao": 37,
+ "versao": 38,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -843,7 +843,8 @@
   "feijão": "agro",
   "Abiacom": "ecommerce",
   "CSLL": "fiscal",
-  "EUDR": "exterior"
+  "EUDR": "exterior",
+  "reajustes": "inflacao"
  },
  "leituras": [
   {
@@ -5863,7 +5864,13 @@
    "data": "2026-12-09",
    "semana": "2026-W50",
    "motivo": "palavras novas: EUDR→exterior"
+  },
+  {
+   "versao": 38,
+   "data": "2026-12-10",
+   "semana": "2026-W50",
+   "motivo": "palavras novas: reajustes→inflacao"
   }
  ],
- "atualizado_em": "2026-12-09T10:08:48.032645+00:00"
+ "atualizado_em": "2026-12-10T10:08:08.349094+00:00"
 }

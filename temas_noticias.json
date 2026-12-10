@@ -10412,6 +10412,55 @@
     "setores": [
      "transversal"
     ]
+   },
+   {
+    "titulo": "Copom mantém Selic em 13,75% por unanimidade na última reunião de 2026",
+    "palavra": "Copom",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa sobe 0,23%, a 168.112 pontos, e dólar cai a R$ 5,686 após Fed elevar juros",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Emprego na indústria cai 0,5% em outubro e faturamento recua 1,3%, diz CNI",
+    "palavra": "emprego",
+    "tema": "trabalho",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "68,2% das indústrias planejam subir preços em três meses, aponta CNI",
+    "palavra": "reajustes",
+    "tema": "inflacao",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "FecomercioSP projeta varejo paulista 6% menor em dezembro, a R$ 138,6 bilhões",
+    "palavra": "varejo",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Senado adia votação da PEC do ajuste fiscal para 10/12 às 10h",
+    "palavra": "PEC",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
    }
   ]
  }

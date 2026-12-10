@@ -309,6 +309,92 @@
           "url": "https://www.metropoles.com/brasil/ajuste-fiscal-alcolumbre-diz-desejar-que-pec-seja-1o-item-da-pauta-na-4a"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Copom mantém Selic em 13,75% por unanimidade na última reunião de 2026",
+      "texto": "Copom manteve a Selic em 13,75% em 09/12, segunda pausa seguida após cinco cortes de 0,25 ponto, citando guerra no Oriente Médio e IPCA-15 de 4,64% em 12 meses.",
+      "palavra": "Copom",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa sobe 0,23%, a 168.112 pontos, e dólar cai a R$ 5,686 após Fed elevar juros",
+      "texto": "Em 09/12, Ibovespa subiu 0,23%, a 168.112 pontos, e dólar recuou 0,66%, a R$ 5,686; Fed elevou juros em 0,25 ponto, para 4,00%-4,25%.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "Emprego na indústria cai 0,5% em outubro e faturamento recua 1,3%, diz CNI",
+      "texto": "CNI (09/12): emprego industrial caiu 0,5% em outubro, menor nível em dois anos; faturamento recuou 1,3% e uso da capacidade foi a 76,1%, 3,7 pontos abaixo de outubro/2025.",
+      "palavra": "emprego",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "68,2% das indústrias planejam subir preços em três meses, aponta CNI",
+      "texto": "Consulta da CNI com 203 indústrias (16 a 27/11) indica que 68,2% pretendem elevar preços em três meses e 76,5% esperam queda de margem líquida.",
+      "palavra": "reajustes",
+      "tema": "inflacao",
+      "fontes": [
+        {
+          "nome": "Piranot/CNI",
+          "url": "https://www.piranot.com.br/2026/12/09/noticias/economia/industrias-preveem-aumento-precos-cni/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio",
+        "construcao"
+      ],
+      "titulo": "FecomercioSP projeta varejo paulista 6% menor em dezembro, a R$ 138,6 bilhões",
+      "texto": "FecomercioSP (09/12) projeta faturamento de R$ 138,6 bi no varejo paulista em dezembro, queda de 6%; eletroeletrônicos -24,3% e materiais de construção -11,7%.",
+      "palavra": "varejo",
+      "fontes": [
+        {
+          "nome": "FecomercioSP",
+          "url": "https://fecomercio.com.br/pesquisas/com-natal-faturamento-do-varejo-paulista-deve-atingir-r-1386-bilhoes-em-dezembro/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Senado adia votação da PEC do ajuste fiscal para 10/12 às 10h",
+      "texto": "Votação da PEC 26/2026 foi adiada na madrugada de 10/12 por impasse com MDB sobre o Fundeb; plenário aprovou calendário especial por 52 a 23 e retoma às 10h.",
+      "palavra": "PEC",
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -385,7 +471,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 09/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 10/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -405,9 +491,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,77",
+      "valor": "R$ 5,69",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 08/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 09/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -497,20 +583,24 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🏛️",
-          "txt": "Senado pode votar a PEC do ajuste fiscal em 09/12; Trabuco sinaliza nova rodada de medidas em março de 2027."
+          "ico": "🏦",
+          "txt": "Copom manteve a Selic em 13,75% em 09/12, por unanimidade e sem sinalizar cortes; planeje crédito de 2027 com juro alto."
         },
         {
           "ico": "💱",
-          "txt": "Dólar subiu a R$ 5,72 e Ibovespa caiu 0,68% em 08/12 com ceticismo sobre o pacote; proteja compras em moeda estrangeira."
+          "txt": "Dólar caiu 0,66%, a R$ 5,686, e Ibovespa subiu 0,23% em 09/12, mesmo com o Fed elevando juros a 4,00%-4,25%."
         },
         {
-          "ico": "🛒",
-          "txt": "Varejo subiu só 0,1% em outubro (IBGE); Natal deve movimentar R$ 57,5 bi em presentes, segundo Abecs/Datafolha."
+          "ico": "🏛️",
+          "txt": "Senado adiou a votação da PEC do ajuste fiscal para 10/12 às 10h, após impasse com o MDB sobre o Fundeb."
+        },
+        {
+          "ico": "🏭",
+          "txt": "68,2% das indústrias planejam subir preços em três meses (CNI); negocie contratos com fornecedores antes dos reajustes."
         },
         {
           "ico": "🗓️",
-          "txt": "Copom decide a Selic (13,75%) hoje, 09/12, mesmo dia do Fed; IPCA de novembro sai em 11/12."
+          "txt": "IPCA de novembro sai em 11/12; a prévia (IPCA-15) marcou 4,64% em 12 meses."
         }
       ]
     },
@@ -653,7 +743,7 @@
     "fiscal": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "PEC do ajuste pode ir a voto no Senado em 09/12; Trabuco sinaliza nova rodada em março; Ibovespa cai 0,68% em 08/12.",
+      "texto": "Votação da PEC do ajuste no Senado adiada na madrugada de 10/12 por impasse sobre Fundeb; retomada prevista às 10h.",
       "fontes": [
         "O Globo",
         "Brasil 247",
@@ -661,17 +751,19 @@
         "CNN Brasil",
         "Metrópoles",
         "NC News",
-        "O Repórter"
+        "O Repórter",
+        "Agência Senado"
       ]
     },
     "juros": {
       "tipo": "risco",
-      "status": "em_curso",
-      "texto": "Focus de 07/12 mantém Selic em 13,75% e eleva IPCA 2027 a 5,32%; Copom decide em 09/12.",
+      "status": "materializado",
+      "texto": "Copom mantém Selic em 13,75% em 09/12, segunda pausa seguida, sem sinalizar retomada de cortes; Fed sobe juros a 4,00%-4,25%.",
       "fontes": [
         "Correio Braziliense",
         "Focus/BCB",
-        "InfoMoney"
+        "InfoMoney",
+        "O Tempo"
       ]
     },
     "construcao": {
@@ -686,18 +778,21 @@
     "trabalho": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Jornada de 42 horas a partir de 16/12 custará R$ 800 mi a R$ 1,2 bi/ano à indústria de MT (Fiemt, 07/12).",
+      "texto": "Emprego industrial cai 0,5% em outubro, menor nível em dois anos (CNI, 09/12); jornada de 42h pressiona custos em MT.",
       "fontes": [
-        "Fiemt"
+        "Fiemt",
+        "CNI",
+        "Agência Brasil"
       ]
     },
     "inflacao": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "IGP-DI sobe 1,70% em novembro (6,80% em 12 meses) e Focus eleva IPCA 2026 a 5,18% (07/12).",
+      "texto": "68,2% das indústrias planejam subir preços em três meses (CNI, 09/12); IGP-DI de 1,70% em novembro.",
       "fontes": [
         "FGV",
-        "Focus/BCB"
+        "Focus/BCB",
+        "CNI"
       ]
     },
     "regulacao": {
@@ -719,21 +814,23 @@
       ]
     },
     "cambio": {
-      "tipo": "risco",
-      "status": "em_curso",
-      "texto": "Dólar sobe 0,58%, a R$ 5,7246, e Ibovespa cai a 167.726 pontos em 08/12 com ceticismo sobre o pacote fiscal.",
+      "tipo": "oportunidade",
+      "status": "monitorar",
+      "texto": "Dólar recua 0,66%, a R$ 5,686, e Ibovespa sobe 0,23%, a 168.112 pontos, em 09/12.",
       "fontes": [
         "O Repórter",
-        "BPMoney"
+        "BPMoney",
+        "InfoMoney"
       ]
     },
     "consumo": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Varejo sobe só 0,1% em outubro (PMC, 08/12), com 7 de 8 atividades em queda; Abecs projeta R$ 57,5 bi em presentes de Natal.",
+      "texto": "FecomercioSP projeta varejo paulista 6% menor em dezembro (R$ 138,6 bi); PMC de outubro sobe só 0,1%.",
       "fontes": [
         "IBGE",
-        "Abecs/Datafolha"
+        "Abecs/Datafolha",
+        "FecomercioSP"
       ]
     },
     "exterior": {
@@ -743,13 +840,21 @@
       "fontes": [
         "NC News"
       ]
+    },
+    "atividade": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Faturamento industrial cai 1,3% em outubro e uso da capacidade vai a 76,1%, 3,7 pontos abaixo de um ano antes (CNI, 09/12).",
+      "fontes": [
+        "CNI"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 09/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 10/12/2026",
     "ipca": "0,14%|Mês · acum. ano 4,10% · 12m 4,63% · meta 3,0% (teto 4,5%) · IBGE out/26 · Projeç",
-    "cambio": "R$ 5,77|Dólar PTAX venda · BCB · 08/12/2026",
+    "cambio": "R$ 5,69|Dólar PTAX venda · BCB · 09/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

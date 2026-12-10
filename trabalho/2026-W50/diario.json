@@ -32,5 +32,18 @@
         "indicador Varejo (PMC) atualizado: 0,1%"
       ]
     }
+  },
+  {
+    "data": "2026-12-10",
+    "em": "2026-12-10T10:08:19.752427+00:00",
+    "noticias_novas": 6,
+    "total_semana": 24,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,69",
+        "tema materializou: juros"
+      ]
+    }
   }
 ]
