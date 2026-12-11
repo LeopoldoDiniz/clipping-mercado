@@ -1,0 +1,155 @@
+{
+ "clipping": [
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "PEC do ajuste fiscal passa no Senado e no 1º turno da Câmara em 10/12",
+   "texto": "Senado aprovou a PEC 26/2026 em 10/12 (68 a 7 e 66 a 8), com corte de emendas reduzido de 30% para 10%; Câmara aprovou 1º turno por 356 a 116.",
+   "palavra": "PEC",
+   "fontes": [
+    {
+     "nome": "Agência Senado",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+    },
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/politica/congresso/2026/12/10/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-em-primeiro-turno"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Ibovespa cai 1,51%, a 165.566 pontos, e dólar sobe a R$ 5,782 com pacote desidratado",
+   "texto": "Em 10/12, Ibovespa recuou 1,51%, a 165.566 pontos, e dólar subiu 1,69%, a R$ 5,782, com dúvidas sobre o pacote fiscal e queda de 3,13% do Dow Jones.",
+   "palavra": "Ibovespa",
+   "fontes": [
+    {
+     "nome": "Money Times",
+     "url": "https://www.moneytimes.com.br/ibovespa-10-12-26-lils/"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "servicos"
+   ],
+   "titulo": "Volume de serviços cai 0,3% em outubro e recua 1,3% em 12 meses, pior desde 2021",
+   "texto": "PMS do IBGE (10/12): serviços caíram 0,3% em outubro, segunda queda seguida; ante outubro/2025, -1,3%, maior queda anual desde fevereiro de 2021; três de cinco atividades recuaram.",
+   "palavra": "PMS",
+   "fontes": [
+    {
+     "nome": "IBGE",
+     "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro"
+    },
+    {
+     "nome": "Fecomércio RS",
+     "url": "https://www.fecomercio-rs.org.br/noticiadetalhe/2026/12/10/Volume-de-servicos-recua-0-3-no-Brasil-e-avanca-0-6-no-RS-em-outubro-/461c4d3c-7119-4e13-844f-c3ab7a20915f"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "ecommerce",
+    "comercio"
+   ],
+   "titulo": "Câmara aprova Cide Digital de 5% incluindo marketplaces; IDV alerta para preços",
+   "texto": "Câmara aprovou por 361 a 122 o PL 6.155/26: Cide de 5% sobre receita de grandes plataformas, incluindo comissão de marketplaces, desde abril/2027; Mercado Livre estima custo de R$ 1,5 bi.",
+   "palavra": "marketplace",
+   "fontes": [
+    {
+     "nome": "Central do Varejo",
+     "url": "https://centraldovarejo.com.br/camara-aprova-cide-digital-com-marketplaces-e-idv-alerta-para-alta-de-precos/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Governo prorroga desoneração de gasolina e etanol até 31/12",
+   "texto": "Decreto no DOU de 10/12 mantém zerados PIS/Cofins e Cide da gasolina e PIS/Cofins do etanol, com subvenção de R$ 0,428/litro, até 31/12; custo de R$ 2,44 bilhões.",
+   "palavra": "gasolina",
+   "fontes": [
+    {
+     "nome": "Rondônia Direta",
+     "url": "https://rondoniadireta.com/governo-prorroga-desoneracao-da-gasolina-e-do-etanol/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "agro"
+   ],
+   "titulo": "UE mantém embargo ao frango brasileiro; perda estimada em US$ 98,9 milhões por mês",
+   "texto": "UE manteve em 09/12 o embargo ao frango e ao mel do Brasil, vigente desde 03/09; nova deliberação perto de 11/01/2027. Exportações à UE somaram US$ 925 milhões até outubro.",
+   "palavra": "frango",
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/10/por-que-ue-mantem-embargo-frango-brasileiro"
+    }
+   ]
+  }
+ ],
+ "leituras_temas": {
+  "fiscal": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "PEC do ajuste aprovada no Senado (68 a 7) e no 1º turno da Câmara (356 a 116) em 10/12, com economia reduzida a cerca de R$ 70 bi.",
+   "fontes": [
+    "Agência Senado",
+    "O Tempo"
+   ]
+  },
+  "cambio": {
+   "tipo": "risco",
+   "status": "materializado",
+   "texto": "Dólar sobe 1,69%, a R$ 5,782, e Ibovespa cai 1,51%, a 165.566 pontos, em 10/12 com pacote desidratado.",
+   "fontes": [
+    "Money Times",
+    "Agência Brasil"
+   ]
+  },
+  "atividade": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Serviços caem 0,3% em outubro e 1,3% em 12 meses, pior resultado anual desde 2021 (IBGE, 10/12); indústria fatura 1,3% menos.",
+   "fontes": [
+    "IBGE",
+    "CNI"
+   ]
+  },
+  "regulacao": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Câmara aprova Cide Digital de 5% sobre plataformas, incluindo marketplaces, a partir de abril/2027; Mercado Livre prevê repasse a lojistas.",
+   "fontes": [
+    "Central do Varejo"
+   ]
+  },
+  "combustiveis": {
+   "tipo": "oportunidade",
+   "status": "em_curso",
+   "texto": "Desoneração de gasolina e etanol prorrogada até 31/12 por decreto de 10/12, custo de R$ 2,44 bi.",
+   "fontes": [
+    "Rondônia Direta"
+   ]
+  },
+  "exterior": {
+   "tipo": "risco",
+   "status": "materializado",
+   "texto": "UE mantém embargo ao frango brasileiro em 09/12; perda estimada em até US$ 98,9 milhões por mês.",
+   "fontes": [
+    "TV Sim Brasil"
+   ]
+  }
+ },
+ "novos_temas": []
+}

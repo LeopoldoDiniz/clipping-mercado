@@ -10461,6 +10461,55 @@
     "setores": [
      "transversal"
     ]
+   },
+   {
+    "titulo": "PEC do ajuste fiscal passa no Senado e no 1º turno da Câmara em 10/12",
+    "palavra": "PEC",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 1,51%, a 165.566 pontos, e dólar sobe a R$ 5,782 com pacote desidratado",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Volume de serviços cai 0,3% em outubro e recua 1,3% em 12 meses, pior desde 2021",
+    "palavra": "PMS",
+    "tema": "atividade",
+    "setores": [
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Câmara aprova Cide Digital de 5% incluindo marketplaces; IDV alerta para preços",
+    "palavra": "marketplace",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Governo prorroga desoneração de gasolina e etanol até 31/12",
+    "palavra": "gasolina",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "UE mantém embargo ao frango brasileiro; perda estimada em US$ 98,9 milhões por mês",
+    "palavra": "frango",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

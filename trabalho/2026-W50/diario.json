@@ -45,5 +45,28 @@
         "tema materializou: juros"
       ]
     }
+  },
+  {
+    "data": "2026-12-11",
+    "em": "2026-12-11T10:09:18.884262+00:00",
+    "noticias_novas": 6,
+    "total_semana": 30,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,73",
+        "tema materializou: cambio",
+        "tema materializou: exterior"
+      ],
+      "agro": [
+        "tema materializou: exterior"
+      ],
+      "industria": [
+        "tema materializou: exterior"
+      ],
+      "servicos": [
+        "tema materializou: exterior"
+      ]
+    }
   }
 ]

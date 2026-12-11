@@ -395,6 +395,103 @@
           "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "PEC do ajuste fiscal passa no Senado e no 1º turno da Câmara em 10/12",
+      "texto": "Senado aprovou a PEC 26/2026 em 10/12 (68 a 7 e 66 a 8), com corte de emendas reduzido de 30% para 10%; Câmara aprovou 1º turno por 356 a 116.",
+      "palavra": "PEC",
+      "fontes": [
+        {
+          "nome": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+        },
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/10/camara-dos-deputados-aprova-pec-do-ajuste-fiscal-em-primeiro-turno"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 1,51%, a 165.566 pontos, e dólar sobe a R$ 5,782 com pacote desidratado",
+      "texto": "Em 10/12, Ibovespa recuou 1,51%, a 165.566 pontos, e dólar subiu 1,69%, a R$ 5,782, com dúvidas sobre o pacote fiscal e queda de 3,13% do Dow Jones.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/ibovespa-10-12-26-lils/"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "servicos"
+      ],
+      "titulo": "Volume de serviços cai 0,3% em outubro e recua 1,3% em 12 meses, pior desde 2021",
+      "texto": "PMS do IBGE (10/12): serviços caíram 0,3% em outubro, segunda queda seguida; ante outubro/2025, -1,3%, maior queda anual desde fevereiro de 2021; três de cinco atividades recuaram.",
+      "palavra": "PMS",
+      "fontes": [
+        {
+          "nome": "IBGE",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro"
+        },
+        {
+          "nome": "Fecomércio RS",
+          "url": "https://www.fecomercio-rs.org.br/noticiadetalhe/2026/12/10/Volume-de-servicos-recua-0-3-no-Brasil-e-avanca-0-6-no-RS-em-outubro-/461c4d3c-7119-4e13-844f-c3ab7a20915f"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ],
+      "titulo": "Câmara aprova Cide Digital de 5% incluindo marketplaces; IDV alerta para preços",
+      "texto": "Câmara aprovou por 361 a 122 o PL 6.155/26: Cide de 5% sobre receita de grandes plataformas, incluindo comissão de marketplaces, desde abril/2027; Mercado Livre estima custo de R$ 1,5 bi.",
+      "palavra": "marketplace",
+      "fontes": [
+        {
+          "nome": "Central do Varejo",
+          "url": "https://centraldovarejo.com.br/camara-aprova-cide-digital-com-marketplaces-e-idv-alerta-para-alta-de-precos/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Governo prorroga desoneração de gasolina e etanol até 31/12",
+      "texto": "Decreto no DOU de 10/12 mantém zerados PIS/Cofins e Cide da gasolina e PIS/Cofins do etanol, com subvenção de R$ 0,428/litro, até 31/12; custo de R$ 2,44 bilhões.",
+      "palavra": "gasolina",
+      "fontes": [
+        {
+          "nome": "Rondônia Direta",
+          "url": "https://rondoniadireta.com/governo-prorroga-desoneracao-da-gasolina-e-do-etanol/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "UE mantém embargo ao frango brasileiro; perda estimada em US$ 98,9 milhões por mês",
+      "texto": "UE manteve em 09/12 o embargo ao frango e ao mel do Brasil, vigente desde 03/09; nova deliberação perto de 11/01/2027. Exportações à UE somaram US$ 925 milhões até outubro.",
+      "palavra": "frango",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/10/por-que-ue-mantem-embargo-frango-brasileiro"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -471,7 +568,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 10/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 11/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -491,9 +588,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,69",
+      "valor": "R$ 5,73",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 09/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 10/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -583,47 +680,43 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🏦",
-          "txt": "Copom manteve a Selic em 13,75% em 09/12, por unanimidade e sem sinalizar cortes; planeje crédito de 2027 com juro alto."
+          "ico": "🏛️",
+          "txt": "PEC do ajuste passou no Senado e no 1º turno da Câmara (356 a 116) em 10/12; 2º turno em 11/12."
         },
         {
           "ico": "💱",
-          "txt": "Dólar caiu 0,66%, a R$ 5,686, e Ibovespa subiu 0,23% em 09/12, mesmo com o Fed elevando juros a 4,00%-4,25%."
+          "txt": "Dólar subiu 1,69%, a R$ 5,782, e Ibovespa caiu 1,51% em 10/12; proteja compras em moeda estrangeira."
         },
         {
-          "ico": "🏛️",
-          "txt": "Senado adiou a votação da PEC do ajuste fiscal para 10/12 às 10h, após impasse com o MDB sobre o Fundeb."
-        },
-        {
-          "ico": "🏭",
-          "txt": "68,2% das indústrias planejam subir preços em três meses (CNI); negocie contratos com fornecedores antes dos reajustes."
+          "ico": "📉",
+          "txt": "Serviços caíram 0,3% em outubro e 1,3% em 12 meses, pior resultado anual desde 2021 (IBGE)."
         },
         {
           "ico": "🗓️",
-          "txt": "IPCA de novembro sai em 11/12; a prévia (IPCA-15) marcou 4,64% em 12 meses."
+          "txt": "IPCA de novembro sai hoje, 11/12; Selic segue em 13,75% após o Copom de 09/12."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "OCDE e XP cortam o PIB e a balança bate US$ 7,7 bi: dá para compensar o mercado interno com exportação?",
-        "quote": "A balança comercial teve superávit de US$ 7,7 bilhões em novembro, com exportações de US$ 35 bilhões, alta de 24,4% (Secex/MDIC, 04/12).",
+        "prov": "Emprego no menor nível em dois anos e dólar a R$ 5,78: hora de reprecificar ou de buscar exportação?",
+        "quote": "O emprego industrial caiu 0,5% em outubro, ao menor nível em dois anos, e o faturamento recuou 1,3% (CNI, 09/12).",
         "edi": [
-          "O mercado interno esfria: a produção industrial caiu 0,2% em outubro, o PMI industrial de novembro ficou em 43,4 e a OCDE cortou o PIB do Brasil para 1,8% em 2026 e 1,6% em 2027 (05/12). A XP reduziu o PIB de 2027 de 1% para 0,3%, e economistas já veem risco de recessão técnica.",
-          "Lá fora há espaço: as exportações subiram 24,4% em novembro e as vendas aos EUA, 45,5%. Na cúpula de 04/12, Lula propôs rever regras de origem do Mercosul e linhas da Tarifa Externa Comum, tema a acompanhar para quem importa insumos da região. O Copom decide a Selic de 13,75% em 08 e 09/12."
+          "A indústria entra em dezembro com demanda fraca: faturamento -1,3% em outubro, uso da capacidade em 76,1% (3,7 pontos abaixo de um ano antes) e emprego no menor nível em dois anos (CNI, 09/12). Mesmo assim, 68,2% das empresas consultadas pela CNI planejam subir preços em três meses.",
+          "O câmbio voltou a pesar: o dólar subiu 1,69% em 10/12, a R$ 5,782, com dúvidas sobre a PEC do ajuste, aprovada no Senado e no 1º turno da Câmara. Lá fora, a UE manteve em 09/12 o embargo ao frango brasileiro, sinal de barreiras sanitárias e ambientais mais duras, com a EUDR valendo a partir de 30/12."
         ],
         "acoes": [
           {
+            "ico": "💱",
+            "txt": "Reveja a cotação de insumos importados com o dólar a R$ 5,78 e avalie hedge para o 1º trimestre."
+          },
+          {
             "ico": "🚢",
-            "txt": "Avalie redirecionar parte da produção para exportação com o dólar acima de R$ 5,70."
+            "txt": "Use o câmbio mais alto para ampliar exportações, checando exigências da EUDR para quem vende à UE."
           },
           {
-            "ico": "📦",
-            "txt": "Planeje 2027 com PIB perto de zero; mantenha estoques e investimentos enxutos."
-          },
-          {
-            "ico": "🌎",
-            "txt": "Mapeie insumos do Mercosul expostos a mudança nas regras de origem."
+            "ico": "🏷️",
+            "txt": "Teste reajustes por linha de produto: com capacidade a 76,1%, volume perdido custa caro."
           }
         ]
       },
@@ -650,46 +743,46 @@
         ]
       },
       "servicos": {
-        "prov": "Cortes de PIB em série e PMI em contração: sua carteira de contratos aguenta 2027?",
-        "quote": "A XP reduziu de 1% para 0,3% a projeção do PIB de 2027, e economistas veem risco crescente de recessão técnica (Seu Dinheiro, 05/12).",
+        "prov": "Serviços caem no ritmo mais forte desde 2021: seus contratos de 2027 já preveem demanda menor?",
+        "quote": "O volume de serviços caiu 0,3% em outubro e 1,3% ante outubro de 2025, a maior queda anual desde fevereiro de 2021 (IBGE, 10/12).",
         "edi": [
-          "O PMI de serviços de novembro ficou em 46,8, ainda em contração, e a OCDE cortou o PIB do Brasil para 1,8% em 2026 e 1,6% em 2027 (05/12). A recuperação a 2% só aparece em 2028 nas projeções da organização.",
-          "Serviços ligados ao comércio exterior têm suporte: exportações subiram 24,4% em novembro, com superávit de US$ 7,7 bilhões. O Copom decide a Selic de 13,75% em 08 e 09/12."
+          "A PMS de outubro mostra segunda queda seguida (-0,3%), com três de cinco atividades em baixa e a publicidade afetada pelo fim das bets; em 12 meses o setor ainda acumula 1,5%. O PMI de serviços de novembro, em 46,8, indica que a fraqueza continua.",
+          "A agenda regulatória adiciona custo: a Câmara aprovou a Cide Digital de 5% sobre receita de grandes plataformas a partir de abril de 2027, e a PEC do ajuste avançou no Congresso em 10/12. O dólar a R$ 5,78 encarece software e serviços contratados em moeda estrangeira."
         ],
         "acoes": [
           {
-            "ico": "📊",
-            "txt": "Revise metas de 2027 com cenário de PIB entre 0% e 1%."
+            "ico": "📉",
+            "txt": "Planeje 2027 com volume estável ou em queda; priorize margem a crescimento."
           },
           {
-            "ico": "🤝",
-            "txt": "Renove contratos corporativos agora, com prazos mais longos."
+            "ico": "💻",
+            "txt": "Revise contratos de software e nuvem cotados em dólar antes das renovações de janeiro."
           },
           {
-            "ico": "🚚",
-            "txt": "Ofereça logística e serviços a exportadores, segmento em alta."
+            "ico": "📣",
+            "txt": "Agências e mídia: reponha a receita perdida das bets com varejo e serviços financeiros."
           }
         ]
       },
       "agro": {
-        "prov": "Carne dispara nos EUA, mas falta chuva no Matopiba: sua soja está protegida?",
-        "quote": "As exportações aos EUA subiram 45,5% em novembro, a US$ 3,77 bilhões, puxadas pela carne bovina, que cresceu 178% (Secex, 04/12).",
+        "prov": "UE mantém o embargo ao frango e a EUDR começa em 30/12: quanto da sua receita depende da Europa?",
+        "quote": "A UE manteve em 09/12 o embargo ao frango brasileiro, com perda estimada em até US$ 98,9 milhões por mês (TV Sim Brasil, 10/12).",
         "edi": [
-          "A agropecuária exportou 19,1% mais em novembro e a balança teve superávit de US$ 7,7 bilhões. O boi gordo teve em novembro a maior média real em 32 anos, R$ 394,55, sustentado pela demanda externa.",
-          "O risco é climático: entre 23/11 e 02/12 choveu 30% a 50% abaixo da média em Mato Grosso e até 80% abaixo no Matopiba (EarthDaily). O milho caiu 2,42% na semana, a R$ 63,75, e a Anec cortou a exportação do grão para 41 milhões de t."
+          "A Europa endurece: o embargo ao frango e ao mel, vigente desde 03/09, foi mantido em 09/12 e só volta a ser votado perto de 11/01/2027; até outubro, o Brasil exportou US$ 925 milhões em frango à UE. A lei antidesmatamento (EUDR) passa a valer em 30/12.",
+          "No restante, o quadro é misto: o milho exportou recorde de 6,9 milhões de t em novembro, mas com preço em queda, e os embarques de carne bovina caíram 32,3% por dia útil no início de dezembro. O dólar a R$ 5,782 em 10/12 melhora a receita em reais de quem exporta."
         ],
         "acoes": [
           {
-            "ico": "🌧️",
-            "txt": "Monitore umidade do solo em MT e Matopiba e revise seguro e venda antecipada."
+            "ico": "🐔",
+            "txt": "Redirecione lotes de frango para Ásia e Oriente Médio enquanto a UE não reabre."
           },
           {
-            "ico": "🐂",
-            "txt": "Aproveite a demanda dos EUA para negociar lotes de boi com prêmio."
+            "ico": "🌳",
+            "txt": "Garanta rastreabilidade e georreferenciamento exigidos pela EUDR antes de 30/12."
           },
           {
-            "ico": "🌽",
-            "txt": "Escalone vendas de milho enquanto a paridade de exportação está fraca."
+            "ico": "💵",
+            "txt": "Aproveite o dólar perto de R$ 5,78 para travar parte das vendas de exportação."
           }
         ]
       },
@@ -743,7 +836,7 @@
     "fiscal": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Votação da PEC do ajuste no Senado adiada na madrugada de 10/12 por impasse sobre Fundeb; retomada prevista às 10h.",
+      "texto": "PEC do ajuste aprovada no Senado (68 a 7) e no 1º turno da Câmara (356 a 116) em 10/12, com economia reduzida a cerca de R$ 70 bi.",
       "fontes": [
         "O Globo",
         "Brasil 247",
@@ -752,7 +845,8 @@
         "Metrópoles",
         "NC News",
         "O Repórter",
-        "Agência Senado"
+        "Agência Senado",
+        "O Tempo"
       ]
     },
     "juros": {
@@ -797,10 +891,11 @@
     },
     "regulacao": {
       "tipo": "risco",
-      "status": "monitorar",
-      "texto": "Pacote propõe Cide sobre big techs: R$ 7 bi em 2027 e R$ 29,6 bi até 2030 (07/12).",
+      "status": "em_curso",
+      "texto": "Câmara aprova Cide Digital de 5% sobre plataformas, incluindo marketplaces, a partir de abril/2027; Mercado Livre prevê repasse a lojistas.",
       "fontes": [
-        "Correio Braziliense"
+        "Correio Braziliense",
+        "Central do Varejo"
       ]
     },
     "agro": {
@@ -814,13 +909,15 @@
       ]
     },
     "cambio": {
-      "tipo": "oportunidade",
-      "status": "monitorar",
-      "texto": "Dólar recua 0,66%, a R$ 5,686, e Ibovespa sobe 0,23%, a 168.112 pontos, em 09/12.",
+      "tipo": "risco",
+      "status": "materializado",
+      "texto": "Dólar sobe 1,69%, a R$ 5,782, e Ibovespa cai 1,51%, a 165.566 pontos, em 10/12 com pacote desidratado.",
       "fontes": [
         "O Repórter",
         "BPMoney",
-        "InfoMoney"
+        "InfoMoney",
+        "Money Times",
+        "Agência Brasil"
       ]
     },
     "consumo": {
@@ -835,26 +932,36 @@
     },
     "exterior": {
       "tipo": "risco",
-      "status": "monitorar",
-      "texto": "UE discute frango em 8-9/12 e lei antidesmatamento passa a valer em 30/12 para soja, café e carne.",
+      "status": "materializado",
+      "texto": "UE mantém embargo ao frango brasileiro em 09/12; perda estimada em até US$ 98,9 milhões por mês.",
       "fontes": [
-        "NC News"
+        "NC News",
+        "TV Sim Brasil"
       ]
     },
     "atividade": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Faturamento industrial cai 1,3% em outubro e uso da capacidade vai a 76,1%, 3,7 pontos abaixo de um ano antes (CNI, 09/12).",
+      "texto": "Serviços caem 0,3% em outubro e 1,3% em 12 meses, pior resultado anual desde 2021 (IBGE, 10/12); indústria fatura 1,3% menos.",
       "fontes": [
-        "CNI"
+        "CNI",
+        "IBGE"
+      ]
+    },
+    "combustiveis": {
+      "tipo": "oportunidade",
+      "status": "em_curso",
+      "texto": "Desoneração de gasolina e etanol prorrogada até 31/12 por decreto de 10/12, custo de R$ 2,44 bi.",
+      "fontes": [
+        "Rondônia Direta"
       ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 10/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 11/12/2026",
     "ipca": "0,14%|Mês · acum. ano 4,10% · 12m 4,63% · meta 3,0% (teto 4,5%) · IBGE out/26 · Projeç",
-    "cambio": "R$ 5,69|Dólar PTAX venda · BCB · 09/12/2026",
+    "cambio": "R$ 5,73|Dólar PTAX venda · BCB · 10/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

@@ -1,0 +1,47 @@
+{"setores": {
+  "industria": {
+    "prov": "Emprego no menor nível em dois anos e dólar a R$ 5,78: hora de reprecificar ou de buscar exportação?",
+    "quote": "O emprego industrial caiu 0,5% em outubro, ao menor nível em dois anos, e o faturamento recuou 1,3% (CNI, 09/12).",
+    "edi": [
+      "A indústria entra em dezembro com demanda fraca: faturamento -1,3% em outubro, uso da capacidade em 76,1% (3,7 pontos abaixo de um ano antes) e emprego no menor nível em dois anos (CNI, 09/12). Mesmo assim, 68,2% das empresas consultadas pela CNI planejam subir preços em três meses.",
+      "O câmbio voltou a pesar: o dólar subiu 1,69% em 10/12, a R$ 5,782, com dúvidas sobre a PEC do ajuste, aprovada no Senado e no 1º turno da Câmara. Lá fora, a UE manteve em 09/12 o embargo ao frango brasileiro, sinal de barreiras sanitárias e ambientais mais duras, com a EUDR valendo a partir de 30/12."
+    ],
+    "acoes": [
+      {"ico": "💱", "txt": "Reveja a cotação de insumos importados com o dólar a R$ 5,78 e avalie hedge para o 1º trimestre."},
+      {"ico": "🚢", "txt": "Use o câmbio mais alto para ampliar exportações, checando exigências da EUDR para quem vende à UE."},
+      {"ico": "🏷️", "txt": "Teste reajustes por linha de produto: com capacidade a 76,1%, volume perdido custa caro."}
+    ]
+  },
+  "servicos": {
+    "prov": "Serviços caem no ritmo mais forte desde 2021: seus contratos de 2027 já preveem demanda menor?",
+    "quote": "O volume de serviços caiu 0,3% em outubro e 1,3% ante outubro de 2025, a maior queda anual desde fevereiro de 2021 (IBGE, 10/12).",
+    "edi": [
+      "A PMS de outubro mostra segunda queda seguida (-0,3%), com três de cinco atividades em baixa e a publicidade afetada pelo fim das bets; em 12 meses o setor ainda acumula 1,5%. O PMI de serviços de novembro, em 46,8, indica que a fraqueza continua.",
+      "A agenda regulatória adiciona custo: a Câmara aprovou a Cide Digital de 5% sobre receita de grandes plataformas a partir de abril de 2027, e a PEC do ajuste avançou no Congresso em 10/12. O dólar a R$ 5,78 encarece software e serviços contratados em moeda estrangeira."
+    ],
+    "acoes": [
+      {"ico": "📉", "txt": "Planeje 2027 com volume estável ou em queda; priorize margem a crescimento."},
+      {"ico": "💻", "txt": "Revise contratos de software e nuvem cotados em dólar antes das renovações de janeiro."},
+      {"ico": "📣", "txt": "Agências e mídia: reponha a receita perdida das bets com varejo e serviços financeiros."}
+    ]
+  },
+  "agro": {
+    "prov": "UE mantém o embargo ao frango e a EUDR começa em 30/12: quanto da sua receita depende da Europa?",
+    "quote": "A UE manteve em 09/12 o embargo ao frango brasileiro, com perda estimada em até US$ 98,9 milhões por mês (TV Sim Brasil, 10/12).",
+    "edi": [
+      "A Europa endurece: o embargo ao frango e ao mel, vigente desde 03/09, foi mantido em 09/12 e só volta a ser votado perto de 11/01/2027; até outubro, o Brasil exportou US$ 925 milhões em frango à UE. A lei antidesmatamento (EUDR) passa a valer em 30/12.",
+      "No restante, o quadro é misto: o milho exportou recorde de 6,9 milhões de t em novembro, mas com preço em queda, e os embarques de carne bovina caíram 32,3% por dia útil no início de dezembro. O dólar a R$ 5,782 em 10/12 melhora a receita em reais de quem exporta."
+    ],
+    "acoes": [
+      {"ico": "🐔", "txt": "Redirecione lotes de frango para Ásia e Oriente Médio enquanto a UE não reabre."},
+      {"ico": "🌳", "txt": "Garanta rastreabilidade e georreferenciamento exigidos pela EUDR antes de 30/12."},
+      {"ico": "💵", "txt": "Aproveite o dólar perto de R$ 5,78 para travar parte das vendas de exportação."}
+    ]
+  }
+ },
+ "panorama": {"acoes": [
+  {"ico": "🏛️", "txt": "PEC do ajuste passou no Senado e no 1º turno da Câmara (356 a 116) em 10/12; 2º turno em 11/12."},
+  {"ico": "💱", "txt": "Dólar subiu 1,69%, a R$ 5,782, e Ibovespa caiu 1,51% em 10/12; proteja compras em moeda estrangeira."},
+  {"ico": "📉", "txt": "Serviços caíram 0,3% em outubro e 1,3% em 12 meses, pior resultado anual desde 2021 (IBGE)."},
+  {"ico": "🗓️", "txt": "IPCA de novembro sai hoje, 11/12; Selic segue em 13,75% após o Copom de 09/12."}
+ ]}}

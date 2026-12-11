@@ -1,10 +1,20 @@
 {
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "setores": {
     "panorama": [
       "indicador SELIC atualizado: 13,75% a.a.",
-      "indicador Câmbio (US$) atualizado: R$ 5,69",
-      "tema materializou: juros"
+      "indicador Câmbio (US$) atualizado: R$ 5,73",
+      "tema materializou: cambio",
+      "tema materializou: exterior"
+    ],
+    "agro": [
+      "tema materializou: exterior"
+    ],
+    "industria": [
+      "tema materializou: exterior"
+    ],
+    "servicos": [
+      "tema materializou: exterior"
     ]
   }
 }
