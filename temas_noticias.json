@@ -10510,6 +10510,57 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Câmara aprova PEC do ajuste fiscal em 2º turno; texto segue à promulgação",
+    "palavra": "PEC",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "IPCA acelera a 0,36% em novembro e acumula 4,82% em 12 meses",
+    "palavra": "IPCA",
+    "tema": "inflacao",
+    "setores": [
+     "transversal",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "INPC de 4,89% em 12 meses leva salário mínimo de 2027 a R$ 1.743",
+    "palavra": "salário-mínimo",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Sinapi sobe 0,23% em novembro, menor taxa do ano; m² chega a R$ 2.010,15",
+    "palavra": "SINAPI",
+    "tema": "construcao",
+    "setores": [
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Confiança da indústria sobe a 42,2 pontos em dezembro, 24º mês abaixo de 50",
+    "palavra": "ICEI",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,24%, a 165.174 pontos, e dólar recua a R$ 5,75",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
    }
   ]
  }

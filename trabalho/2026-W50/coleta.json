@@ -492,6 +492,114 @@
           "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/10/por-que-ue-mantem-embargo-frango-brasileiro"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Câmara aprova PEC do ajuste fiscal em 2º turno; texto segue à promulgação",
+      "texto": "Em 11/12, a Câmara aprovou a PEC 26/2026 em segundo turno por 362 a 121, após 356 a 116 no primeiro; dois trechos vindos do Senado foram retirados e o texto vai à promulgação.",
+      "palavra": "PEC",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-texto-segue-para-a-promulgacao"
+        },
+        {
+          "nome": "Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/11/camara-aprova-em-segundo-turno-pec-do-ajuste-fiscal/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio"
+      ],
+      "titulo": "IPCA acelera a 0,36% em novembro e acumula 4,82% em 12 meses",
+      "texto": "IBGE (11/12): IPCA subiu 0,36% em novembro, ante 0,14% em outubro, puxado por Alimentação e bebidas; tomate (+43,36%) teve maior impacto individual. Acumulado no ano: 4,47%.",
+      "palavra": "IPCA",
+      "fontes": [
+        {
+          "nome": "IBGE",
+          "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/ipca-inflacao-novembro-2026-sobe-ibge/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "INPC de 4,89% em 12 meses leva salário mínimo de 2027 a R$ 1.743",
+      "texto": "INPC subiu 0,41% em novembro e 4,89% em 12 meses (IBGE, 11/12); pela regra, piso de R$ 1.621 vai a R$ 1.743 em 2027, acima dos R$ 1.741 do Orçamento. Decreto ainda não publicado.",
+      "palavra": "salário-mínimo",
+      "tema": "trabalho",
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/brasil/salario-minimo-em-2027-tera-alta-de-r-122-com-inpc-de-novembro-entenda-o-valor/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "construcao"
+      ],
+      "titulo": "Sinapi sobe 0,23% em novembro, menor taxa do ano; m² chega a R$ 2.010,15",
+      "texto": "IBGE (11/12): custo da construção variou 0,23% em novembro, ante 0,29% em outubro; acumula 6,27% no ano e 6,81% em 12 meses. Metro quadrado: R$ 2.010,15.",
+      "palavra": "SINAPI",
+      "fontes": [
+        {
+          "nome": "Metrópoles",
+          "url": "https://www.metropoles.com/brasil/ibge-precos-da-construcao-civil-sobem-023-em-novembro"
+        },
+        {
+          "nome": "Monitor Mercantil",
+          "url": "https://monitormercantil.com.br/custos-da-construcao-variam-023-em-novembro-e-registram-menor-taxa-do-ano/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "Confiança da indústria sobe a 42,2 pontos em dezembro, 24º mês abaixo de 50",
+      "texto": "ICEI da CNI (11/12) subiu de 40,2 para 42,2 pontos em dezembro; expectativas foram a 44 pontos. Indústria completa dois anos de pessimismo, atribuído aos juros altos.",
+      "palavra": "ICEI",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa"
+        },
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cni-industria-completa-dois-anos-de-pessimismo"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 0,24%, a 165.174 pontos, e dólar recua a R$ 5,75",
+      "texto": "Em 11/12, Ibovespa recuou 0,24%, a 165.174 pontos, pressionado por Petrobras com queda do petróleo; dólar caiu 0,54%, a R$ 5,7506, após aprovação da PEC e IPCA.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Canal Rural",
+          "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-queda-de-024-e-dolar-comercial-recua-054/"
+        },
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-cai-054-fecha-57503-ibovespa-recua-024-11-dezembro-2026"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -568,17 +676,17 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 11/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 12/12/2026",
       "fonte": "BCB/SGS"
     },
     {
       "label": "IPCA",
-      "valor": "0,14%",
-      "cor": "up",
-      "sub": "Mês · acum. ano 4,10% · 12m 4,63% · meta 3,0% (teto 4,5%) · IBGE out/26 · Projeção Focus 2026: 5,18%",
+      "valor": "0,36%",
+      "cor": "down",
+      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,18%",
       "fonte": "IBGE",
-      "acum_ano": 4.1,
-      "ipca_12m": 4.63,
+      "acum_ano": 4.47,
+      "ipca_12m": 4.82,
       "meta_inflacao": 3.0,
       "meta_desde": "2026-01-01",
       "meta_fonte": "BCB/SGS 13521",
@@ -588,9 +696,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,73",
+      "valor": "R$ 5,74",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 10/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 11/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -681,42 +789,42 @@
       "acoes": [
         {
           "ico": "🏛️",
-          "txt": "PEC do ajuste passou no Senado e no 1º turno da Câmara (356 a 116) em 10/12; 2º turno em 11/12."
+          "txt": "Câmara aprovou a PEC do ajuste em 2º turno (362 a 121) em 11/12; texto segue à promulgação."
+        },
+        {
+          "ico": "🛒",
+          "txt": "IPCA acelerou a 0,36% em novembro e acumula 4,82% em 12 meses, puxado por alimentos (IBGE)."
+        },
+        {
+          "ico": "👷",
+          "txt": "INPC de 4,89% leva o salário mínimo de 2027 a R$ 1.743; ajuste orçamentos de folha."
         },
         {
           "ico": "💱",
-          "txt": "Dólar subiu 1,69%, a R$ 5,782, e Ibovespa caiu 1,51% em 10/12; proteja compras em moeda estrangeira."
-        },
-        {
-          "ico": "📉",
-          "txt": "Serviços caíram 0,3% em outubro e 1,3% em 12 meses, pior resultado anual desde 2021 (IBGE)."
-        },
-        {
-          "ico": "🗓️",
-          "txt": "IPCA de novembro sai hoje, 11/12; Selic segue em 13,75% após o Copom de 09/12."
+          "txt": "Dólar recuou 0,54%, a R$ 5,75, e Ibovespa caiu 0,24% em 11/12; Selic segue em 13,75%."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "Emprego no menor nível em dois anos e dólar a R$ 5,78: hora de reprecificar ou de buscar exportação?",
-        "quote": "O emprego industrial caiu 0,5% em outubro, ao menor nível em dois anos, e o faturamento recuou 1,3% (CNI, 09/12).",
+        "prov": "Confiança sobe a 42,2, mas segue no 24º mês de pessimismo: a PEC aprovada muda seus planos para 2027?",
+        "quote": "O ICEI subiu de 40,2 para 42,2 pontos em dezembro, mas está abaixo de 50 há 24 meses seguidos (CNI, 11/12).",
         "edi": [
-          "A indústria entra em dezembro com demanda fraca: faturamento -1,3% em outubro, uso da capacidade em 76,1% (3,7 pontos abaixo de um ano antes) e emprego no menor nível em dois anos (CNI, 09/12). Mesmo assim, 68,2% das empresas consultadas pela CNI planejam subir preços em três meses.",
-          "O câmbio voltou a pesar: o dólar subiu 1,69% em 10/12, a R$ 5,782, com dúvidas sobre a PEC do ajuste, aprovada no Senado e no 1º turno da Câmara. Lá fora, a UE manteve em 09/12 o embargo ao frango brasileiro, sinal de barreiras sanitárias e ambientais mais duras, com a EUDR valendo a partir de 30/12."
+          "A indústria fecha o ano com leve melhora de humor: o ICEI foi a 42,2 pontos e as expectativas para seis meses a 44 (CNI, 11/12), ainda em campo pessimista. Os dados reais seguem fracos: emprego industrial no menor nível em dois anos, faturamento -1,3% e uso da capacidade em 76,1% em outubro (CNI, 09/12).",
+          "No macro, a Câmara aprovou a PEC do ajuste em 2º turno em 11/12 (362 a 121), e o dólar recuou 0,54%, a R$ 5,75. O IPCA acelerou a 0,36% em novembro e o salário mínimo de 2027 deve ir a R$ 1.743 pelo INPC de 4,89%, o que pressiona folha e custos com a jornada de 42 horas a partir de 16/12."
         ],
         "acoes": [
           {
-            "ico": "💱",
-            "txt": "Reveja a cotação de insumos importados com o dólar a R$ 5,78 e avalie hedge para o 1º trimestre."
+            "ico": "👷",
+            "txt": "Recalcule a folha de 2027 com o mínimo de R$ 1.743 e a transição para 42 horas semanais."
           },
           {
-            "ico": "🚢",
-            "txt": "Use o câmbio mais alto para ampliar exportações, checando exigências da EUDR para quem vende à UE."
+            "ico": "💱",
+            "txt": "Com o dólar de volta a R$ 5,75, avalie travar parte das compras importadas do 1º trimestre."
           },
           {
             "ico": "🏷️",
-            "txt": "Teste reajustes por linha de produto: com capacidade a 76,1%, volume perdido custa caro."
+            "txt": "Teste reajustes por linha: com capacidade a 76,1%, preservar volume ainda vale mais que margem."
           }
         ]
       },
@@ -765,24 +873,24 @@
         ]
       },
       "agro": {
-        "prov": "UE mantém o embargo ao frango e a EUDR começa em 30/12: quanto da sua receita depende da Europa?",
-        "quote": "A UE manteve em 09/12 o embargo ao frango brasileiro, com perda estimada em até US$ 98,9 milhões por mês (TV Sim Brasil, 10/12).",
+        "prov": "PEC aprovada com IR mínimo a grandes produtores no pacote e UE fechada ao frango: como fica a margem de 2027?",
+        "quote": "A UE manteve em 09/12 o embargo ao frango brasileiro, com nova deliberação só perto de 11/01/2027; exportações ao bloco somaram US$ 925 milhões até outubro.",
         "edi": [
-          "A Europa endurece: o embargo ao frango e ao mel, vigente desde 03/09, foi mantido em 09/12 e só volta a ser votado perto de 11/01/2027; até outubro, o Brasil exportou US$ 925 milhões em frango à UE. A lei antidesmatamento (EUDR) passa a valer em 30/12.",
-          "No restante, o quadro é misto: o milho exportou recorde de 6,9 milhões de t em novembro, mas com preço em queda, e os embarques de carne bovina caíram 32,3% por dia útil no início de dezembro. O dólar a R$ 5,782 em 10/12 melhora a receita em reais de quem exporta."
+          "O ajuste fiscal avançou: a PEC 26/2026 passou em 2º turno na Câmara em 11/12 e vai à promulgação. O pacote anunciado em 07/12 propõe IR mínimo de 10% a produtores rurais com renda acima de R$ 600 mil. O IPCA de novembro (0,36%) foi puxado por alimentos, com o tomate em alta de 43,36% (IBGE, 11/12).",
+          "No comércio exterior, o embargo europeu ao frango continua e a EUDR vale a partir de 30/12. O milho exportou recorde de 6,9 milhões de t em novembro, com preço em queda, e a carne bovina embarcou 32,3% menos por dia útil no início de dezembro, a US$ 6.726/t (+20%). O dólar recuou a R$ 5,75 em 11/12."
         ],
         "acoes": [
           {
-            "ico": "🐔",
-            "txt": "Redirecione lotes de frango para Ásia e Oriente Médio enquanto a UE não reabre."
+            "ico": "🧾",
+            "txt": "Simule o IR mínimo de 10% sobre renda acima de R$ 600 mil no planejamento tributário de 2027."
           },
           {
             "ico": "🌳",
-            "txt": "Garanta rastreabilidade e georreferenciamento exigidos pela EUDR antes de 30/12."
+            "txt": "Feche a documentação de rastreabilidade exigida pela EUDR antes de 30/12."
           },
           {
-            "ico": "💵",
-            "txt": "Aproveite o dólar perto de R$ 5,78 para travar parte das vendas de exportação."
+            "ico": "🐔",
+            "txt": "Mantenha frango direcionado a Ásia e Oriente Médio até a nova decisão da UE em janeiro."
           }
         ]
       },
@@ -835,8 +943,8 @@
   "leituras_temas": {
     "fiscal": {
       "tipo": "risco",
-      "status": "em_curso",
-      "texto": "PEC do ajuste aprovada no Senado (68 a 7) e no 1º turno da Câmara (356 a 116) em 10/12, com economia reduzida a cerca de R$ 70 bi.",
+      "status": "materializado",
+      "texto": "PEC do ajuste aprovada em 2º turno na Câmara (362 a 121) em 11/12 e enviada à promulgação, com economia desidratada para cerca de R$ 70 bi.",
       "fontes": [
         "O Globo",
         "Brasil 247",
@@ -846,7 +954,8 @@
         "NC News",
         "O Repórter",
         "Agência Senado",
-        "O Tempo"
+        "O Tempo",
+        "Brasil de Fato"
       ]
     },
     "juros": {
@@ -863,30 +972,35 @@
     "construcao": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "SindusCon-SP prevê menos lançamentos em 2027 (07/12); confiança da construção cai a 85,8 em novembro (FGV).",
+      "texto": "Sinapi desacelera a 0,23% em novembro, mas acumula 6,81% em 12 meses e m² chega a R$ 2.010,15 (IBGE, 11/12); lançamentos em freio.",
       "fontes": [
         "Folha",
-        "FGV"
+        "FGV",
+        "IBGE",
+        "Metrópoles"
       ]
     },
     "trabalho": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Emprego industrial cai 0,5% em outubro, menor nível em dois anos (CNI, 09/12); jornada de 42h pressiona custos em MT.",
+      "texto": "INPC de 4,89% leva salário mínimo de 2027 a R$ 1.743 (11/12), elevando custo de folha; emprego industrial cai 0,5% em outubro (CNI).",
       "fontes": [
         "Fiemt",
         "CNI",
-        "Agência Brasil"
+        "Agência Brasil",
+        "Exame"
       ]
     },
     "inflacao": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "68,2% das indústrias planejam subir preços em três meses (CNI, 09/12); IGP-DI de 1,70% em novembro.",
+      "texto": "IPCA acelera a 0,36% em novembro (4,82% em 12 meses), puxado por alimentos; tomate +43,36% (IBGE, 11/12).",
       "fontes": [
         "FGV",
         "Focus/BCB",
-        "CNI"
+        "CNI",
+        "IBGE",
+        "BPMoney"
       ]
     },
     "regulacao": {
@@ -911,14 +1025,16 @@
     "cambio": {
       "tipo": "risco",
       "status": "materializado",
-      "texto": "Dólar sobe 1,69%, a R$ 5,782, e Ibovespa cai 1,51%, a 165.566 pontos, em 10/12 com pacote desidratado.",
+      "texto": "Dólar recua 0,54%, a R$ 5,75, e Ibovespa cai 0,24%, a 165.174 pontos, em 11/12 após aprovação da PEC.",
       "fontes": [
         "O Repórter",
         "BPMoney",
         "InfoMoney",
         "Money Times",
-        "Agência Brasil"
-      ]
+        "Agência Brasil",
+        "Canal Rural"
+      ],
+      "materializado": true
     },
     "consumo": {
       "tipo": "risco",
@@ -942,10 +1058,11 @@
     "atividade": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Serviços caem 0,3% em outubro e 1,3% em 12 meses, pior resultado anual desde 2021 (IBGE, 10/12); indústria fatura 1,3% menos.",
+      "texto": "ICEI sobe a 42,2 em dezembro, mas indústria completa 24 meses de pessimismo (CNI, 11/12); serviços caíram 0,3% em outubro.",
       "fontes": [
         "CNI",
-        "IBGE"
+        "IBGE",
+        "Agência Brasil"
       ]
     },
     "combustiveis": {
@@ -959,9 +1076,9 @@
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 11/12/2026",
-    "ipca": "0,14%|Mês · acum. ano 4,10% · 12m 4,63% · meta 3,0% (teto 4,5%) · IBGE out/26 · Projeç",
-    "cambio": "R$ 5,73|Dólar PTAX venda · BCB · 10/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 12/12/2026",
+    "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
+    "cambio": "R$ 5,74|Dólar PTAX venda · BCB · 11/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

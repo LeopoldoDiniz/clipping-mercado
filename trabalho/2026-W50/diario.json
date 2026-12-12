@@ -68,5 +68,25 @@
         "tema materializou: exterior"
       ]
     }
+  },
+  {
+    "data": "2026-12-12",
+    "em": "2026-12-12T10:09:05.892535+00:00",
+    "noticias_novas": 6,
+    "total_semana": 36,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador IPCA atualizado: 0,36%",
+        "indicador Câmbio (US$) atualizado: R$ 5,74",
+        "tema materializou: fiscal"
+      ],
+      "industria": [
+        "tema materializou: fiscal"
+      ],
+      "agro": [
+        "tema materializou: fiscal"
+      ]
+    }
   }
 ]
