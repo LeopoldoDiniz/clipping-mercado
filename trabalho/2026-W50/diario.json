@@ -88,5 +88,22 @@
         "tema materializou: fiscal"
       ]
     }
+  },
+  {
+    "data": "2026-12-13",
+    "em": "2026-12-13T10:09:24.675341+00:00",
+    "noticias_novas": 3,
+    "total_semana": 39,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a."
+      ],
+      "agro": [
+        "tema materializou: agro"
+      ],
+      "industria": [
+        "tema materializou: agro"
+      ]
+    }
   }
 ]

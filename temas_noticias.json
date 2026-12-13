@@ -10561,6 +10561,33 @@
     "setores": [
      "transversal"
     ]
+   },
+   {
+    "titulo": "CNA projeta queda de 2,6% no PIB do agronegócio em 2026, a R$ 3,26 trilhões",
+    "palavra": "agronegócio",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Abrasce projeta R$ 6,16 bilhões em vendas de Natal nos shoppings, com ticket de R$ 238,36",
+    "palavra": "shoppings",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Governo pede ao STF que rejeite ações da CNI e do comércio para adiar o fim da 6x1",
+    "palavra": "6x1",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "industria",
+     "comercio",
+     "servicos"
+    ]
    }
   ]
  }

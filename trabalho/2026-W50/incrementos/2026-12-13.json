@@ -1,0 +1,25 @@
+{
+  "clipping": [
+    {"setores": ["agro"],
+     "titulo": "CNA projeta queda de 2,6% no PIB do agronegócio em 2026, a R$ 3,26 trilhões",
+     "texto": "Projeção da CNA (12/12): PIB do agro cai 2,6% em 2026 mesmo com produção agrícola +1,9%; juros, diesel, fertilizantes e tributos pesam. Crédito do Plano Safra caiu 25% entre julho e novembro.",
+     "palavra": "agronegócio",
+     "fontes": [{"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/12/pib-agronegocio-cai-26-por-cento-2026-cna"}]},
+    {"setores": ["comercio"],
+     "titulo": "Abrasce projeta R$ 6,16 bilhões em vendas de Natal nos shoppings, com ticket de R$ 238,36",
+     "texto": "Pesquisa da Abrasce (2 a 9/12): shoppings devem faturar ao menos R$ 6,16 bi de 18 a 24/12; ticket médio de R$ 238,36, alta de 7,9% sobre R$ 221,01 em 2025.",
+     "palavra": "shoppings",
+     "fontes": [{"nome": "Diário do Grande ABC", "url": "https://www.dgabc.com.br/Noticia/4373901/vendas-de-natal-nos-shoppings-devem-movimentar-rs-6-16-bilhoes-em-2026"}]},
+    {"setores": ["transversal", "industria", "comercio", "servicos"],
+     "titulo": "Governo pede ao STF que rejeite ações da CNI e do comércio para adiar o fim da 6x1",
+     "texto": "Em 12/12, AGU e Presidência pediram ao STF que negue liminares contra a escala 5x2; plenário virtual julga a partir de 14/12 e jornada cai de 44 para 42 horas em 16/12.",
+     "palavra": "6x1",
+     "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"}]}
+  ],
+  "leituras_temas": {
+    "agro": {"tipo": "risco", "status": "materializado", "texto": "CNA projeta PIB do agro 2,6% menor em 2026 (R$ 3,26 tri) apesar de safra recorde; crédito do Plano Safra -25% (12/12).", "fontes": ["CNA", "TV Sim Brasil", "Secex", "Abiec"]},
+    "consumo": {"tipo": "risco", "status": "em_curso", "texto": "FecomercioSP vê varejo paulista 6% menor em dezembro, mas Abrasce projeta R$ 6,16 bi no Natal dos shoppings e ticket +7,9%.", "fontes": ["FecomercioSP", "Abrasce", "IBGE"]},
+    "trabalho": {"tipo": "risco", "status": "em_curso", "texto": "Jornada cai de 44 para 42 horas em 16/12; governo pediu ao STF (12/12) rejeição das ações da CNI e do comércio para adiar.", "fontes": ["CNN Brasil", "Exame", "CNI"]}
+  },
+  "novos_temas": []
+}
