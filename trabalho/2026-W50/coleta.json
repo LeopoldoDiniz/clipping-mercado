@@ -645,6 +645,20 @@
           "url": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"
         }
       ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Exportação de soja em grão cai 40,5% por dia útil no início de dezembro; farelo sobe 56,6%",
+      "texto": "Secex (4 dias úteis de dezembro): soja em grão a 91,6 mil t/dia, -40,46% ante dez/2025; farelo +56,60%, a US$ 489,83/t (+32,81%). Abiove projeta esmagamento recorde de 63,5 milhões de t em 2026.",
+      "palavra": "soja",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/13/exportacao-soja-grao-cai-farelo-dispara"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -728,13 +742,13 @@
       "label": "IPCA",
       "valor": "0,36%",
       "cor": "down",
-      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,18%",
+      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · IBGE nov/26 · Projeção Focus 2026: 5,18%",
       "fonte": "IBGE",
       "acum_ano": 4.47,
       "ipca_12m": 4.82,
-      "meta_inflacao": 3.0,
-      "meta_desde": "2026-01-01",
-      "meta_fonte": "BCB/SGS 13521",
+      "meta_inflacao": null,
+      "meta_desde": null,
+      "meta_fonte": null,
       "projecao": 5.18,
       "projecao_em": "2026-12-04",
       "projecao_fonte": "Focus/BCB"
@@ -742,7 +756,7 @@
     {
       "label": "Câmbio (US$)",
       "valor": "R$ 5,74",
-      "cor": "up",
+      "cor": "neutral",
       "sub": "Dólar PTAX venda · BCB · 11/12/2026",
       "fonte": "BCB/PTAX"
     },
@@ -838,15 +852,15 @@
         },
         {
           "ico": "👷",
-          "txt": "Jornada cai para 42 horas em 16/12; STF julga ações de adiamento a partir de 14/12."
+          "txt": "Jornada cai para 42 horas em 16/12; STF julga as ADIs de 14/12 a 15/12 em plenário virtual."
         },
         {
           "ico": "🌾",
-          "txt": "CNA projeta PIB do agro 2,6% menor em 2026, a R$ 3,26 tri, apesar da safra recorde."
+          "txt": "Soja em grão exportada cai 40,5% por dia útil no início de dezembro, enquanto farelo sobe 56,6% (Secex)."
         },
         {
           "ico": "💰",
-          "txt": "Selic segue em 13,75% a.a.; dólar fechou a semana em R$ 5,75 e IPCA de 12 meses em 4,82%."
+          "txt": "IPCA de novembro em 0,36% (4,82% em 12 meses); Selic segue em 13,75% a.a. e dólar em R$ 5,75."
         }
       ]
     },
@@ -1121,12 +1135,20 @@
       "fontes": [
         "Rondônia Direta"
       ]
+    },
+    "ecommerce": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Câmara aprovou (361 a 122) Cide Digital de 5% sobre comissão de marketplaces a partir de abril/2027; Mercado Livre estima custo de R$ 1,5 bi.",
+      "fontes": [
+        "Central do Varejo"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
     "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 13/12/2026",
-    "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
+    "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · IBGE nov/26 · Projeção Focus 2026: 5,18%",
     "cambio": "R$ 5,74|Dólar PTAX venda · BCB · 11/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",

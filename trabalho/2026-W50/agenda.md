@@ -1,0 +1,13 @@
+- 14/12 (seg): Boletim Focus (BCB), às 8h25. IPCA 2026 projetado em 5,18% na edição anterior.
+- 14 e 15/12 (seg e ter): STF julga em plenário virtual as ADIs 8.041, 8.042, 8.051 e 8.052 sobre a transição da 6x1 (Congresso em Foco). placar anterior 4 a 0 pela liminar de Dino.
+- 15/12 (ter): Levantamento Sistemático da Produção Agrícola de novembro (IBGE).
+- 15/12 (ter): ata do Copom (BCB), às 8h. Selic mantida em 13,75% em 09/12.
+- 16/12 (qua): jornada máxima cai para 42 horas semanais (EC 141). sem acordo, vale 8h24 em cinco dias (liminar do STF).
+- 21/12 (seg): Boletim Focus (BCB), às 8h25.
+- 23/12 (qua): início do recesso do Congresso; Cide Digital aprovada na Câmara aguarda o Senado.
+- 29/12 (ter): PNAD Contínua do trimestre set-out-nov (IBGE). desemprego em 5,1%.
+- 01/01/2027 (sex): início da CBS da reforma tributária (Receita Federal).
+- 06/01/2027 (qua): IPP de novembro (IBGE). outubro subiu 0,98%.
+- 07/01/2027 (qui): Produção industrial (PIM) de novembro (IBGE). outubro caiu 0,2%.
+- 08/01/2027 (sex): INCC-M de dezembro (FGV).
+- 12/01/2027 (ter): IPCA e SINAPI de dezembro (IBGE). IPCA de novembro foi 0,36%.

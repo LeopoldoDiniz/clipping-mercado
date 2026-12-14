@@ -105,5 +105,23 @@
         "tema materializou: agro"
       ]
     }
+  },
+  {
+    "data": "2026-12-14",
+    "em": "2026-12-14T10:08:55.607518+00:00",
+    "noticias_novas": 1,
+    "total_semana": 40,
+    "gatilhos": {
+      "panorama": [
+        "indicador IPCA atualizado: 0,36%"
+      ]
+    }
+  },
+  {
+    "data": "2026-12-14",
+    "em": "2026-12-14T10:11:17.155113+00:00",
+    "noticias_novas": 0,
+    "total_semana": 40,
+    "gatilhos": {}
   }
 ]

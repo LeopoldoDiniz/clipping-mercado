@@ -1,0 +1,352 @@
+{
+  "clipping": [],
+  "pestel": [
+    {
+      "dim": "P",
+      "nome": "Político",
+      "tema": "Primeiras semanas do novo mandato",
+      "texto": "Mercado aguarda sinais fiscais do governo reeleito; dólar sobe a R$ 5,51.",
+      "score": 7.2,
+      "setores": [
+        "transversal",
+        "servicos"
+      ]
+    },
+    {
+      "dim": "E",
+      "nome": "Econômico",
+      "tema": "Juros param de cair",
+      "texto": "Copom mantém 13,75% e projeta IPCA de 5,6%; indústria cai 0,8% em setembro.",
+      "score": 7.8,
+      "setores": [
+        "transversal",
+        "industria",
+        "construcao"
+      ]
+    },
+    {
+      "dim": "S",
+      "nome": "Social",
+      "tema": "Emprego perde fôlego",
+      "texto": "Caged cria 121,3 mil vagas, pior setembro desde 2020.",
+      "score": 6.6,
+      "setores": [
+        "servicos",
+        "comercio"
+      ]
+    },
+    {
+      "dim": "T",
+      "nome": "Tecnológico",
+      "tema": "Black Friday no 11.11",
+      "texto": "Plataformas antecipam campanhas com R$ 125 milhões em cupons.",
+      "score": 6.2,
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ]
+    },
+    {
+      "dim": "A",
+      "nome": "Ambiental",
+      "tema": "Chuvas no plantio",
+      "texto": "Chuva acelera a soja no Centro-Oeste, mas prejudica trigo e arroz no Sul.",
+      "score": 5.8,
+      "setores": [
+        "agro"
+      ]
+    },
+    {
+      "dim": "L",
+      "nome": "Legal",
+      "tema": "Fim da escala 6x1",
+      "texto": "Construção pede cinco anos de transição e estima 300 mil contratações necessárias.",
+      "score": 6.5,
+      "setores": [
+        "construcao",
+        "servicos",
+        "comercio"
+      ]
+    }
+  ],
+  "kpis": [
+    {
+      "label": "SELIC",
+      "valor": "13,75% a.a.",
+      "cor": "neutral",
+      "sub": "Taxa básica de juros · BCB/SGS · 14/12/2026",
+      "fonte": "BCB/SGS"
+    },
+    {
+      "label": "IPCA",
+      "valor": "0,36%",
+      "cor": "down",
+      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,18%",
+      "fonte": "IBGE",
+      "acum_ano": 4.47,
+      "ipca_12m": 4.82,
+      "meta_inflacao": 3.0,
+      "meta_desde": "2026-01-01",
+      "meta_fonte": "BCB/SGS 13521",
+      "projecao": 5.18,
+      "projecao_em": "2026-12-04",
+      "projecao_fonte": "Focus/BCB"
+    },
+    {
+      "label": "Câmbio (US$)",
+      "valor": "R$ 5,74",
+      "cor": "up",
+      "sub": "Dólar PTAX venda · BCB · 11/12/2026",
+      "fonte": "BCB/PTAX"
+    },
+    {
+      "label": "Desemprego",
+      "valor": "5,1%",
+      "cor": "up",
+      "sub": "PNAD Contínua · IBGE · ago-set-out 2026",
+      "fonte": "IBGE"
+    },
+    {
+      "label": "Varejo (PMC)",
+      "valor": "0,1%",
+      "cor": "neutral",
+      "sub": "Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 1.7
+    },
+    {
+      "label": "PIM (Indústria)",
+      "valor": "-0,2%",
+      "cor": "up",
+      "sub": "Produção física m/m · acum. ano 0,1% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 0.1
+    },
+    {
+      "label": "IPP",
+      "valor": "0,98%",
+      "cor": "up",
+      "sub": "Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 6.06
+    }
+  ],
+  "indicador_ecommerce": null,
+  "porter": {
+    "industria": {
+      "rivalidade": 7,
+      "entrantes": 4,
+      "fornecedores": 8,
+      "compradores": 6,
+      "substitutos": 6,
+      "nota": "Importados de baixo valor sem imposto federal elevam a ameaça de substitutos para a indústria leve."
+    },
+    "comercio": {
+      "rivalidade": 8,
+      "entrantes": 7,
+      "fornecedores": 5,
+      "compradores": 8,
+      "substitutos": 7,
+      "nota": "Alta rivalidade e poder dos compradores, com entrada facilitada por novos formatos."
+    },
+    "servicos": {
+      "rivalidade": 7,
+      "entrantes": 6,
+      "fornecedores": 5,
+      "compradores": 6,
+      "substitutos": 6,
+      "nota": "Fragmentado, com rivalidade crescente e diferenciação por especialização."
+    },
+    "agro": {
+      "rivalidade": 6,
+      "entrantes": 3,
+      "fornecedores": 7,
+      "compradores": 7,
+      "substitutos": 3,
+      "nota": "Setor com altas barreiras de entrada e forte influência de fornecedores e compradores globais."
+    },
+    "construcao": {
+      "rivalidade": 6,
+      "entrantes": 5,
+      "fornecedores": 7,
+      "compradores": 6,
+      "substitutos": 3,
+      "nota": "Setor cíclico, com custos de insumos relevantes e menor ameaça de substitutos."
+    },
+    "ecommerce": {
+      "rivalidade": 9,
+      "entrantes": 8,
+      "fornecedores": 6,
+      "compradores": 9,
+      "substitutos": 7,
+      "nota": "Altíssima rivalidade e poder dos compradores, com constante entrada de novos players e modelos."
+    }
+  },
+  "analise": {
+    "panorama": {
+      "acoes": [
+        {
+          "ico": "🏛️",
+          "txt": "Congresso promulgou a EC 143/2026 do ajuste em 11/12, com economia estimada em R$ 70 bi."
+        },
+        {
+          "ico": "👷",
+          "txt": "Jornada cai para 42 horas em 16/12; STF julga as ADIs de 14/12 a 15/12 em plenário virtual."
+        },
+        {
+          "ico": "🌾",
+          "txt": "Soja em grão exportada cai 40,5% por dia útil no início de dezembro, enquanto farelo sobe 56,6% (Secex)."
+        },
+        {
+          "ico": "💰",
+          "txt": "IPCA de novembro em 0,36% (4,82% em 12 meses); Selic segue em 13,75% a.a. e dólar em R$ 5,75."
+        }
+      ]
+    },
+    "setores": {
+      "industria": {
+        "prov": "Jornada de 42 horas em 16/12, STF julgando a partir de 14/12 e agro em retração: sua demanda e sua folha de 2027 estão recalculadas?",
+        "quote": "O ICEI subiu de 40,2 para 42,2 pontos em dezembro, mas está abaixo de 50 há 24 meses seguidos (CNI, 11/12).",
+        "edi": [
+          "A indústria segue em campo pessimista: ICEI de 42,2 pontos em dezembro (CNI, 11/12), emprego industrial no menor nível em dois anos e uso da capacidade em 76,1% em outubro. A CNA projeta PIB do agronegócio 2,6% menor em 2026 (12/12), o que tende a frear a demanda por máquinas, insumos e alimentos processados.",
+          "Em 12/12, AGU e Presidência pediram ao STF que rejeite as ações da CNI e do comércio para adiar o fim da 6x1; o plenário virtual julga a partir de 14/12 e a jornada cai de 44 para 42 horas em 16/12. O salário mínimo de 2027 deve ir a R$ 1.743 e a Selic segue em 13,75%."
+        ],
+        "acoes": [
+          {
+            "ico": "👷",
+            "txt": "Tenha as escalas de 42 horas prontas para 16/12, independentemente do julgamento no STF."
+          },
+          {
+            "ico": "🚜",
+            "txt": "Fornecedores do agro: revise metas de 2027 com a queda de 2,6% projetada para o PIB do setor."
+          },
+          {
+            "ico": "🏷️",
+            "txt": "Teste reajustes por linha: com capacidade a 76,1%, preservar volume ainda vale mais que margem."
+          }
+        ]
+      },
+      "comercio": {
+        "prov": "O varejo andou de lado pelo terceiro mês e só o supermercado cresce: seu mix de Natal está apostando no item certo?",
+        "quote": "As vendas do varejo subiram 0,1% em outubro, com sete das oito atividades em queda e só supermercados em alta, de 1,1% (IBGE, 08/12).",
+        "edi": [
+          "A PMC de outubro confirma o varejo estagnado: +0,1% no mês, terceiro resultado perto de zero, e +1,7% em 12 meses. O ampliado recuou 0,8%. Caíram informática e comunicação (-6,1%), livros e papelaria (-2,2%), vestuário e calçados (-1,5%) e móveis e eletrodomésticos (-1,4%); só o setor de supermercados, alimentos e bebidas subiu (1,1%).",
+          "Para o Natal, a Abecs/Datafolha (08/12) projeta R$ 57,5 bilhões em presentes, alta de 8%, gasto médio de R$ 547 e roupas e calçados à frente (61%). A CNC é mais cautelosa, com alta real de 0,4%. O Pix lidera os pagamentos (51%), e o dólar voltou a R$ 5,72 em 08/12, o que encarece reposição de importados."
+        ],
+        "acoes": [
+          {
+            "ico": "👕",
+            "txt": "Concentre estoque de Natal em roupas, calçados e brinquedos, os itens mais citados na pesquisa Abecs/Datafolha."
+          },
+          {
+            "ico": "💳",
+            "txt": "Ofereça Pix com desconto: é o meio preferido por 51% dos compradores de Natal."
+          },
+          {
+            "ico": "📉",
+            "txt": "Evite reforçar estoque de eletrônicos e informática, categoria que caiu 6,1% em outubro."
+          }
+        ]
+      },
+      "servicos": {
+        "prov": "Serviços caem no ritmo mais forte desde 2021: seus contratos de 2027 já preveem demanda menor?",
+        "quote": "O volume de serviços caiu 0,3% em outubro e 1,3% ante outubro de 2025, a maior queda anual desde fevereiro de 2021 (IBGE, 10/12).",
+        "edi": [
+          "A PMS de outubro mostra segunda queda seguida (-0,3%), com três de cinco atividades em baixa e a publicidade afetada pelo fim das bets; em 12 meses o setor ainda acumula 1,5%. O PMI de serviços de novembro, em 46,8, indica que a fraqueza continua.",
+          "A agenda regulatória adiciona custo: a Câmara aprovou a Cide Digital de 5% sobre receita de grandes plataformas a partir de abril de 2027, e a PEC do ajuste avançou no Congresso em 10/12. O dólar a R$ 5,78 encarece software e serviços contratados em moeda estrangeira."
+        ],
+        "acoes": [
+          {
+            "ico": "📉",
+            "txt": "Planeje 2027 com volume estável ou em queda; priorize margem a crescimento."
+          },
+          {
+            "ico": "💻",
+            "txt": "Revise contratos de software e nuvem cotados em dólar antes das renovações de janeiro."
+          },
+          {
+            "ico": "📣",
+            "txt": "Agências e mídia: reponha a receita perdida das bets com varejo e serviços financeiros."
+          }
+        ]
+      },
+      "agro": {
+        "prov": "Safra recorde, mas PIB do agro em queda de 2,6%: sua margem de 2027 aguenta juros, diesel e crédito mais curto?",
+        "quote": "A CNA projeta queda de 2,6% no PIB do agronegócio em 2026, a R$ 3,26 trilhões, mesmo com produção agrícola 1,9% maior (12/12).",
+        "edi": [
+          "A CNA estimou em 12/12 que o PIB do agronegócio recua 2,6% em 2026, a R$ 3,26 trilhões, apesar da safra de grãos de 366,1 milhões de t projetada pela Conab. Pesam preços internacionais mais baixos, juros altos, diesel e fertilizantes caros e mais tributos. O crédito do Plano Safra caiu 25% entre julho e novembro, para cerca de R$ 125 bilhões, e a CNA projeta alta de cerca de 2% em 2027.",
+          "No comércio exterior, a UE manteve o embargo ao frango e a EUDR vale a partir de 30/12; a carne bovina embarcou 32,3% menos por dia útil no início de dezembro, com preço 20% maior. A PEC do ajuste foi promulgada em 11/12 e o pacote prevê IR mínimo de 10% a produtores com renda acima de R$ 600 mil."
+        ],
+        "acoes": [
+          {
+            "ico": "💳",
+            "txt": "Antecipe a negociação do custeio 2027/28: crédito do Plano Safra caiu 25% e garantias estão mais exigentes."
+          },
+          {
+            "ico": "🧾",
+            "txt": "Simule o IR mínimo de 10% sobre renda acima de R$ 600 mil no planejamento tributário de 2027."
+          },
+          {
+            "ico": "🌳",
+            "txt": "Feche a documentação de rastreabilidade exigida pela EUDR antes de 30/12."
+          }
+        ]
+      },
+      "construcao": {
+        "prov": "PIB de 2027 perto de zero: seus lançamentos dependem de crédito que pode encarecer?",
+        "quote": "A OCDE cortou o crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027, citando juros altos (05/12).",
+        "edi": [
+          "O PIB da construção cresceu 2% no 3º trimestre e a CBIC mantém 1,2% em 2026, com MCMV e infraestrutura. Para 2027, porém, a XP reduziu o PIB de 1% para 0,3% e o consenso prevê nova contração de 0,2% em um trimestre (Seu Dinheiro, 05/12).",
+          "O dólar acima de R$ 5,70 encarece aço e insumos importados. O Copom decide a Selic de 13,75% em 08 e 09/12, e a jornada de 42 horas começa em 16/12."
+        ],
+        "acoes": [
+          {
+            "ico": "🏗️",
+            "txt": "Concentre lançamentos de 2027 no MCMV, menos sensível ao ciclo."
+          },
+          {
+            "ico": "📑",
+            "txt": "Trave preços de aço e insumos importados antes de nova alta do dólar."
+          },
+          {
+            "ico": "💰",
+            "txt": "Reforce caixa para um 2027 de PIB perto de zero."
+          }
+        ]
+      },
+      "ecommerce": {
+        "prov": "TikTok Shop cresce 520% na Black Friday: o social commerce já está no seu plano de Natal?",
+        "quote": "A Social Digital Commerce registrou alta de 520% nas vendas diárias no TikTok Shop e de 1.000% na Amazon entre 22 e 30/11, ante o fim de outubro (Mercado & Consumo, 04/12).",
+        "edi": [
+          "No Mercado Livre a alta foi de 260%, e o faturamento diário da operação subiu 324%, com 95% dos pedidos faturados no mesmo dia. O resultado de operadoras contrasta com a média do mercado: a Neotrust apurou alta de só 4,4% nos quatro dias da Black Friday.",
+          "O dólar a R$ 5,708 em 04/12 encarece eletrônicos importados, e a jornada de 42 horas a partir de 16/12 afeta centros de distribuição no pico do Natal."
+        ],
+        "acoes": [
+          {
+            "ico": "📱",
+            "txt": "Teste live commerce e vitrine no TikTok Shop para a campanha de Natal."
+          },
+          {
+            "ico": "📦",
+            "txt": "Dimensione CDs e atendimento para o Natal já com a jornada de 42 horas."
+          },
+          {
+            "ico": "💱",
+            "txt": "Revise preços de importados com o dólar acima de R$ 5,70."
+          }
+        ]
+      }
+    }
+  },
+  "leituras_temas": {},
+  "novos_temas": [],
+  "_kpis_vistos": {
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 14/12/2026",
+    "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
+    "cambio": "R$ 5,74|Dólar PTAX venda · BCB · 11/12/2026",
+    "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
+    "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
+    "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",
+    "ipp": "0,98%|Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26"
+  }
+}

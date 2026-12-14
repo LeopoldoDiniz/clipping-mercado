@@ -21,7 +21,7 @@
   "juros"
  ],
  "regra_incremento": "Claude cria tema novo sem pedir ok (decisão do usuário em 10/11/2026) quando um assunto sem tema se repete; registra versão e motivo em historico.",
- "ultimo_ciclo": "2026-W49",
+ "ultimo_ciclo": "2026-W50",
  "temas": [
   {
    "id": "juros",
@@ -5645,6 +5645,188 @@
     "eSocial",
     "IBGE"
    ]
+  },
+  {
+   "tema": "agro",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "CNA projeta PIB do agro 2,6% menor em 2026 (R$ 3,26 tri) apesar de safra recorde; crédito do Plano Safra -25% (12/12).",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Secex",
+    "Notícias Agrícolas",
+    "Abiec",
+    "CNA",
+    "TV Sim Brasil"
+   ]
+  },
+  {
+   "tema": "atividade",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "ICEI sobe a 42,2 em dezembro, mas indústria completa 24 meses de pessimismo (CNI, 11/12); serviços caíram 0,3% em outubro.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "CNI",
+    "IBGE",
+    "Agência Brasil"
+   ]
+  },
+  {
+   "tema": "cambio",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "Dólar recua 0,54%, a R$ 5,75, e Ibovespa cai 0,24%, a 165.174 pontos, em 11/12 após aprovação da PEC.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "O Repórter",
+    "BPMoney",
+    "InfoMoney",
+    "Money Times",
+    "Agência Brasil",
+    "Canal Rural"
+   ]
+  },
+  {
+   "tema": "combustiveis",
+   "periodo": "2026-W50",
+   "tipo": "oportunidade",
+   "texto": "Desoneração de gasolina e etanol prorrogada até 31/12 por decreto de 10/12, custo de R$ 2,44 bi.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Rondônia Direta"
+   ]
+  },
+  {
+   "tema": "construcao",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "Sinapi desacelera a 0,23% em novembro, mas acumula 6,81% em 12 meses e m² chega a R$ 2.010,15 (IBGE, 11/12); lançamentos em freio.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Folha",
+    "FGV",
+    "IBGE",
+    "Metrópoles"
+   ]
+  },
+  {
+   "tema": "consumo",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "FecomercioSP vê varejo paulista 6% menor em dezembro, mas Abrasce projeta R$ 6,16 bi no Natal dos shoppings e ticket +7,9%.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "IBGE",
+    "Abecs/Datafolha",
+    "FecomercioSP",
+    "Abrasce"
+   ]
+  },
+  {
+   "tema": "ecommerce",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "Câmara aprovou (361 a 122) Cide Digital de 5% sobre comissão de marketplaces a partir de abril/2027; Mercado Livre estima custo de R$ 1,5 bi.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Central do Varejo"
+   ]
+  },
+  {
+   "tema": "exterior",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "UE mantém embargo ao frango brasileiro em 09/12; perda estimada em até US$ 98,9 milhões por mês.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "NC News",
+    "TV Sim Brasil"
+   ]
+  },
+  {
+   "tema": "fiscal",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "PEC do ajuste aprovada em 2º turno na Câmara (362 a 121) em 11/12 e enviada à promulgação, com economia desidratada para cerca de R$ 70 bi.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "O Globo",
+    "Brasil 247",
+    "Perfil Brasil",
+    "CNN Brasil",
+    "Metrópoles",
+    "NC News",
+    "O Repórter",
+    "Agência Senado",
+    "O Tempo",
+    "Brasil de Fato"
+   ]
+  },
+  {
+   "tema": "inflacao",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "IPCA acelera a 0,36% em novembro (4,82% em 12 meses), puxado por alimentos; tomate +43,36% (IBGE, 11/12).",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "FGV",
+    "Focus/BCB",
+    "CNI",
+    "IBGE",
+    "BPMoney"
+   ]
+  },
+  {
+   "tema": "juros",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "Copom mantém Selic em 13,75% em 09/12, segunda pausa seguida, sem sinalizar retomada de cortes; Fed sobe juros a 4,00%-4,25%.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Correio Braziliense",
+    "Focus/BCB",
+    "InfoMoney",
+    "O Tempo"
+   ]
+  },
+  {
+   "tema": "regulacao",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "Câmara aprova Cide Digital de 5% sobre plataformas, incluindo marketplaces, a partir de abril/2027; Mercado Livre prevê repasse a lojistas.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Correio Braziliense",
+    "Central do Varejo"
+   ]
+  },
+  {
+   "tema": "trabalho",
+   "periodo": "2026-W50",
+   "tipo": "risco",
+   "texto": "Jornada cai de 44 para 42 horas em 16/12; governo pediu ao STF (12/12) rejeição das ações da CNI e do comércio para adiar.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Fiemt",
+    "CNI",
+    "Agência Brasil",
+    "Exame",
+    "CNN Brasil"
+   ]
   }
  ],
  "historico": [
@@ -5879,5 +6061,5 @@
    "motivo": "palavras novas: salário-mínimo→trabalho"
   }
  ],
- "atualizado_em": "2026-12-13T10:09:07.416815+00:00"
+ "atualizado_em": "2026-12-14T10:14:00.589479+00:00"
 }
