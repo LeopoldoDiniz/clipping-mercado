@@ -10598,6 +10598,41 @@
     ]
    }
   ],
-  "2026-W51": []
+  "2026-W51": [
+   {
+    "titulo": "Focus eleva IPCA de 2026 a 5,20% e mantém Selic em 13,75%",
+    "palavra": "Focus",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,98%, a 163.550 pontos, menor desde janeiro; dólar sobe a R$ 5,77",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Balança tem superávit de US$ 1,459 bilhão na 2ª semana de dezembro",
+    "palavra": "balança",
+    "tema": "exterior",
+    "setores": [
+     "transversal",
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Boi gordo tem maior média real desde 1994 em novembro, aponta Cepea",
+    "palavra": "boi",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   }
+  ]
  }
 }

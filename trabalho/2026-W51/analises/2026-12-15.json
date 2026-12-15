@@ -1,0 +1,18 @@
+{"setores": {"agro": {
+  "prov": "A arroba recorde se sustenta com o câmbio a R$ 5,77?",
+  "quote": "O boi gordo teve em novembro a maior média real da série do Cepea iniciada em 1994, perto de R$ 400 por arroba.",
+  "edi": [
+    "O Cepea registrou em novembro a maior média real mensal do boi gordo desde 1994, com o indicador paulista perto de R$ 400/@, sustentado pela oferta restrita de animais prontos para abate. A soja alcançou as maiores médias reais em mais de três anos, com o câmbio compensando quedas em Chicago.",
+    "No comércio exterior, a Secex apurou superávit de US$ 1,459 bilhão na segunda semana de dezembro e exportações do mês 26,9% acima de dezembro de 2025. O dólar a R$ 5,77 em 14/12 (alta de 3,70% no mês) favorece a receita em reais do exportador, mas encarece insumos importados."
+  ],
+  "acoes": [
+    {"ico": "🐂", "txt": "Avalie travar parte da venda de boi na B3: contrato dez/26 negociado perto de R$ 391/@."},
+    {"ico": "💱", "txt": "Com dólar a R$ 5,77, revise o custo de fertilizantes importados para a safra 2026/27."},
+    {"ico": "🌱", "txt": "Acompanhe o ritmo de exportação de soja em grão, que vinha mais fraco no início de dezembro."}
+  ]}},
+ "panorama": {"acoes": [
+  {"ico": "📈", "txt": "Focus de 14/12 eleva IPCA 2026 a 5,20% e mantém Selic de fim de ano em 13,75% a.a."},
+  {"ico": "💵", "txt": "Dólar fecha a R$ 5,77 em 14/12 e Ibovespa cai 0,98%, a 163.550 pontos, menor desde janeiro."},
+  {"ico": "🚢", "txt": "Balança soma US$ 81,1 bi de superávit no ano até a 2ª semana de dezembro (Secex)."},
+  {"ico": "👷", "txt": "Jornada máxima cai para 42 horas em 16/12; reveja escalas e custos de pessoal."}
+ ]}}

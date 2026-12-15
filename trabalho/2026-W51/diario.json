@@ -5,5 +5,20 @@
     "noticias_novas": 0,
     "total_semana": 0,
     "gatilhos": {}
+  },
+  {
+    "data": "2026-12-15",
+    "em": "2026-12-15T10:08:13.024433+00:00",
+    "noticias_novas": 4,
+    "total_semana": 4,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,77"
+      ],
+      "agro": [
+        "tema materializou: agro"
+      ]
+    }
   }
 ]

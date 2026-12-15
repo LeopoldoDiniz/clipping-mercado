@@ -1,0 +1,29 @@
+{
+  "clipping": [
+    {"setores": ["transversal"], "titulo": "Focus eleva IPCA de 2026 a 5,20% e mantém Selic em 13,75%",
+     "texto": "Focus de 14/12 sobe IPCA de 2026 de 5,18% para 5,20%; dezembro precisaria de 0,70%. IPCA 2027 em 5,32%, Selic 13,75% em 2026 e 13% em 2027, PIB 2027 em 0,70%.",
+     "palavra": "Focus",
+     "fontes": [{"nome": "Sou Brasília (Focus/BCB)", "url": "https://soubrasilia.com/focus-14-dezembro-2026-ipca-5-20-dezembro-precisa-0-70/"}]},
+    {"setores": ["transversal"], "titulo": "Ibovespa cai 0,98%, a 163.550 pontos, menor desde janeiro; dólar sobe a R$ 5,77",
+     "texto": "Em 14/12, Ibovespa recuou 0,98%, a 163.550 pontos, menor fechamento desde 13/1, pressionado por Vale; dólar subiu 0,40%, a R$ 5,77, alta de 3,70% em dezembro.",
+     "palavra": "Ibovespa",
+     "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-14-dezembro-2026/"},
+                {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"}]},
+    {"setores": ["transversal", "industria", "agro"], "titulo": "Balança tem superávit de US$ 1,459 bilhão na 2ª semana de dezembro",
+     "texto": "Secex/MDIC (14/12): exportações de US$ 9,996 bi e importações de US$ 8,537 bi na semana; exportações do mês +26,9%; superávit do ano em US$ 81,085 bi, projeção de US$ 84,4 bi.",
+     "palavra": "balança",
+     "fontes": [{"nome": "MDIC", "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/corrente-de-comercio-brasileira-fecha-a-segunda-semana-de-dezembro-em-us-18-5-bi"},
+                {"nome": "Canal Rural", "url": "https://www.canalrural.com.br/economia/balanca-comercial-tem-superavit-de-us-1459-bilhao-na-segunda-semana-de-dezembro/"}]},
+    {"setores": ["agro"], "titulo": "Boi gordo tem maior média real desde 1994 em novembro, aponta Cepea",
+     "texto": "Cepea: arroba do boi gordo em SP teve em novembro a maior média real da série iniciada em 1994, perto de R$ 400; soja atingiu maiores médias reais em mais de três anos.",
+     "palavra": "boi",
+     "fontes": [{"nome": "NX1 (Cepea)", "url": "https://nx1.com.br/2026/12/14/boi-gordo-registra-maior-preco-real-da-serie-historica-e-soja-supera-tres-anos-de-medias/"}]}
+  ],
+  "leituras_temas": {
+    "inflacao": {"tipo": "risco", "status": "em_curso", "texto": "Focus de 14/12 eleva IPCA 2026 a 5,20%, 0,70 p.p. acima do teto; IPCA 2027 projetado em 5,32%.", "fontes": ["Focus/BCB"]},
+    "cambio": {"tipo": "risco", "status": "em_curso", "texto": "Dólar fecha a R$ 5,77 em 14/12, alta de 3,70% em dezembro; Ibovespa no menor nível desde janeiro, 163.550 pontos.", "fontes": ["CNN Brasil", "Agência Brasil"]},
+    "exterior": {"tipo": "oportunidade", "status": "em_curso", "texto": "Superávit de US$ 1,459 bi na 2ª semana de dezembro; exportações do mês +26,9% e saldo anual de US$ 81,1 bi.", "fontes": ["MDIC"]},
+    "agro": {"tipo": "oportunidade", "status": "materializado", "texto": "Boi gordo atinge maior média real desde 1994 em novembro (Cepea), perto de R$ 400/@; soja na maior média real em três anos.", "fontes": ["Cepea"]}
+  },
+  "novos_temas": []
+}
