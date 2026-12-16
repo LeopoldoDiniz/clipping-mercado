@@ -1,0 +1,160 @@
+{
+ "setores": {
+  "comercio": {
+   "prov": "Novembro teve a maior queda do varejo em quase dois anos: seu estoque de Natal está do tamanho certo?",
+   "quote": "As vendas do varejo caíram 2,9% em novembro ante outubro, a maior queda mensal desde dezembro de 2024, com recuo nos oito segmentos (Índice do Varejo Stone, 16/12).",
+   "edi": [
+    "O Índice do Varejo Stone mostra que a Black Friday não segurou novembro: vendas -2,9% no mês e -1% ante novembro de 2025, primeira taxa anual negativa desde fevereiro. Supermercados caíram 6,2%, combustíveis 5,4% e vestuário 4,4%; em 12 meses, vestuário acumula -11%. O dado privado contrasta com a PMC de outubro do IBGE (+0,1%), em que só supermercados cresciam.",
+    "O custo do dinheiro não deve ceder logo: a ata do Copom de 15/12 indica Selic de 13,75% por mais tempo. No mesmo dia, o STF rejeitou por 8 a 2 o pedido da CNC para adiar o fim da 6x1, e a jornada de 42 horas vale desde 16/12, em pleno pico do Natal."
+   ],
+   "acoes": [
+    {
+     "ico": "📦",
+     "txt": "Reduza pedidos de reposição pós-Natal: vestuário caiu 11% em 12 meses no índice da Stone."
+    },
+    {
+     "ico": "🛒",
+     "txt": "Supermercados: acompanhe giro diário, pois o segmento recuou 6,2% em novembro."
+    },
+    {
+     "ico": "👷",
+     "txt": "Reorganize as escalas de fim de ano: a jornada de 42 horas vale desde 16/12, mantida pelo STF."
+    }
+   ]
+  },
+  "ecommerce": {
+   "prov": "Com o varejo em queda em novembro, o Natal online vai compensar?",
+   "quote": "O varejo recuou 2,9% em novembro, mês da Black Friday, segundo o Índice do Varejo Stone divulgado em 16/12.",
+   "edi": [
+    "A queda de 2,9% do varejo em novembro (Stone), com móveis e eletrodomésticos -3,7% e artigos de uso pessoal -3,4%, confirma o que a Neotrust já apontava: Black Friday online com alta de só 4,4%, abaixo da projeção. A demanda chega ao Natal enfraquecida.",
+    "A ata do Copom (15/12) mantém a Selic em 13,75% por mais tempo, o que pesa no parcelamento, e o dólar a R$ 5,77 encarece eletrônicos importados. A Cide Digital de 5% sobre comissões de marketplaces, aprovada na Câmara, vale a partir de abril de 2027."
+   ],
+   "acoes": [
+    {
+     "ico": "🎁",
+     "txt": "Concentre mídia de Natal em categorias que resistiram e evite promoção ampla em eletrônicos."
+    },
+    {
+     "ico": "💱",
+     "txt": "Reprecifique importados com o dólar em R$ 5,77."
+    },
+    {
+     "ico": "📑",
+     "txt": "Simule o efeito da Cide Digital de 5% nas comissões a partir de abril de 2027."
+    }
+   ]
+  },
+  "servicos": {
+   "prov": "Consumo em queda e juros parados: sua previsão de receita para o 1º trimestre já é conservadora?",
+   "quote": "O volume de serviços caiu 0,3% em outubro e 1,3% em 12 meses, a maior queda anual desde fevereiro de 2021 (IBGE, 10/12).",
+   "edi": [
+    "Depois da PMS fraca de outubro, o varejo recuou 2,9% em novembro (Stone), sinal de renda das famílias mais apertada no fim do ano. A ata do Copom de 15/12 cita serviços e comércio abaixo do esperado, mas mantém a Selic em 13,75% por mais tempo diante de IPCA projetado de 5,1% em 2027.",
+    "Em 15/12, o STF rejeitou por 8 a 2 adiar o fim da 6x1: a jornada caiu de 44 para 42 horas em 16/12 e vai a 40 horas em 15/12/2027. Com o salário mínimo de 2027 em R$ 1.743 pela regra do INPC (4,89%), a folha de setores intensivos em mão de obra fica mais cara."
+   ],
+   "acoes": [
+    {
+     "ico": "👥",
+     "txt": "Ajuste escalas à jornada de 42 horas em vigor desde 16/12."
+    },
+    {
+     "ico": "💰",
+     "txt": "Orce a folha de 2027 com piso de R$ 1.743."
+    },
+    {
+     "ico": "📉",
+     "txt": "Planeje o 1º trimestre com demanda estável ou menor e priorize margem."
+    }
+   ]
+  },
+  "construcao": {
+   "prov": "Juros altos por mais tempo: seus lançamentos de 2027 aguentam sem corte da Selic?",
+   "quote": "O INCC-10 subiu 0,24% em dezembro, abaixo dos 0,33% de novembro, e o IGP-10 fechou 2026 com alta de 6,27% (FGV, 15/12).",
+   "edi": [
+    "O custo da obra desacelera: INCC-10 de 0,24% em dezembro e Sinapi de 0,23% em novembro, com m² a R$ 2.010,15. A demanda preocupa mais: material de construção recuou 0,8% em novembro no Índice do Varejo Stone, ainda que seja o único segmento com alta anual (+0,4%).",
+    "A ata do Copom de 15/12 indica Selic de 13,75% por mais tempo, o que pesa no crédito fora do MCMV, e o SindusCon-SP já prevê menos lançamentos em 2027. O STF manteve por 8 a 2 a jornada de 42 horas desde 16/12, que alonga cronogramas de obra."
+   ],
+   "acoes": [
+    {
+     "ico": "🏗️",
+     "txt": "Priorize lançamentos no MCMV, menos sensível à Selic de 13,75%."
+    },
+    {
+     "ico": "📑",
+     "txt": "Aproveite o INCC em desaceleração para fechar contratos de insumos de 2027."
+    },
+    {
+     "ico": "👷",
+     "txt": "Recalcule cronogramas de obra com a jornada de 42 horas desde 16/12."
+    }
+   ]
+  },
+  "industria": {
+   "prov": "STF manteve a jornada de 42 horas e o Copom não corta juros em janeiro: seu custo de 2027 já está refeito?",
+   "quote": "O STF rejeitou por 8 a 2, em 15/12, os pedidos da CNI e do comércio para adiar o fim da 6x1; a jornada caiu para 42 horas em 16/12.",
+   "edi": [
+    "A indústria entra na nova jornada em campo pessimista: ICEI de 42,2 pontos em dezembro (CNI, 11/12), 24 meses abaixo de 50. O STF manteve a transição por 8 a 2 e a jornada vai a 40 horas em 15/12/2027; a ata do Copom (15/12) indica Selic de 13,75% por mais tempo e IPCA de 5,1% em 2027.",
+    "Do lado dos insumos, o IPA-10 desacelerou para 0,71% em dezembro (FGV), mas o dólar segue em R$ 5,77. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas, o que afeta a demanda de máquinas e alimentos processados."
+   ],
+   "acoes": [
+    {
+     "ico": "👷",
+     "txt": "Aplique as escalas de 42 horas desde 16/12 e planeje a etapa de 40 horas em dezembro de 2027."
+    },
+    {
+     "ico": "💰",
+     "txt": "Refaça o orçamento de 2027 sem corte de Selic no início do ano."
+    },
+    {
+     "ico": "🚜",
+     "txt": "Fornecedores do agro: ajuste metas à safra de 365,3 milhões de t, com trigo -36,7%."
+    }
+   ]
+  },
+  "agro": {
+   "prov": "Safra cortada pela 2ª vez e arroba recorde: sua comercialização de 2027 está protegida?",
+   "quote": "A Conab reduziu a safra de grãos 2026/27 para 365,3 milhões de toneladas em 15/12, 0,8 milhão abaixo de novembro e 1,2% acima de 2025/26.",
+   "edi": [
+    "O 3º levantamento da Conab manteve a soja em 181,6 milhões de toneladas e o milho em 147,6 milhões, mas cortou a primeira safra de milho para 31,7 milhões e o trigo para 4,99 milhões (-36,7%), com produtividade menor pelo El Niño. O boi gordo teve em novembro a maior média real desde 1994 (Cepea).",
+    "O dólar a R$ 5,77 favorece a receita do exportador, e a ata do Copom (15/12) cita o El Niño entre os choques de inflação. A jornada de 42 horas, mantida pelo STF por 8 a 2, vale desde 16/12 também para agroindústrias e frigoríficos."
+   ],
+   "acoes": [
+    {
+     "ico": "🌾",
+     "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."
+    },
+    {
+     "ico": "🐂",
+     "txt": "Avalie travar parte da venda de boi na B3 com a arroba em máxima real."
+    },
+    {
+     "ico": "👷",
+     "txt": "Frigoríficos e agroindústrias: ajuste turnos à jornada de 42 horas."
+    }
+   ]
+  }
+ },
+ "panorama": {
+  "acoes": [
+   {
+    "ico": "🏦",
+    "txt": "Ata do Copom (15/12) projeta IPCA de 5,1% em 2027 e indica Selic de 13,75% por mais tempo."
+   },
+   {
+    "ico": "💵",
+    "txt": "Ibovespa cai pela 4ª vez seguida, a 162.465 pontos em 15/12; dólar em R$ 5,77."
+   },
+   {
+    "ico": "🛒",
+    "txt": "Varejo cai 2,9% em novembro (Stone), maior queda mensal desde dezembro de 2024."
+   },
+   {
+    "ico": "🌾",
+    "txt": "Conab corta safra 2026/27 a 365,3 milhões de toneladas; trigo -36,7%."
+   },
+   {
+    "ico": "👷",
+    "txt": "STF mantém, por 8 a 2, jornada de 42 horas desde 16/12; 40 horas em 15/12/2027."
+   }
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "clipping": [
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Ata do Copom eleva IPCA de 2027 a 5,1% e câmbio de referência a R$ 5,70",
+   "texto": "Ata de 15/12 indica Selic de 13,75% por mais tempo; IPCA projetado em 5,5% em 2026 e 5,1% em 2027 (antes 4,7%); premissa cambial sobe de R$ 5,20 para R$ 5,70.",
+   "palavra": "Copom",
+   "fontes": [
+    {
+     "nome": "Safra (O Especialista)",
+     "url": "https://oespecialista.safra.com.br/ata-copom-dezembro-2026-selic-inflacao-2027/"
+    },
+    {
+     "nome": "Remessa Online",
+     "url": "https://www.remessaonline.com.br/blog/ata-do-copom-dezembro-2026/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Ibovespa cai 0,66%, a 162.465 pontos, na 4ª queda seguida; dólar estável em R$ 5,77",
+   "texto": "Em 15/12, Ibovespa recuou 0,66%, a 162.465,66 pontos, após ata do Copom e queda do petróleo; dez quedas em onze pregões de dezembro. Dólar ficou estável em R$ 5,77.",
+   "palavra": "Ibovespa",
+   "fontes": [
+    {
+     "nome": "NC News",
+     "url": "https://ncnews.com.br/2026/12/15/dolar-ibovespa-fechamento-15-dezembro/"
+    },
+    {
+     "nome": "ADVFN",
+     "url": "https://br.advfn.com/jornal/2026/12/ibovespa-cai-pela-quarta-sessao-consecutiva-ata-do-copom-mantem-pressao-sobre-acoes"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "agro"
+   ],
+   "titulo": "Conab reduz safra de grãos 2026/27 a 365,3 milhões de toneladas",
+   "texto": "3º levantamento (15/12): safra de 365,3 milhões de t, corte de 0,8 milhão ante novembro e +1,2% sobre 2025/26; soja mantida em 181,6 milhões de t, milho 147,6 milhões, trigo -36,7%.",
+   "palavra": "Conab",
+   "fontes": [
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-para-safra-de-graos-a-3653-milhoes-de-toneladas/"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/12/15/terceira-previsao-da-conab-para-safra-2026-27-indica-producao-de-36533-milhoes-de-toneladas.html"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal",
+    "construcao"
+   ],
+   "titulo": "IGP-10 sobe 0,65% em dezembro e fecha 2026 com alta de 6,27%",
+   "texto": "FGV (15/12): IGP-10 desacelera de 0,76% para 0,65%; IPA-10 0,71%, IPC-10 acelera de 0,33% para 0,66% e INCC-10 0,24%; acumulado no ano de 6,27%.",
+   "palavra": "IGP-10",
+   "fontes": [
+    {
+     "nome": "IstoÉ Dinheiro",
+     "url": "https://istoedinheiro.com.br/igp-10-dezembro-2026-acumulado-ano"
+    },
+    {
+     "nome": "BPMoney",
+     "url": "https://bpmoney.com.br/economia/igp-10-sobe-065-dezembro-fecha-ano-alta-627-fgv/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal",
+    "industria"
+   ],
+   "titulo": "Petrobras recebe mais R$ 9,7 bilhões em subvenções ao diesel e à gasolina",
+   "texto": "Em 14/12, Petrobras informou repasse de R$ 9,725 bi (R$ 8,647 bi diesel, R$ 1,078 bi gasolina); recebeu cerca de R$ 28 bi em 2026; subvenção de R$ 2,12/l ao diesel ainda pendente.",
+   "palavra": "Petrobras",
+   "fontes": [
+    {
+     "nome": "eixos",
+     "url": "https://eixos.com.br/petroleo-e-gas/petrobras-recebe-mais-r-97-bilhoes-em-subsidios-ao-diesel-e-a-gasolina/"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "comercio"
+   ],
+   "titulo": "Varejo cai 2,9% em novembro, maior queda mensal desde 2024, aponta Stone",
+   "texto": "Índice do Varejo Stone (16/12): vendas -2,9% em novembro ante outubro e -1% ante 2025; todos os oito segmentos caíram, supermercados -6,2% e combustíveis -5,4%.",
+   "palavra": "varejo",
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/"
+    }
+   ]
+  }
+ ],
+ "leituras_temas": {
+  "juros": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Ata de 15/12 sinaliza Selic em 13,75% por mais tempo; Copom eleva IPCA 2027 a 5,1% e afasta corte em janeiro.",
+   "fontes": [
+    "Banco Central"
+   ]
+  },
+  "cambio": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Ibovespa cai pela 4ª vez seguida, a 162.465 pontos em 15/12; dólar em R$ 5,77 e Copom revisa premissa cambial para R$ 5,70.",
+   "fontes": [
+    "NC News",
+    "ADVFN"
+   ]
+  },
+  "agro": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Conab corta safra 2026/27 a 365,3 milhões de t (-0,8 milhão ante novembro) com El Niño; trigo -36,7%. Boi gordo em máxima real.",
+   "fontes": [
+    "Conab"
+   ]
+  },
+  "consumo": {
+   "tipo": "risco",
+   "status": "materializado",
+   "texto": "Varejo cai 2,9% em novembro (Stone), maior queda desde dezembro de 2024; supermercados -6,2% no mês.",
+   "fontes": [
+    "Stone"
+   ]
+  },
+  "combustiveis": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Petrobras recebe mais R$ 9,7 bi em subvenções (14/12), cerca de R$ 28 bi no ano; subvenção de R$ 2,12/l ao diesel pendente.",
+   "fontes": [
+    "eixos"
+   ]
+  },
+  "inflacao": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Copom projeta IPCA de 5,5% em 2026 e 5,1% em 2027 (ata de 15/12); IGP-10 de dezembro 0,65%, 6,27% no ano.",
+   "fontes": [
+    "Banco Central",
+    "FGV"
+   ]
+  }
+ },
+ "novos_temas": []
+}

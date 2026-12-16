@@ -20,5 +20,56 @@
         "tema materializou: agro"
       ]
     }
+  },
+  {
+    "data": "2026-12-16",
+    "em": "2026-12-16T10:09:07.229804+00:00",
+    "noticias_novas": 6,
+    "total_semana": 10,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,79",
+        "tema materializou: consumo"
+      ],
+      "comercio": [
+        "tema materializou: consumo"
+      ],
+      "ecommerce": [
+        "tema materializou: consumo"
+      ],
+      "servicos": [
+        "tema materializou: consumo"
+      ],
+      "construcao": [
+        "tema materializou: consumo"
+      ]
+    }
+  },
+  {
+    "data": "2026-12-16",
+    "em": "2026-12-16T10:10:25.060577+00:00",
+    "noticias_novas": 1,
+    "total_semana": 11,
+    "gatilhos": {
+      "servicos": [
+        "tema materializou: trabalho"
+      ],
+      "panorama": [
+        "tema materializou: trabalho"
+      ],
+      "comercio": [
+        "tema materializou: trabalho"
+      ],
+      "industria": [
+        "tema materializou: trabalho"
+      ],
+      "construcao": [
+        "tema materializou: trabalho"
+      ],
+      "agro": [
+        "tema materializou: trabalho"
+      ]
+    }
   }
 ]

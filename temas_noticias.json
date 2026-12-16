@@ -10632,6 +10632,67 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Ata do Copom eleva IPCA de 2027 a 5,1% e câmbio de referência a R$ 5,70",
+    "palavra": "Copom",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,66%, a 162.465 pontos, na 4ª queda seguida; dólar estável em R$ 5,77",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Conab reduz safra de grãos 2026/27 a 365,3 milhões de toneladas",
+    "palavra": "Conab",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "IGP-10 sobe 0,65% em dezembro e fecha 2026 com alta de 6,27%",
+    "palavra": "IGP-10",
+    "tema": "inflacao",
+    "setores": [
+     "transversal",
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Petrobras recebe mais R$ 9,7 bilhões em subvenções ao diesel e à gasolina",
+    "palavra": "Petrobras",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Varejo cai 2,9% em novembro, maior queda mensal desde 2024, aponta Stone",
+    "palavra": "varejo",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "STF rejeita adiar fim da 6x1 por 8 a 2; jornada de 42 horas começa em 16/12",
+    "palavra": "6x1",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos",
+     "industria"
+    ]
    }
   ]
  }

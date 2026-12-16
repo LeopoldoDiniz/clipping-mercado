@@ -1,0 +1,13 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "comercio", "servicos", "industria"], "titulo": "STF rejeita adiar fim da 6x1 por 8 a 2; jornada de 42 horas começa em 16/12",
+     "texto": "Em 15/12, o STF rejeitou por 8 a 2 pedidos de CNC, CNI e CACB para adiar a transição; jornada cai de 44 para 42 horas em 16/12 e para 40 horas em 15/12/2027.",
+     "palavra": "6x1",
+     "fontes": [{"nome": "O Tempo", "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"},
+                {"nome": "Gazeta do Povo", "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-16-12-2026-o-que-voce-precisa-saber/"}]}
+  ],
+  "leituras_temas": {
+    "trabalho": {"tipo": "risco", "status": "materializado", "texto": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.", "fontes": ["STF"]}
+  },
+  "novos_temas": []
+}

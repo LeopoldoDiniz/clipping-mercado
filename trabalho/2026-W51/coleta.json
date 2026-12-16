@@ -65,6 +65,129 @@
           "url": "https://nx1.com.br/2026/12/14/boi-gordo-registra-maior-preco-real-da-serie-historica-e-soja-supera-tres-anos-de-medias/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ata do Copom eleva IPCA de 2027 a 5,1% e câmbio de referência a R$ 5,70",
+      "texto": "Ata de 15/12 indica Selic de 13,75% por mais tempo; IPCA projetado em 5,5% em 2026 e 5,1% em 2027 (antes 4,7%); premissa cambial sobe de R$ 5,20 para R$ 5,70.",
+      "palavra": "Copom",
+      "fontes": [
+        {
+          "nome": "Safra (O Especialista)",
+          "url": "https://oespecialista.safra.com.br/ata-copom-dezembro-2026-selic-inflacao-2027/"
+        },
+        {
+          "nome": "Remessa Online",
+          "url": "https://www.remessaonline.com.br/blog/ata-do-copom-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 0,66%, a 162.465 pontos, na 4ª queda seguida; dólar estável em R$ 5,77",
+      "texto": "Em 15/12, Ibovespa recuou 0,66%, a 162.465,66 pontos, após ata do Copom e queda do petróleo; dez quedas em onze pregões de dezembro. Dólar ficou estável em R$ 5,77.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/15/dolar-ibovespa-fechamento-15-dezembro/"
+        },
+        {
+          "nome": "ADVFN",
+          "url": "https://br.advfn.com/jornal/2026/12/ibovespa-cai-pela-quarta-sessao-consecutiva-ata-do-copom-mantem-pressao-sobre-acoes"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Conab reduz safra de grãos 2026/27 a 365,3 milhões de toneladas",
+      "texto": "3º levantamento (15/12): safra de 365,3 milhões de t, corte de 0,8 milhão ante novembro e +1,2% sobre 2025/26; soja mantida em 181,6 milhões de t, milho 147,6 milhões, trigo -36,7%.",
+      "palavra": "Conab",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-para-safra-de-graos-a-3653-milhoes-de-toneladas/"
+        },
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/15/terceira-previsao-da-conab-para-safra-2026-27-indica-producao-de-36533-milhoes-de-toneladas.html"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "construcao"
+      ],
+      "titulo": "IGP-10 sobe 0,65% em dezembro e fecha 2026 com alta de 6,27%",
+      "texto": "FGV (15/12): IGP-10 desacelera de 0,76% para 0,65%; IPA-10 0,71%, IPC-10 acelera de 0,33% para 0,66% e INCC-10 0,24%; acumulado no ano de 6,27%.",
+      "palavra": "IGP-10",
+      "fontes": [
+        {
+          "nome": "IstoÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/igp-10-dezembro-2026-acumulado-ano"
+        },
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/igp-10-sobe-065-dezembro-fecha-ano-alta-627-fgv/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Petrobras recebe mais R$ 9,7 bilhões em subvenções ao diesel e à gasolina",
+      "texto": "Em 14/12, Petrobras informou repasse de R$ 9,725 bi (R$ 8,647 bi diesel, R$ 1,078 bi gasolina); recebeu cerca de R$ 28 bi em 2026; subvenção de R$ 2,12/l ao diesel ainda pendente.",
+      "palavra": "Petrobras",
+      "fontes": [
+        {
+          "nome": "eixos",
+          "url": "https://eixos.com.br/petroleo-e-gas/petrobras-recebe-mais-r-97-bilhoes-em-subsidios-ao-diesel-e-a-gasolina/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio"
+      ],
+      "titulo": "Varejo cai 2,9% em novembro, maior queda mensal desde 2024, aponta Stone",
+      "texto": "Índice do Varejo Stone (16/12): vendas -2,9% em novembro ante outubro e -1% ante 2025; todos os oito segmentos caíram, supermercados -6,2% e combustíveis -5,4%.",
+      "palavra": "varejo",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/mesmo-com-black-friday-varejo-tem-em-novembro-a-maior-queda-mensal-desde-2024/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "servicos",
+        "industria"
+      ],
+      "titulo": "STF rejeita adiar fim da 6x1 por 8 a 2; jornada de 42 horas começa em 16/12",
+      "texto": "Em 15/12, o STF rejeitou por 8 a 2 pedidos de CNC, CNI e CACB para adiar a transição; jornada cai de 44 para 42 horas em 16/12 e para 40 horas em 15/12/2027.",
+      "palavra": "6x1",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta"
+        },
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-16-12-2026-o-que-voce-precisa-saber/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -141,7 +264,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 15/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 16/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -161,9 +284,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,77",
+      "valor": "R$ 5,79",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 14/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 15/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -253,153 +376,157 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "📈",
-          "txt": "Focus de 14/12 eleva IPCA 2026 a 5,20% e mantém Selic de fim de ano em 13,75% a.a."
+          "ico": "🏦",
+          "txt": "Ata do Copom (15/12) projeta IPCA de 5,1% em 2027 e indica Selic de 13,75% por mais tempo."
         },
         {
           "ico": "💵",
-          "txt": "Dólar fecha a R$ 5,77 em 14/12 e Ibovespa cai 0,98%, a 163.550 pontos, menor desde janeiro."
+          "txt": "Ibovespa cai pela 4ª vez seguida, a 162.465 pontos em 15/12; dólar em R$ 5,77."
         },
         {
-          "ico": "🚢",
-          "txt": "Balança soma US$ 81,1 bi de superávit no ano até a 2ª semana de dezembro (Secex)."
+          "ico": "🛒",
+          "txt": "Varejo cai 2,9% em novembro (Stone), maior queda mensal desde dezembro de 2024."
+        },
+        {
+          "ico": "🌾",
+          "txt": "Conab corta safra 2026/27 a 365,3 milhões de toneladas; trigo -36,7%."
         },
         {
           "ico": "👷",
-          "txt": "Jornada máxima cai para 42 horas em 16/12; reveja escalas e custos de pessoal."
+          "txt": "STF mantém, por 8 a 2, jornada de 42 horas desde 16/12; 40 horas em 15/12/2027."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "Jornada de 42 horas em 16/12, STF julgando a partir de 14/12 e agro em retração: sua demanda e sua folha de 2027 estão recalculadas?",
-        "quote": "O ICEI subiu de 40,2 para 42,2 pontos em dezembro, mas está abaixo de 50 há 24 meses seguidos (CNI, 11/12).",
+        "prov": "STF manteve a jornada de 42 horas e o Copom não corta juros em janeiro: seu custo de 2027 já está refeito?",
+        "quote": "O STF rejeitou por 8 a 2, em 15/12, os pedidos da CNI e do comércio para adiar o fim da 6x1; a jornada caiu para 42 horas em 16/12.",
         "edi": [
-          "A indústria segue em campo pessimista: ICEI de 42,2 pontos em dezembro (CNI, 11/12), emprego industrial no menor nível em dois anos e uso da capacidade em 76,1% em outubro. A CNA projeta PIB do agronegócio 2,6% menor em 2026 (12/12), o que tende a frear a demanda por máquinas, insumos e alimentos processados.",
-          "Em 12/12, AGU e Presidência pediram ao STF que rejeite as ações da CNI e do comércio para adiar o fim da 6x1; o plenário virtual julga a partir de 14/12 e a jornada cai de 44 para 42 horas em 16/12. O salário mínimo de 2027 deve ir a R$ 1.743 e a Selic segue em 13,75%."
+          "A indústria entra na nova jornada em campo pessimista: ICEI de 42,2 pontos em dezembro (CNI, 11/12), 24 meses abaixo de 50. O STF manteve a transição por 8 a 2 e a jornada vai a 40 horas em 15/12/2027; a ata do Copom (15/12) indica Selic de 13,75% por mais tempo e IPCA de 5,1% em 2027.",
+          "Do lado dos insumos, o IPA-10 desacelerou para 0,71% em dezembro (FGV), mas o dólar segue em R$ 5,77. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas, o que afeta a demanda de máquinas e alimentos processados."
         ],
         "acoes": [
           {
             "ico": "👷",
-            "txt": "Tenha as escalas de 42 horas prontas para 16/12, independentemente do julgamento no STF."
+            "txt": "Aplique as escalas de 42 horas desde 16/12 e planeje a etapa de 40 horas em dezembro de 2027."
+          },
+          {
+            "ico": "💰",
+            "txt": "Refaça o orçamento de 2027 sem corte de Selic no início do ano."
           },
           {
             "ico": "🚜",
-            "txt": "Fornecedores do agro: revise metas de 2027 com a queda de 2,6% projetada para o PIB do setor."
-          },
-          {
-            "ico": "🏷️",
-            "txt": "Teste reajustes por linha: com capacidade a 76,1%, preservar volume ainda vale mais que margem."
+            "txt": "Fornecedores do agro: ajuste metas à safra de 365,3 milhões de t, com trigo -36,7%."
           }
         ]
       },
       "comercio": {
-        "prov": "O varejo andou de lado pelo terceiro mês e só o supermercado cresce: seu mix de Natal está apostando no item certo?",
-        "quote": "As vendas do varejo subiram 0,1% em outubro, com sete das oito atividades em queda e só supermercados em alta, de 1,1% (IBGE, 08/12).",
+        "prov": "Novembro teve a maior queda do varejo em quase dois anos: seu estoque de Natal está do tamanho certo?",
+        "quote": "As vendas do varejo caíram 2,9% em novembro ante outubro, a maior queda mensal desde dezembro de 2024, com recuo nos oito segmentos (Índice do Varejo Stone, 16/12).",
         "edi": [
-          "A PMC de outubro confirma o varejo estagnado: +0,1% no mês, terceiro resultado perto de zero, e +1,7% em 12 meses. O ampliado recuou 0,8%. Caíram informática e comunicação (-6,1%), livros e papelaria (-2,2%), vestuário e calçados (-1,5%) e móveis e eletrodomésticos (-1,4%); só o setor de supermercados, alimentos e bebidas subiu (1,1%).",
-          "Para o Natal, a Abecs/Datafolha (08/12) projeta R$ 57,5 bilhões em presentes, alta de 8%, gasto médio de R$ 547 e roupas e calçados à frente (61%). A CNC é mais cautelosa, com alta real de 0,4%. O Pix lidera os pagamentos (51%), e o dólar voltou a R$ 5,72 em 08/12, o que encarece reposição de importados."
+          "O Índice do Varejo Stone mostra que a Black Friday não segurou novembro: vendas -2,9% no mês e -1% ante novembro de 2025, primeira taxa anual negativa desde fevereiro. Supermercados caíram 6,2%, combustíveis 5,4% e vestuário 4,4%; em 12 meses, vestuário acumula -11%. O dado privado contrasta com a PMC de outubro do IBGE (+0,1%), em que só supermercados cresciam.",
+          "O custo do dinheiro não deve ceder logo: a ata do Copom de 15/12 indica Selic de 13,75% por mais tempo. No mesmo dia, o STF rejeitou por 8 a 2 o pedido da CNC para adiar o fim da 6x1, e a jornada de 42 horas vale desde 16/12, em pleno pico do Natal."
         ],
         "acoes": [
           {
-            "ico": "👕",
-            "txt": "Concentre estoque de Natal em roupas, calçados e brinquedos, os itens mais citados na pesquisa Abecs/Datafolha."
+            "ico": "📦",
+            "txt": "Reduza pedidos de reposição pós-Natal: vestuário caiu 11% em 12 meses no índice da Stone."
           },
           {
-            "ico": "💳",
-            "txt": "Ofereça Pix com desconto: é o meio preferido por 51% dos compradores de Natal."
+            "ico": "🛒",
+            "txt": "Supermercados: acompanhe giro diário, pois o segmento recuou 6,2% em novembro."
           },
           {
-            "ico": "📉",
-            "txt": "Evite reforçar estoque de eletrônicos e informática, categoria que caiu 6,1% em outubro."
+            "ico": "👷",
+            "txt": "Reorganize as escalas de fim de ano: a jornada de 42 horas vale desde 16/12, mantida pelo STF."
           }
         ]
       },
       "servicos": {
-        "prov": "Serviços caem no ritmo mais forte desde 2021: seus contratos de 2027 já preveem demanda menor?",
-        "quote": "O volume de serviços caiu 0,3% em outubro e 1,3% ante outubro de 2025, a maior queda anual desde fevereiro de 2021 (IBGE, 10/12).",
+        "prov": "Consumo em queda e juros parados: sua previsão de receita para o 1º trimestre já é conservadora?",
+        "quote": "O volume de serviços caiu 0,3% em outubro e 1,3% em 12 meses, a maior queda anual desde fevereiro de 2021 (IBGE, 10/12).",
         "edi": [
-          "A PMS de outubro mostra segunda queda seguida (-0,3%), com três de cinco atividades em baixa e a publicidade afetada pelo fim das bets; em 12 meses o setor ainda acumula 1,5%. O PMI de serviços de novembro, em 46,8, indica que a fraqueza continua.",
-          "A agenda regulatória adiciona custo: a Câmara aprovou a Cide Digital de 5% sobre receita de grandes plataformas a partir de abril de 2027, e a PEC do ajuste avançou no Congresso em 10/12. O dólar a R$ 5,78 encarece software e serviços contratados em moeda estrangeira."
+          "Depois da PMS fraca de outubro, o varejo recuou 2,9% em novembro (Stone), sinal de renda das famílias mais apertada no fim do ano. A ata do Copom de 15/12 cita serviços e comércio abaixo do esperado, mas mantém a Selic em 13,75% por mais tempo diante de IPCA projetado de 5,1% em 2027.",
+          "Em 15/12, o STF rejeitou por 8 a 2 adiar o fim da 6x1: a jornada caiu de 44 para 42 horas em 16/12 e vai a 40 horas em 15/12/2027. Com o salário mínimo de 2027 em R$ 1.743 pela regra do INPC (4,89%), a folha de setores intensivos em mão de obra fica mais cara."
         ],
         "acoes": [
           {
+            "ico": "👥",
+            "txt": "Ajuste escalas à jornada de 42 horas em vigor desde 16/12."
+          },
+          {
+            "ico": "💰",
+            "txt": "Orce a folha de 2027 com piso de R$ 1.743."
+          },
+          {
             "ico": "📉",
-            "txt": "Planeje 2027 com volume estável ou em queda; priorize margem a crescimento."
-          },
-          {
-            "ico": "💻",
-            "txt": "Revise contratos de software e nuvem cotados em dólar antes das renovações de janeiro."
-          },
-          {
-            "ico": "📣",
-            "txt": "Agências e mídia: reponha a receita perdida das bets com varejo e serviços financeiros."
+            "txt": "Planeje o 1º trimestre com demanda estável ou menor e priorize margem."
           }
         ]
       },
       "agro": {
-        "prov": "A arroba recorde se sustenta com o câmbio a R$ 5,77?",
-        "quote": "O boi gordo teve em novembro a maior média real da série do Cepea iniciada em 1994, perto de R$ 400 por arroba.",
+        "prov": "Safra cortada pela 2ª vez e arroba recorde: sua comercialização de 2027 está protegida?",
+        "quote": "A Conab reduziu a safra de grãos 2026/27 para 365,3 milhões de toneladas em 15/12, 0,8 milhão abaixo de novembro e 1,2% acima de 2025/26.",
         "edi": [
-          "O Cepea registrou em novembro a maior média real mensal do boi gordo desde 1994, com o indicador paulista perto de R$ 400/@, sustentado pela oferta restrita de animais prontos para abate. A soja alcançou as maiores médias reais em mais de três anos, com o câmbio compensando quedas em Chicago.",
-          "No comércio exterior, a Secex apurou superávit de US$ 1,459 bilhão na segunda semana de dezembro e exportações do mês 26,9% acima de dezembro de 2025. O dólar a R$ 5,77 em 14/12 (alta de 3,70% no mês) favorece a receita em reais do exportador, mas encarece insumos importados."
+          "O 3º levantamento da Conab manteve a soja em 181,6 milhões de toneladas e o milho em 147,6 milhões, mas cortou a primeira safra de milho para 31,7 milhões e o trigo para 4,99 milhões (-36,7%), com produtividade menor pelo El Niño. O boi gordo teve em novembro a maior média real desde 1994 (Cepea).",
+          "O dólar a R$ 5,77 favorece a receita do exportador, e a ata do Copom (15/12) cita o El Niño entre os choques de inflação. A jornada de 42 horas, mantida pelo STF por 8 a 2, vale desde 16/12 também para agroindústrias e frigoríficos."
         ],
         "acoes": [
           {
+            "ico": "🌾",
+            "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."
+          },
+          {
             "ico": "🐂",
-            "txt": "Avalie travar parte da venda de boi na B3: contrato dez/26 negociado perto de R$ 391/@."
+            "txt": "Avalie travar parte da venda de boi na B3 com a arroba em máxima real."
           },
           {
-            "ico": "💱",
-            "txt": "Com dólar a R$ 5,77, revise o custo de fertilizantes importados para a safra 2026/27."
-          },
-          {
-            "ico": "🌱",
-            "txt": "Acompanhe o ritmo de exportação de soja em grão, que vinha mais fraco no início de dezembro."
+            "ico": "👷",
+            "txt": "Frigoríficos e agroindústrias: ajuste turnos à jornada de 42 horas."
           }
         ]
       },
       "construcao": {
-        "prov": "PIB de 2027 perto de zero: seus lançamentos dependem de crédito que pode encarecer?",
-        "quote": "A OCDE cortou o crescimento do Brasil para 1,8% em 2026 e 1,6% em 2027, citando juros altos (05/12).",
+        "prov": "Juros altos por mais tempo: seus lançamentos de 2027 aguentam sem corte da Selic?",
+        "quote": "O INCC-10 subiu 0,24% em dezembro, abaixo dos 0,33% de novembro, e o IGP-10 fechou 2026 com alta de 6,27% (FGV, 15/12).",
         "edi": [
-          "O PIB da construção cresceu 2% no 3º trimestre e a CBIC mantém 1,2% em 2026, com MCMV e infraestrutura. Para 2027, porém, a XP reduziu o PIB de 1% para 0,3% e o consenso prevê nova contração de 0,2% em um trimestre (Seu Dinheiro, 05/12).",
-          "O dólar acima de R$ 5,70 encarece aço e insumos importados. O Copom decide a Selic de 13,75% em 08 e 09/12, e a jornada de 42 horas começa em 16/12."
+          "O custo da obra desacelera: INCC-10 de 0,24% em dezembro e Sinapi de 0,23% em novembro, com m² a R$ 2.010,15. A demanda preocupa mais: material de construção recuou 0,8% em novembro no Índice do Varejo Stone, ainda que seja o único segmento com alta anual (+0,4%).",
+          "A ata do Copom de 15/12 indica Selic de 13,75% por mais tempo, o que pesa no crédito fora do MCMV, e o SindusCon-SP já prevê menos lançamentos em 2027. O STF manteve por 8 a 2 a jornada de 42 horas desde 16/12, que alonga cronogramas de obra."
         ],
         "acoes": [
           {
             "ico": "🏗️",
-            "txt": "Concentre lançamentos de 2027 no MCMV, menos sensível ao ciclo."
+            "txt": "Priorize lançamentos no MCMV, menos sensível à Selic de 13,75%."
           },
           {
             "ico": "📑",
-            "txt": "Trave preços de aço e insumos importados antes de nova alta do dólar."
+            "txt": "Aproveite o INCC em desaceleração para fechar contratos de insumos de 2027."
           },
           {
-            "ico": "💰",
-            "txt": "Reforce caixa para um 2027 de PIB perto de zero."
+            "ico": "👷",
+            "txt": "Recalcule cronogramas de obra com a jornada de 42 horas desde 16/12."
           }
         ]
       },
       "ecommerce": {
-        "prov": "TikTok Shop cresce 520% na Black Friday: o social commerce já está no seu plano de Natal?",
-        "quote": "A Social Digital Commerce registrou alta de 520% nas vendas diárias no TikTok Shop e de 1.000% na Amazon entre 22 e 30/11, ante o fim de outubro (Mercado & Consumo, 04/12).",
+        "prov": "Com o varejo em queda em novembro, o Natal online vai compensar?",
+        "quote": "O varejo recuou 2,9% em novembro, mês da Black Friday, segundo o Índice do Varejo Stone divulgado em 16/12.",
         "edi": [
-          "No Mercado Livre a alta foi de 260%, e o faturamento diário da operação subiu 324%, com 95% dos pedidos faturados no mesmo dia. O resultado de operadoras contrasta com a média do mercado: a Neotrust apurou alta de só 4,4% nos quatro dias da Black Friday.",
-          "O dólar a R$ 5,708 em 04/12 encarece eletrônicos importados, e a jornada de 42 horas a partir de 16/12 afeta centros de distribuição no pico do Natal."
+          "A queda de 2,9% do varejo em novembro (Stone), com móveis e eletrodomésticos -3,7% e artigos de uso pessoal -3,4%, confirma o que a Neotrust já apontava: Black Friday online com alta de só 4,4%, abaixo da projeção. A demanda chega ao Natal enfraquecida.",
+          "A ata do Copom (15/12) mantém a Selic em 13,75% por mais tempo, o que pesa no parcelamento, e o dólar a R$ 5,77 encarece eletrônicos importados. A Cide Digital de 5% sobre comissões de marketplaces, aprovada na Câmara, vale a partir de abril de 2027."
         ],
         "acoes": [
           {
-            "ico": "📱",
-            "txt": "Teste live commerce e vitrine no TikTok Shop para a campanha de Natal."
-          },
-          {
-            "ico": "📦",
-            "txt": "Dimensione CDs e atendimento para o Natal já com a jornada de 42 horas."
+            "ico": "🎁",
+            "txt": "Concentre mídia de Natal em categorias que resistiram e evite promoção ampla em eletrônicos."
           },
           {
             "ico": "💱",
-            "txt": "Revise preços de importados com o dólar acima de R$ 5,70."
+            "txt": "Reprecifique importados com o dólar em R$ 5,77."
+          },
+          {
+            "ico": "📑",
+            "txt": "Simule o efeito da Cide Digital de 5% nas comissões a partir de abril de 2027."
           }
         ]
       }
@@ -409,18 +536,22 @@
     "inflacao": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Focus de 14/12 eleva IPCA 2026 a 5,20%, 0,70 p.p. acima do teto; IPCA 2027 projetado em 5,32%.",
+      "texto": "Copom projeta IPCA de 5,5% em 2026 e 5,1% em 2027 (ata de 15/12); IGP-10 de dezembro 0,65%, 6,27% no ano.",
       "fontes": [
-        "Focus/BCB"
+        "Focus/BCB",
+        "Banco Central",
+        "FGV"
       ]
     },
     "cambio": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Dólar fecha a R$ 5,77 em 14/12, alta de 3,70% em dezembro; Ibovespa no menor nível desde janeiro, 163.550 pontos.",
+      "texto": "Ibovespa cai pela 4ª vez seguida, a 162.465 pontos em 15/12; dólar em R$ 5,77 e Copom revisa premissa cambial para R$ 5,70.",
       "fontes": [
         "CNN Brasil",
-        "Agência Brasil"
+        "Agência Brasil",
+        "NC News",
+        "ADVFN"
       ]
     },
     "exterior": {
@@ -432,19 +563,53 @@
       ]
     },
     "agro": {
-      "tipo": "oportunidade",
+      "tipo": "risco",
       "status": "materializado",
-      "texto": "Boi gordo atinge maior média real desde 1994 em novembro (Cepea), perto de R$ 400/@; soja na maior média real em três anos.",
+      "texto": "Conab corta safra 2026/27 a 365,3 milhões de t (-0,8 milhão ante novembro) com El Niño; trigo -36,7%. Boi gordo em máxima real.",
       "fontes": [
-        "Cepea"
+        "Cepea",
+        "Conab"
+      ],
+      "materializado": true
+    },
+    "juros": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Ata de 15/12 sinaliza Selic em 13,75% por mais tempo; Copom eleva IPCA 2027 a 5,1% e afasta corte em janeiro.",
+      "fontes": [
+        "Banco Central"
+      ]
+    },
+    "consumo": {
+      "tipo": "risco",
+      "status": "materializado",
+      "texto": "Varejo cai 2,9% em novembro (Stone), maior queda desde dezembro de 2024; supermercados -6,2% no mês.",
+      "fontes": [
+        "Stone"
+      ]
+    },
+    "combustiveis": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Petrobras recebe mais R$ 9,7 bi em subvenções (14/12), cerca de R$ 28 bi no ano; subvenção de R$ 2,12/l ao diesel pendente.",
+      "fontes": [
+        "eixos"
+      ]
+    },
+    "trabalho": {
+      "tipo": "risco",
+      "status": "materializado",
+      "texto": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.",
+      "fontes": [
+        "STF"
       ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 15/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 16/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,77|Dólar PTAX venda · BCB · 14/12/2026",
+    "cambio": "R$ 5,79|Dólar PTAX venda · BCB · 15/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",
