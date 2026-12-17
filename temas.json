@@ -1,5 +1,5 @@
 {
- "versao": 39,
+ "versao": 40,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -845,7 +845,8 @@
   "CSLL": "fiscal",
   "EUDR": "exterior",
   "reajustes": "inflacao",
-  "salário-mínimo": "trabalho"
+  "salário-mínimo": "trabalho",
+  "Sondagem": "atividade"
  },
  "leituras": [
   {
@@ -6059,7 +6060,13 @@
    "data": "2026-12-12",
    "semana": "2026-W50",
    "motivo": "palavras novas: salário-mínimo→trabalho"
+  },
+  {
+   "versao": 40,
+   "data": "2026-12-17",
+   "semana": "2026-W51",
+   "motivo": "palavras novas: Sondagem→atividade"
   }
  ],
- "atualizado_em": "2026-12-16T10:10:16.123083+00:00"
+ "atualizado_em": "2026-12-17T10:08:49.349858+00:00"
 }

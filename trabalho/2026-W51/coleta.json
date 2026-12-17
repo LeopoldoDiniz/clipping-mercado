@@ -188,6 +188,54 @@
           "url": "https://www.gazetadopovo.com.br/economia/fim-escala-6x1-16-12-2026-o-que-voce-precisa-saber/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa sobe 0,70%, a 163.610 pontos, e interrompe quatro quedas; dólar fecha a R$ 5,777",
+      "texto": "Em 16/12, o Ibovespa subiu 0,70%, a 163.610 pontos, puxado por bancos; acumula -8,26% em dezembro e +1,54% no ano. Dólar comercial fechou a R$ 5,7774 (+0,09%).",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Floresta Notícias",
+          "url": "https://www.florestanoticias.com/2026/12/16/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-16-12-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "Sondagem da CNI: emprego industrial cai a 46,6 pontos, menor nível desde maio de 2020",
+      "texto": "Sondagem Industrial de novembro (CNI): emprego 46,6 pontos, 4ª queda seguida; produção 44,4, menor para novembro desde 2015; UCI 69%; expectativa de demanda 46,5, menor desde maio de 2020.",
+      "palavra": "Sondagem",
+      "tema": "atividade",
+      "fontes": [
+        {
+          "nome": "CNI/Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/16/1046359-industria-reduz-emprego-e-producao-sinalizando-enfraquecimento-no-inicio-de-2027-diz-cni"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria",
+        "transversal"
+      ],
+      "titulo": "Gecex prorroga por 60 dias imposto de 12% sobre exportação de petróleo",
+      "texto": "Em 16/12, o Gecex-Camex estendeu por 60 dias a alíquota de 12% de exportação de petróleo bruto, que venceria em 31/12, citando tensão EUA-Irã; Brent fechou a US$ 86,18 (+3,62%).",
+      "palavra": "petróleo",
+      "fontes": [
+        {
+          "nome": "eJornais",
+          "url": "https://ejornais.com.br/index.php/2026/12/17/governo-prorroga-imposto-de-12-sobre-exportacao-de-petroleo-por-60-dias/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -264,7 +312,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 16/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 17/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -284,9 +332,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,79",
-      "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 15/12/2026",
+      "valor": "R$ 5,77",
+      "cor": "down",
+      "sub": "Dólar PTAX venda · BCB · 16/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -381,19 +429,19 @@
         },
         {
           "ico": "💵",
-          "txt": "Ibovespa cai pela 4ª vez seguida, a 162.465 pontos em 15/12; dólar em R$ 5,77."
+          "txt": "Ibovespa sobe 0,70% em 16/12, a 163.610 pontos, após 4 quedas; dólar em R$ 5,78."
         },
         {
-          "ico": "🛒",
-          "txt": "Varejo cai 2,9% em novembro (Stone), maior queda mensal desde dezembro de 2024."
+          "ico": "🏭",
+          "txt": "Sondagem CNI: emprego industrial em 46,6 pontos em novembro, menor desde maio de 2020."
         },
         {
-          "ico": "🌾",
-          "txt": "Conab corta safra 2026/27 a 365,3 milhões de toneladas; trigo -36,7%."
+          "ico": "🛢️",
+          "txt": "Gecex prorroga por 60 dias imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18."
         },
         {
           "ico": "👷",
-          "txt": "STF mantém, por 8 a 2, jornada de 42 horas desde 16/12; 40 horas em 15/12/2027."
+          "txt": "Jornada de 42 horas vigora desde 16/12; 40 horas em 15/12/2027."
         }
       ]
     },
@@ -546,12 +594,14 @@
     "cambio": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Ibovespa cai pela 4ª vez seguida, a 162.465 pontos em 15/12; dólar em R$ 5,77 e Copom revisa premissa cambial para R$ 5,70.",
+      "texto": "Ibovespa sobe 0,70% em 16/12, a 163.610 pontos, mas acumula -8,26% em dezembro; dólar segue em R$ 5,78.",
       "fontes": [
         "CNN Brasil",
         "Agência Brasil",
         "NC News",
-        "ADVFN"
+        "ADVFN",
+        "Floresta Notícias",
+        "SpaceMoney"
       ]
     },
     "exterior": {
@@ -591,9 +641,10 @@
     "combustiveis": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Petrobras recebe mais R$ 9,7 bi em subvenções (14/12), cerca de R$ 28 bi no ano; subvenção de R$ 2,12/l ao diesel pendente.",
+      "texto": "Gecex prorroga por 60 dias (16/12) imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18 com tensão EUA-Irã.",
       "fontes": [
-        "eixos"
+        "eixos",
+        "Gecex-Camex"
       ]
     },
     "trabalho": {
@@ -603,13 +654,21 @@
       "fontes": [
         "STF"
       ]
+    },
+    "atividade": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Sondagem CNI de novembro: emprego industrial 46,6 pontos (menor desde maio de 2020) e produção 44,4; UCI cai a 69%.",
+      "fontes": [
+        "CNI"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 16/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 17/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,79|Dólar PTAX venda · BCB · 15/12/2026",
+    "cambio": "R$ 5,77|Dólar PTAX venda · BCB · 16/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

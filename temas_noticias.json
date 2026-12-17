@@ -10693,6 +10693,31 @@
      "servicos",
      "industria"
     ]
+   },
+   {
+    "titulo": "Ibovespa sobe 0,70%, a 163.610 pontos, e interrompe quatro quedas; dólar fecha a R$ 5,777",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Sondagem da CNI: emprego industrial cai a 46,6 pontos, menor nível desde maio de 2020",
+    "palavra": "Sondagem",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Gecex prorroga por 60 dias imposto de 12% sobre exportação de petróleo",
+    "palavra": "petróleo",
+    "tema": "combustiveis",
+    "setores": [
+     "industria",
+     "transversal"
+    ]
    }
   ]
  }

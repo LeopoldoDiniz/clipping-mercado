@@ -1,0 +1,23 @@
+{
+  "clipping": [
+    {"setores": ["transversal"], "titulo": "Ibovespa sobe 0,70%, a 163.610 pontos, e interrompe quatro quedas; dólar fecha a R$ 5,777",
+     "texto": "Em 16/12, o Ibovespa subiu 0,70%, a 163.610 pontos, puxado por bancos; acumula -8,26% em dezembro e +1,54% no ano. Dólar comercial fechou a R$ 5,7774 (+0,09%).",
+     "palavra": "Ibovespa",
+     "fontes": [{"nome": "Floresta Notícias", "url": "https://www.florestanoticias.com/2026/12/16/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"},
+                {"nome": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-16-12-2026"}]},
+    {"setores": ["industria"], "titulo": "Sondagem da CNI: emprego industrial cai a 46,6 pontos, menor nível desde maio de 2020",
+     "texto": "Sondagem Industrial de novembro (CNI): emprego 46,6 pontos, 4ª queda seguida; produção 44,4, menor para novembro desde 2015; UCI 69%; expectativa de demanda 46,5, menor desde maio de 2020.",
+     "palavra": "Sondagem", "tema": "atividade",
+     "fontes": [{"nome": "CNI/Tribuna do Sertão", "url": "https://www.tribunadosertao.com.br/geral/2026/12/16/1046359-industria-reduz-emprego-e-producao-sinalizando-enfraquecimento-no-inicio-de-2027-diz-cni"}]},
+    {"setores": ["industria", "transversal"], "titulo": "Gecex prorroga por 60 dias imposto de 12% sobre exportação de petróleo",
+     "texto": "Em 16/12, o Gecex-Camex estendeu por 60 dias a alíquota de 12% de exportação de petróleo bruto, que venceria em 31/12, citando tensão EUA-Irã; Brent fechou a US$ 86,18 (+3,62%).",
+     "palavra": "petróleo",
+     "fontes": [{"nome": "eJornais", "url": "https://ejornais.com.br/index.php/2026/12/17/governo-prorroga-imposto-de-12-sobre-exportacao-de-petroleo-por-60-dias/"}]}
+  ],
+  "leituras_temas": {
+    "cambio": {"tipo": "risco", "status": "em_curso", "texto": "Ibovespa sobe 0,70% em 16/12, a 163.610 pontos, mas acumula -8,26% em dezembro; dólar segue em R$ 5,78.", "fontes": ["Floresta Notícias", "SpaceMoney"]},
+    "atividade": {"tipo": "risco", "status": "em_curso", "texto": "Sondagem CNI de novembro: emprego industrial 46,6 pontos (menor desde maio de 2020) e produção 44,4; UCI cai a 69%.", "fontes": ["CNI"]},
+    "combustiveis": {"tipo": "risco", "status": "em_curso", "texto": "Gecex prorroga por 60 dias (16/12) imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18 com tensão EUA-Irã.", "fontes": ["Gecex-Camex"]}
+  },
+  "novos_temas": []
+}

@@ -71,5 +71,17 @@
         "tema materializou: trabalho"
       ]
     }
+  },
+  {
+    "data": "2026-12-17",
+    "em": "2026-12-17T10:08:58.678657+00:00",
+    "noticias_novas": 3,
+    "total_semana": 14,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,77"
+      ]
+    }
   }
 ]
