@@ -236,6 +236,110 @@
           "url": "https://ejornais.com.br/index.php/2026/12/17/governo-prorroga-imposto-de-12-sobre-exportacao-de-petroleo-por-60-dias/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "BC corta PIB de 2027 a 0,7% no Relatório de Política Monetária e projeta 1,7% para 2026",
+      "texto": "RPM de 17/12: PIB 2026 revisado de 1,8% para 1,7% e 2027 de 1,4% para 0,7%, após queda de 0,4% no 3º tri; inflação no horizonte relevante (2º tri/2028) sobe a 3,6%.",
+      "palavra": "RPM",
+      "tema": "juros",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/17/banco-central-reduz-previsao-pib-brasil/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa sobe 0,87%, a 165.026 pontos; dólar cai 1,72%, a R$ 5,678",
+      "texto": "Em 17/12, o Ibovespa subiu 0,87%, a 165.026 pontos, segundo ganho seguido, com bancos, Vale e Petrobras; dólar à vista recuou 1,72%, a R$ 5,6781, com apetite global por risco.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-17-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Congresso aprova Orçamento de 2027 com despesas de R$ 7,5 trilhões e meta de R$ 73,2 bi",
+      "texto": "Aprovada em 17/12, a LOA 2027 prevê despesas de R$ 7,5 tri, meta primária de R$ 73,2 bi (0,5% do PIB), emendas de R$ 57,4 bi e salário mínimo de R$ 1.743; segue à sanção.",
+      "palavra": "LOA",
+      "tema": "fiscal",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria",
+        "agro"
+      ],
+      "titulo": "Suzano prevê investir R$ 10 bilhões em 2027, abaixo dos R$ 11,3 bi de 2026",
+      "texto": "Em 17/12, a Suzano aprovou capex de R$ 10,0 bi para 2027, ante R$ 11,3 bi em 2026; terras e florestas caem de R$ 2,7 bi para R$ 1,6 bi.",
+      "palavra": "Suzano",
+      "tema": "atividade",
+      "fontes": [
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/suzano-reduz-capex-e-preve-investir-r-10-bi-em-2027/"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/suzano-capex-2026-2027-arbex"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Soja cai 1,97% em Paranaguá, a R$ 163,17 a saca, e acumula baixa em dezembro",
+      "texto": "Indicador Cepea de 17/12: soja em Paranaguá a R$ 163,17 a saca (-1,97% no dia, -1,17% no mês); interior do PR a R$ 157,35; trigo no RS a R$ 1.440,25/t (-2,14% no mês).",
+      "palavra": "soja",
+      "fontes": [
+        {
+          "nome": "Agora São Paulo/Cepea",
+          "url": "https://agorasp.com/precos-da-soja-caem-em-paranagua-e-acumulam-perdas-em-dezembro-trigo-recua-no-rio-grande-do-sul"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Boi-China perde os R$ 400 por arroba em SP após 14 dias úteis, aponta Scot",
+      "texto": "Em 17/12, o boi-China caiu R$ 3, a R$ 397/@ em São Paulo, após 14 dias úteis em R$ 400 (Scot Consultoria); indústrias programaram só quatro dias de abate nas duas últimas semanas do ano.",
+      "palavra": "arroba",
+      "fontes": [
+        {
+          "nome": "Lance Rural",
+          "url": "https://www.lancerural.com.br/canal-do-criador/boi-china-queda-cotacao-sao-paulo"
+        },
+        {
+          "nome": "CompreRural",
+          "url": "https://www.comprerural.com/boi-gordo-boi-china-perde-os-r-400-mas-retencao-de-femeas-e-exportacoes-limitam-queda-da-arroba/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -312,7 +416,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 17/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 18/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -332,9 +436,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,77",
+      "valor": "R$ 5,73",
       "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 16/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 17/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -425,19 +529,19 @@
       "acoes": [
         {
           "ico": "🏦",
-          "txt": "Ata do Copom (15/12) projeta IPCA de 5,1% em 2027 e indica Selic de 13,75% por mais tempo."
+          "txt": "RPM (17/12) corta PIB de 2027 a 0,7% e de 2026 a 1,7%; Selic segue em 13,75%."
         },
         {
           "ico": "💵",
-          "txt": "Ibovespa sobe 0,70% em 16/12, a 163.610 pontos, após 4 quedas; dólar em R$ 5,78."
+          "txt": "Dólar cai 1,72% em 17/12, a R$ 5,678; Ibovespa sobe 0,87%, a 165.026 pontos."
+        },
+        {
+          "ico": "🏛️",
+          "txt": "Congresso aprova LOA 2027: despesas de R$ 7,5 tri e meta primária de R$ 73,2 bi."
         },
         {
           "ico": "🏭",
-          "txt": "Sondagem CNI: emprego industrial em 46,6 pontos em novembro, menor desde maio de 2020."
-        },
-        {
-          "ico": "🛢️",
-          "txt": "Gecex prorroga por 60 dias imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18."
+          "txt": "Suzano reduz investimento de 2027 a R$ 10 bi, ante R$ 11,3 bi em 2026."
         },
         {
           "ico": "👷",
@@ -513,24 +617,24 @@
         ]
       },
       "agro": {
-        "prov": "Safra cortada pela 2ª vez e arroba recorde: sua comercialização de 2027 está protegida?",
-        "quote": "A Conab reduziu a safra de grãos 2026/27 para 365,3 milhões de toneladas em 15/12, 0,8 milhão abaixo de novembro e 1,2% acima de 2025/26.",
+        "prov": "Soja recua e boi-China perde os R$ 400: hora de rever a comercialização de 2027?",
+        "quote": "Em 17/12, a soja em Paranaguá caiu 1,97%, a R$ 163,17 a saca (Cepea), e o boi-China recuou a R$ 397/@ em São Paulo (Scot).",
         "edi": [
-          "O 3º levantamento da Conab manteve a soja em 181,6 milhões de toneladas e o milho em 147,6 milhões, mas cortou a primeira safra de milho para 31,7 milhões e o trigo para 4,99 milhões (-36,7%), com produtividade menor pelo El Niño. O boi gordo teve em novembro a maior média real desde 1994 (Cepea).",
-          "O dólar a R$ 5,77 favorece a receita do exportador, e a ata do Copom (15/12) cita o El Niño entre os choques de inflação. A jornada de 42 horas, mantida pelo STF por 8 a 2, vale desde 16/12 também para agroindústrias e frigoríficos."
+          "A soja acumula queda de 1,17% em dezembro em Paranaguá e o trigo no Rio Grande do Sul cai 2,14% no mês, a R$ 1.440,25 por tonelada. No boi, a referência de exportação deixou os R$ 400/@ após 14 dias úteis, e as indústrias programaram só quatro dias de abate nas duas últimas semanas do ano. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12.",
+          "O dólar caiu 1,72% em 17/12, a R$ 5,678, o que reduz a receita em reais do exportador. O Banco Central cortou a projeção de PIB de 2027 para 0,7% no RPM, e a Suzano reduziu o capex de terras e florestas de R$ 2,7 bilhões para R$ 1,6 bilhão em 2027."
         ],
         "acoes": [
           {
-            "ico": "🌾",
-            "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."
+            "ico": "🌱",
+            "txt": "Produtor de soja: escalone vendas de 2027, com a saca em queda e dólar a R$ 5,68."
           },
           {
             "ico": "🐂",
-            "txt": "Avalie travar parte da venda de boi na B3 com a arroba em máxima real."
+            "txt": "Pecuarista: programe embarques para 19 a 22/12, antes da pausa de abates do fim de ano."
           },
           {
-            "ico": "👷",
-            "txt": "Frigoríficos e agroindústrias: ajuste turnos à jornada de 42 horas."
+            "ico": "🌾",
+            "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."
           }
         ]
       },
@@ -592,16 +696,17 @@
       ]
     },
     "cambio": {
-      "tipo": "risco",
-      "status": "em_curso",
-      "texto": "Ibovespa sobe 0,70% em 16/12, a 163.610 pontos, mas acumula -8,26% em dezembro; dólar segue em R$ 5,78.",
+      "tipo": "oportunidade",
+      "status": "monitorar",
+      "texto": "Em 17/12, dólar cai 1,72%, a R$ 5,678, e Ibovespa sobe 0,87%, a 165.026 pontos, com alívio global.",
       "fontes": [
         "CNN Brasil",
         "Agência Brasil",
         "NC News",
         "ADVFN",
         "Floresta Notícias",
-        "SpaceMoney"
+        "SpaceMoney",
+        "Money Times"
       ]
     },
     "exterior": {
@@ -615,19 +720,21 @@
     "agro": {
       "tipo": "risco",
       "status": "materializado",
-      "texto": "Conab corta safra 2026/27 a 365,3 milhões de t (-0,8 milhão ante novembro) com El Niño; trigo -36,7%. Boi gordo em máxima real.",
+      "texto": "Soja em Paranaguá cai a R$ 163,17 (-1,17% em dezembro) e boi-China perde os R$ 400/@ em 17/12.",
       "fontes": [
         "Cepea",
-        "Conab"
+        "Conab",
+        "Scot Consultoria"
       ],
       "materializado": true
     },
     "juros": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Ata de 15/12 sinaliza Selic em 13,75% por mais tempo; Copom eleva IPCA 2027 a 5,1% e afasta corte em janeiro.",
+      "texto": "RPM de 17/12 corta PIB 2027 a 0,7% e eleva inflação 2027 a 5,1%; Selic segue em 13,75% sem sinal de alívio.",
       "fontes": [
-        "Banco Central"
+        "Banco Central",
+        "CNN Brasil"
       ]
     },
     "consumo": {
@@ -658,17 +765,27 @@
     "atividade": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Sondagem CNI de novembro: emprego industrial 46,6 pontos (menor desde maio de 2020) e produção 44,4; UCI cai a 69%.",
+      "texto": "BC projeta PIB de 1,7% em 2026 e 0,7% em 2027 (RPM, 17/12); Suzano reduz capex 2027 a R$ 10 bi.",
       "fontes": [
-        "CNI"
+        "CNI",
+        "Banco Central",
+        "Suzano"
+      ]
+    },
+    "fiscal": {
+      "tipo": "risco",
+      "status": "monitorar",
+      "texto": "LOA 2027 aprovada em 17/12: despesas de R$ 7,5 tri, meta primária de R$ 73,2 bi e emendas de R$ 57,4 bi.",
+      "fontes": [
+        "Agência Brasil"
       ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 17/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 18/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,77|Dólar PTAX venda · BCB · 16/12/2026",
+    "cambio": "R$ 5,73|Dólar PTAX venda · BCB · 17/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

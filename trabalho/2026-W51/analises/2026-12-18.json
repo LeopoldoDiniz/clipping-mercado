@@ -1,0 +1,19 @@
+{"setores": {"agro": {
+  "prov": "Soja recua e boi-China perde os R$ 400: hora de rever a comercialização de 2027?",
+  "quote": "Em 17/12, a soja em Paranaguá caiu 1,97%, a R$ 163,17 a saca (Cepea), e o boi-China recuou a R$ 397/@ em São Paulo (Scot).",
+  "edi": [
+    "A soja acumula queda de 1,17% em dezembro em Paranaguá e o trigo no Rio Grande do Sul cai 2,14% no mês, a R$ 1.440,25 por tonelada. No boi, a referência de exportação deixou os R$ 400/@ após 14 dias úteis, e as indústrias programaram só quatro dias de abate nas duas últimas semanas do ano. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12.",
+    "O dólar caiu 1,72% em 17/12, a R$ 5,678, o que reduz a receita em reais do exportador. O Banco Central cortou a projeção de PIB de 2027 para 0,7% no RPM, e a Suzano reduziu o capex de terras e florestas de R$ 2,7 bilhões para R$ 1,6 bilhão em 2027."
+  ],
+  "acoes": [
+    {"ico": "🌱", "txt": "Produtor de soja: escalone vendas de 2027, com a saca em queda e dólar a R$ 5,68."},
+    {"ico": "🐂", "txt": "Pecuarista: programe embarques para 19 a 22/12, antes da pausa de abates do fim de ano."},
+    {"ico": "🌾", "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."}
+  ]}},
+ "panorama": {"acoes": [
+  {"ico": "🏦", "txt": "RPM (17/12) corta PIB de 2027 a 0,7% e de 2026 a 1,7%; Selic segue em 13,75%."},
+  {"ico": "💵", "txt": "Dólar cai 1,72% em 17/12, a R$ 5,678; Ibovespa sobe 0,87%, a 165.026 pontos."},
+  {"ico": "🏛️", "txt": "Congresso aprova LOA 2027: despesas de R$ 7,5 tri e meta primária de R$ 73,2 bi."},
+  {"ico": "🏭", "txt": "Suzano reduz investimento de 2027 a R$ 10 bi, ante R$ 11,3 bi em 2026."},
+  {"ico": "👷", "txt": "Jornada de 42 horas vigora desde 16/12; 40 horas em 15/12/2027."}
+ ]}}

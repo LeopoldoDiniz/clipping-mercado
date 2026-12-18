@@ -10718,6 +10718,55 @@
      "industria",
      "transversal"
     ]
+   },
+   {
+    "titulo": "BC corta PIB de 2027 a 0,7% no Relatório de Política Monetária e projeta 1,7% para 2026",
+    "palavra": "RPM",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa sobe 0,87%, a 165.026 pontos; dólar cai 1,72%, a R$ 5,678",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Congresso aprova Orçamento de 2027 com despesas de R$ 7,5 trilhões e meta de R$ 73,2 bi",
+    "palavra": "LOA",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Suzano prevê investir R$ 10 bilhões em 2027, abaixo dos R$ 11,3 bi de 2026",
+    "palavra": "Suzano",
+    "tema": "atividade",
+    "setores": [
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Soja cai 1,97% em Paranaguá, a R$ 163,17 a saca, e acumula baixa em dezembro",
+    "palavra": "soja",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Boi-China perde os R$ 400 por arroba em SP após 14 dias úteis, aponta Scot",
+    "palavra": "arroba",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "versao": 40,
+ "versao": 41,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -846,7 +846,10 @@
   "EUDR": "exterior",
   "reajustes": "inflacao",
   "salário-mínimo": "trabalho",
-  "Sondagem": "atividade"
+  "Sondagem": "atividade",
+  "RPM": "juros",
+  "LOA": "fiscal",
+  "Suzano": "atividade"
  },
  "leituras": [
   {
@@ -6066,7 +6069,13 @@
    "data": "2026-12-17",
    "semana": "2026-W51",
    "motivo": "palavras novas: Sondagem→atividade"
+  },
+  {
+   "versao": 41,
+   "data": "2026-12-18",
+   "semana": "2026-W51",
+   "motivo": "palavras novas: RPM→juros, LOA→fiscal, Suzano→atividade"
   }
  ],
- "atualizado_em": "2026-12-17T10:08:49.349858+00:00"
+ "atualizado_em": "2026-12-18T10:08:49.132242+00:00"
 }

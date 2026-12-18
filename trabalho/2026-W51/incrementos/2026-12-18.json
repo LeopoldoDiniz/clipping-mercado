@@ -1,0 +1,40 @@
+{
+  "clipping": [
+    {"setores": ["transversal"], "titulo": "BC corta PIB de 2027 a 0,7% no Relatório de Política Monetária e projeta 1,7% para 2026",
+     "texto": "RPM de 17/12: PIB 2026 revisado de 1,8% para 1,7% e 2027 de 1,4% para 0,7%, após queda de 0,4% no 3º tri; inflação no horizonte relevante (2º tri/2028) sobe a 3,6%.",
+     "palavra": "RPM", "tema": "juros",
+     "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-07/"},
+                {"nome": "NC News", "url": "https://ncnews.com.br/2026/12/17/banco-central-reduz-previsao-pib-brasil/"}]},
+    {"setores": ["transversal"], "titulo": "Ibovespa sobe 0,87%, a 165.026 pontos; dólar cai 1,72%, a R$ 5,678",
+     "texto": "Em 17/12, o Ibovespa subiu 0,87%, a 165.026 pontos, segundo ganho seguido, com bancos, Vale e Petrobras; dólar à vista recuou 1,72%, a R$ 5,6781, com apetite global por risco.",
+     "palavra": "Ibovespa",
+     "fontes": [{"nome": "Money Times", "url": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/"},
+                {"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-17-dezembro-2026/"}]},
+    {"setores": ["transversal"], "titulo": "Congresso aprova Orçamento de 2027 com despesas de R$ 7,5 trilhões e meta de R$ 73,2 bi",
+     "texto": "Aprovada em 17/12, a LOA 2027 prevê despesas de R$ 7,5 tri, meta primária de R$ 73,2 bi (0,5% do PIB), emendas de R$ 57,4 bi e salário mínimo de R$ 1.743; segue à sanção.",
+     "palavra": "LOA", "tema": "fiscal",
+     "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes"}]},
+    {"setores": ["industria", "agro"], "titulo": "Suzano prevê investir R$ 10 bilhões em 2027, abaixo dos R$ 11,3 bi de 2026",
+     "texto": "Em 17/12, a Suzano aprovou capex de R$ 10,0 bi para 2027, ante R$ 11,3 bi em 2026; terras e florestas caem de R$ 2,7 bi para R$ 1,6 bi.",
+     "palavra": "Suzano", "tema": "atividade",
+     "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/agro/suzano-reduz-capex-e-preve-investir-r-10-bi-em-2027/"},
+                {"nome": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/suzano-capex-2026-2027-arbex"}]},
+    {"setores": ["agro"], "titulo": "Soja cai 1,97% em Paranaguá, a R$ 163,17 a saca, e acumula baixa em dezembro",
+     "texto": "Indicador Cepea de 17/12: soja em Paranaguá a R$ 163,17 a saca (-1,97% no dia, -1,17% no mês); interior do PR a R$ 157,35; trigo no RS a R$ 1.440,25/t (-2,14% no mês).",
+     "palavra": "soja",
+     "fontes": [{"nome": "Agora São Paulo/Cepea", "url": "https://agorasp.com/precos-da-soja-caem-em-paranagua-e-acumulam-perdas-em-dezembro-trigo-recua-no-rio-grande-do-sul"}]},
+    {"setores": ["agro"], "titulo": "Boi-China perde os R$ 400 por arroba em SP após 14 dias úteis, aponta Scot",
+     "texto": "Em 17/12, o boi-China caiu R$ 3, a R$ 397/@ em São Paulo, após 14 dias úteis em R$ 400 (Scot Consultoria); indústrias programaram só quatro dias de abate nas duas últimas semanas do ano.",
+     "palavra": "arroba",
+     "fontes": [{"nome": "Lance Rural", "url": "https://www.lancerural.com.br/canal-do-criador/boi-china-queda-cotacao-sao-paulo"},
+                {"nome": "CompreRural", "url": "https://www.comprerural.com/boi-gordo-boi-china-perde-os-r-400-mas-retencao-de-femeas-e-exportacoes-limitam-queda-da-arroba/"}]}
+  ],
+  "leituras_temas": {
+    "juros": {"tipo": "risco", "status": "em_curso", "texto": "RPM de 17/12 corta PIB 2027 a 0,7% e eleva inflação 2027 a 5,1%; Selic segue em 13,75% sem sinal de alívio.", "fontes": ["Banco Central", "CNN Brasil"]},
+    "atividade": {"tipo": "risco", "status": "em_curso", "texto": "BC projeta PIB de 1,7% em 2026 e 0,7% em 2027 (RPM, 17/12); Suzano reduz capex 2027 a R$ 10 bi.", "fontes": ["Banco Central", "Suzano"]},
+    "cambio": {"tipo": "oportunidade", "status": "monitorar", "texto": "Em 17/12, dólar cai 1,72%, a R$ 5,678, e Ibovespa sobe 0,87%, a 165.026 pontos, com alívio global.", "fontes": ["Money Times"]},
+    "fiscal": {"tipo": "risco", "status": "monitorar", "texto": "LOA 2027 aprovada em 17/12: despesas de R$ 7,5 tri, meta primária de R$ 73,2 bi e emendas de R$ 57,4 bi.", "fontes": ["Agência Brasil"]},
+    "agro": {"tipo": "risco", "status": "em_curso", "texto": "Soja em Paranaguá cai a R$ 163,17 (-1,17% em dezembro) e boi-China perde os R$ 400/@ em 17/12.", "fontes": ["Cepea", "Scot Consultoria"]}
+  },
+  "novos_temas": []
+}
