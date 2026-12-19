@@ -2,7 +2,7 @@
   "periodo": "2026-W51",
   "label": "Semana 51 · Dezembro 2026",
   "status": "em_andamento",
-  "gerado_em": "2026-12-18T10:09:34.735043",
+  "gerado_em": "2026-12-19T10:08:59.587981",
   "editorial": {
     "texto": "Com o ajuste fiscal aprovado, a nova jornada de trabalho, o recesso do Congresso e a inflação passam a ditar as próximas semanas. A projeção anterior se confirmou em parte: a Selic, o juro básico, ficou em 13,75% e a PEC do ajuste foi promulgada antes do recesso, mas desidratada para cerca de R$ 70 bilhões, o que não acalmou o câmbio: o dólar fechou a semana em R$ 5,75, acima dos R$ 5,708 anteriores. A ata do Copom sai em 15 de dezembro; com o IPCA de 12 meses em 4,82%, acima do teto de 4,5%, e o Focus projetando 5,18% para 2026, o cenário mais provável é de juro alto até o início de 2027. Luiz Trabuco, que assume a Fazenda, deve preparar novo ajuste para março, e a tendência é de câmbio sensível a cada sinal fiscal. O STF julga em 14 e 15 de dezembro as ações contra a transição da escala 6x1; se as liminares forem mantidas, a jornada cai para 42 horas em 16 de dezembro, em plena temporada de Natal. A Cide Digital de 5% ainda depende do Senado, e a CBS da reforma tributária começa em 1º de janeiro.\n\nPor setor: na indústria, com a confiança em 42,2 pontos e 68,2% das empresas planejando reajustes, o cenário provável é de produção fraca e preços em alta; negocie insumos antes de janeiro. No comércio e nos serviços, a CNC projeta Natal com alta real de só 0,4% e os serviços caíram 0,3% em outubro; priorize giro de estoque e escalas adequadas à nova jornada. No agro, a CNA projeta queda de 2,6% no PIB do setor em 2026 e o embargo europeu ao frango segue; acompanhe o levantamento de safra do IBGE em 15 de dezembro. Na construção, o Sinapi subiu só 0,23% em novembro, mas os lançamentos estão em freio; priorize obras contratadas. No e-commerce, se o Senado aprovar a Cide Digital, a tendência é de comissões maiores nos marketplaces a partir de abril; revise margens por canal.\n\nNa semana, o Copom manteve a Selic, o Congresso promulgou o ajuste, o IPCA de novembro subiu 0,36% e o Ibovespa fechou a 165.174 pontos.",
     "gerado_em": "2026-12-14T10:13:25.739566",
@@ -327,6 +327,53 @@
           "url": "https://www.comprerural.com/boi-gordo-boi-china-perde-os-r-400-mas-retencao-de-femeas-e-exportacoes-limitam-queda-da-arroba/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa fica estável em 165.061 pontos; dólar cai 0,33%, a R$ 5,659, e recua 1,59% na semana",
+      "texto": "Em 18/12, o Ibovespa subiu 0,02%, a 165.061 pontos, com Petrobras acompanhando o Brent a US$ 90,02; dólar à vista caiu 0,33%, a R$ 5,6593, e acumulou baixa de 1,59% na semana.",
+      "fontes": [
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-cai-ibovespa-sobe-fechamento-18-dezembro-2026"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-18-12-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro, alta real de 6,84%",
+      "texto": "Receita Federal informou em 18/12 arrecadação de R$ 253,923 bi em novembro (+6,84% real), maior para o mês desde 1995; no ano, R$ 2,899 tri (+6,99%); IRPJ/CSLL somaram R$ 44,1 bi (+31,4%).",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "IFI projeta dívida bruta em 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%",
+      "texto": "RAF de 18/12: pacote fiscal melhora primário em R$ 21,7 bi em 2027, mas dívida bruta vai de 82,8% do PIB em 2026 a 109,7% em 2037; PIB 2027 cai a 0,9%.",
+      "fontes": [
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/18/ifi-pacote-fiscal-melhora-primario-em-rs-217-bi-em-2027-mas-divida-vai-a-1097-pib-em-2037.html"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -403,7 +450,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 18/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 19/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -423,9 +470,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,73",
+      "valor": "R$ 5,68",
       "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 17/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 18/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -621,20 +668,20 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🏦",
-          "txt": "RPM (17/12) corta PIB de 2027 a 0,7% e de 2026 a 1,7%; Selic segue em 13,75%."
+          "ico": "🏛️",
+          "txt": "IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%."
+        },
+        {
+          "ico": "💰",
+          "txt": "Arrecadação federal recorde de R$ 253,9 bi em novembro, alta real de 6,84%."
         },
         {
           "ico": "💵",
-          "txt": "Dólar cai 1,72% em 17/12, a R$ 5,678; Ibovespa sobe 0,87%, a 165.026 pontos."
+          "txt": "Dólar cai 0,33% em 18/12, a R$ 5,659, e recua 1,59% na semana; Ibovespa estável em 165.061."
         },
         {
-          "ico": "🏛️",
-          "txt": "Congresso aprova LOA 2027: despesas de R$ 7,5 tri e meta primária de R$ 73,2 bi."
-        },
-        {
-          "ico": "🏭",
-          "txt": "Suzano reduz investimento de 2027 a R$ 10 bi, ante R$ 11,3 bi em 2026."
+          "ico": "🏦",
+          "txt": "Selic segue em 13,75%; RPM (17/12) projeta PIB de 0,7% em 2027."
         },
         {
           "ico": "👷",
@@ -789,12 +836,12 @@
       "status": "materializado",
       "relevancia": 100.0,
       "severidade": 10.0,
-      "iminencia": 10.0,
+      "iminencia": 8.0,
       "ultima_observacao": "Soja em Paranaguá cai a R$ 163,17 (-1,17% em dezembro) e boi-China perde os R$ 400/@ em 17/12.",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W01",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 4
     },
     {
@@ -806,15 +853,36 @@
         "transversal"
       ],
       "status": "monitorar",
-      "relevancia": 84.5,
-      "severidade": 6.9,
+      "relevancia": 86.5,
+      "severidade": 7.3,
       "iminencia": 10.0,
-      "ultima_observacao": "Em 17/12, dólar cai 1,72%, a R$ 5,678, e Ibovespa sobe 0,87%, a 165.026 pontos, com alívio global.",
+      "ultima_observacao": "Dólar cai 0,33%, a R$ 5,659, em 18/12 e acumula -1,59% na semana; Ibovespa estável em 165.061 pontos.",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W01",
       "origem": "real",
       "direcao": "esquentando",
-      "noticias_semana": 4
+      "noticias_semana": 5
+    },
+    {
+      "id": "tema-fiscal",
+      "tipo": "risco",
+      "titulo": "Fiscal, eleição e instituições",
+      "dimensao": "P",
+      "setores": [
+        "transversal",
+        "industria",
+        "agro"
+      ],
+      "status": "em_curso",
+      "relevancia": 74.0,
+      "severidade": 8.8,
+      "iminencia": 6.0,
+      "ultima_observacao": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e PIB 2027 de 0,9%.",
+      "periodo_observacao": "2026-W51",
+      "data_identificacao": "2026-W14",
+      "origem": "real",
+      "direcao": "estável",
+      "noticias_semana": 3
     },
     {
       "id": "tema-atividade",
@@ -829,55 +897,15 @@
         "construcao"
       ],
       "status": "em_curso",
-      "relevancia": 59.5,
+      "relevancia": 54.5,
       "severidade": 6.9,
-      "iminencia": 5.0,
-      "ultima_observacao": "BC projeta PIB de 1,7% em 2026 e 0,7% em 2027 (RPM, 17/12); Suzano reduz capex 2027 a R$ 10 bi.",
+      "iminencia": 4.0,
+      "ultima_observacao": "IFI corta PIB 2026 a 1,7% e 2027 a 0,9% (18/12), em linha com BC (0,7% em 2027).",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W02",
       "origem": "real",
       "direcao": "estável",
       "noticias_semana": 2
-    },
-    {
-      "id": "tema-juros",
-      "tipo": "risco",
-      "titulo": "Juros e política monetária",
-      "dimensao": "E",
-      "setores": [
-        "transversal"
-      ],
-      "status": "em_curso",
-      "relevancia": 55.0,
-      "severidade": 3.5,
-      "iminencia": 7.5,
-      "ultima_observacao": "RPM de 17/12 corta PIB 2027 a 0,7% e eleva inflação 2027 a 5,1%; Selic segue em 13,75% sem sinal de alívio.",
-      "periodo_observacao": "2026-W51",
-      "data_identificacao": "2026-W01",
-      "origem": "real",
-      "direcao": "esquentando",
-      "noticias_semana": 3
-    },
-    {
-      "id": "tema-fiscal",
-      "tipo": "risco",
-      "titulo": "Fiscal, eleição e instituições",
-      "dimensao": "P",
-      "setores": [
-        "transversal",
-        "industria",
-        "agro"
-      ],
-      "status": "monitorar",
-      "relevancia": 53.0,
-      "severidade": 8.1,
-      "iminencia": 2.5,
-      "ultima_observacao": "LOA 2027 aprovada em 17/12: despesas de R$ 7,5 tri, meta primária de R$ 73,2 bi e emendas de R$ 57,4 bi.",
-      "periodo_observacao": "2026-W51",
-      "data_identificacao": "2026-W14",
-      "origem": "real",
-      "direcao": "esfriando",
-      "noticias_semana": 1
     },
     {
       "id": "tema-consumo",
@@ -892,12 +920,55 @@
         "construcao"
       ],
       "status": "materializado",
-      "relevancia": 51.9,
+      "relevancia": 48.8,
       "severidade": 5.8,
-      "iminencia": 2.5,
+      "iminencia": 2.0,
       "ultima_observacao": "Varejo cai 2,9% em novembro (Stone), maior queda desde dezembro de 2024; supermercados -6,2% no mês.",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W03",
+      "origem": "real",
+      "direcao": "esfriando",
+      "noticias_semana": 1
+    },
+    {
+      "id": "tema-juros",
+      "tipo": "risco",
+      "titulo": "Juros e política monetária",
+      "dimensao": "E",
+      "setores": [
+        "transversal"
+      ],
+      "status": "em_curso",
+      "relevancia": 47.5,
+      "severidade": 3.5,
+      "iminencia": 6.0,
+      "ultima_observacao": "RPM de 17/12 corta PIB 2027 a 0,7% e eleva inflação 2027 a 5,1%; Selic segue em 13,75% sem sinal de alívio.",
+      "periodo_observacao": "2026-W51",
+      "data_identificacao": "2026-W01",
+      "origem": "real",
+      "direcao": "esquentando",
+      "noticias_semana": 3
+    },
+    {
+      "id": "tema-trabalho",
+      "tipo": "risco",
+      "titulo": "Emprego e trabalho",
+      "dimensao": "S",
+      "setores": [
+        "servicos",
+        "transversal",
+        "comercio",
+        "industria",
+        "construcao",
+        "agro"
+      ],
+      "status": "materializado",
+      "relevancia": 38.8,
+      "severidade": 4.2,
+      "iminencia": 2.0,
+      "ultima_observacao": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.",
+      "periodo_observacao": "2026-W51",
+      "data_identificacao": "2026-W05",
       "origem": "real",
       "direcao": "esfriando",
       "noticias_semana": 1
@@ -914,39 +985,15 @@
         "servicos"
       ],
       "status": "em_curso",
-      "relevancia": 42.5,
+      "relevancia": 37.5,
       "severidade": 3.5,
-      "iminencia": 5.0,
+      "iminencia": 4.0,
       "ultima_observacao": "Gecex prorroga por 60 dias (16/12) imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18 com tensão EUA-Irã.",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W15",
       "origem": "real",
       "direcao": "esquentando",
       "noticias_semana": 2
-    },
-    {
-      "id": "tema-trabalho",
-      "tipo": "risco",
-      "titulo": "Emprego e trabalho",
-      "dimensao": "S",
-      "setores": [
-        "servicos",
-        "transversal",
-        "comercio",
-        "industria",
-        "construcao",
-        "agro"
-      ],
-      "status": "materializado",
-      "relevancia": 41.9,
-      "severidade": 4.2,
-      "iminencia": 2.5,
-      "ultima_observacao": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.",
-      "periodo_observacao": "2026-W51",
-      "data_identificacao": "2026-W05",
-      "origem": "real",
-      "direcao": "estável",
-      "noticias_semana": 1
     },
     {
       "id": "tema-inflacao",
@@ -961,9 +1008,9 @@
         "comercio"
       ],
       "status": "em_curso",
-      "relevancia": 28.0,
+      "relevancia": 25.5,
       "severidade": 3.1,
-      "iminencia": 2.5,
+      "iminencia": 2.0,
       "ultima_observacao": "Copom projeta IPCA de 5,5% em 2026 e 5,1% em 2027 (ata de 15/12); IGP-10 de dezembro 0,65%, 6,27% no ano.",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W01",

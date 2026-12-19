@@ -10767,6 +10767,30 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Ibovespa fica estável em 165.061 pontos; dólar cai 0,33%, a R$ 5,659, e recua 1,59% na semana",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro, alta real de 6,84%",
+    "palavra": "arrecadação",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "IFI projeta dívida bruta em 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%",
+    "palavra": "IFI",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
    }
   ]
  }

@@ -340,6 +340,57 @@
           "url": "https://www.comprerural.com/boi-gordo-boi-china-perde-os-r-400-mas-retencao-de-femeas-e-exportacoes-limitam-queda-da-arroba/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa fica estável em 165.061 pontos; dólar cai 0,33%, a R$ 5,659, e recua 1,59% na semana",
+      "texto": "Em 18/12, o Ibovespa subiu 0,02%, a 165.061 pontos, com Petrobras acompanhando o Brent a US$ 90,02; dólar à vista caiu 0,33%, a R$ 5,6593, e acumulou baixa de 1,59% na semana.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "O Repórter",
+          "url": "https://oreporter.com/economia/dolar-cai-ibovespa-sobe-fechamento-18-dezembro-2026"
+        },
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-18-12-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro, alta real de 6,84%",
+      "texto": "Receita Federal informou em 18/12 arrecadação de R$ 253,923 bi em novembro (+6,84% real), maior para o mês desde 1995; no ano, R$ 2,899 tri (+6,99%); IRPJ/CSLL somaram R$ 44,1 bi (+31,4%).",
+      "palavra": "arrecadação",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "IFI projeta dívida bruta em 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%",
+      "texto": "RAF de 18/12: pacote fiscal melhora primário em R$ 21,7 bi em 2027, mas dívida bruta vai de 82,8% do PIB em 2026 a 109,7% em 2037; PIB 2027 cai a 0,9%.",
+      "palavra": "IFI",
+      "tema": "fiscal",
+      "fontes": [
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/18/ifi-pacote-fiscal-melhora-primario-em-rs-217-bi-em-2027-mas-divida-vai-a-1097-pib-em-2037.html"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -416,7 +467,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 18/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 19/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -436,9 +487,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,73",
+      "valor": "R$ 5,68",
       "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 17/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 18/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -528,20 +579,20 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🏦",
-          "txt": "RPM (17/12) corta PIB de 2027 a 0,7% e de 2026 a 1,7%; Selic segue em 13,75%."
+          "ico": "🏛️",
+          "txt": "IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%."
+        },
+        {
+          "ico": "💰",
+          "txt": "Arrecadação federal recorde de R$ 253,9 bi em novembro, alta real de 6,84%."
         },
         {
           "ico": "💵",
-          "txt": "Dólar cai 1,72% em 17/12, a R$ 5,678; Ibovespa sobe 0,87%, a 165.026 pontos."
+          "txt": "Dólar cai 0,33% em 18/12, a R$ 5,659, e recua 1,59% na semana; Ibovespa estável em 165.061."
         },
         {
-          "ico": "🏛️",
-          "txt": "Congresso aprova LOA 2027: despesas de R$ 7,5 tri e meta primária de R$ 73,2 bi."
-        },
-        {
-          "ico": "🏭",
-          "txt": "Suzano reduz investimento de 2027 a R$ 10 bi, ante R$ 11,3 bi em 2026."
+          "ico": "🏦",
+          "txt": "Selic segue em 13,75%; RPM (17/12) projeta PIB de 0,7% em 2027."
         },
         {
           "ico": "👷",
@@ -698,7 +749,7 @@
     "cambio": {
       "tipo": "oportunidade",
       "status": "monitorar",
-      "texto": "Em 17/12, dólar cai 1,72%, a R$ 5,678, e Ibovespa sobe 0,87%, a 165.026 pontos, com alívio global.",
+      "texto": "Dólar cai 0,33%, a R$ 5,659, em 18/12 e acumula -1,59% na semana; Ibovespa estável em 165.061 pontos.",
       "fontes": [
         "CNN Brasil",
         "Agência Brasil",
@@ -706,7 +757,8 @@
         "ADVFN",
         "Floresta Notícias",
         "SpaceMoney",
-        "Money Times"
+        "Money Times",
+        "O Repórter"
       ]
     },
     "exterior": {
@@ -765,27 +817,30 @@
     "atividade": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "BC projeta PIB de 1,7% em 2026 e 0,7% em 2027 (RPM, 17/12); Suzano reduz capex 2027 a R$ 10 bi.",
+      "texto": "IFI corta PIB 2026 a 1,7% e 2027 a 0,9% (18/12), em linha com BC (0,7% em 2027).",
       "fontes": [
         "CNI",
         "Banco Central",
-        "Suzano"
+        "Suzano",
+        "IFI"
       ]
     },
     "fiscal": {
       "tipo": "risco",
-      "status": "monitorar",
-      "texto": "LOA 2027 aprovada em 17/12: despesas de R$ 7,5 tri, meta primária de R$ 73,2 bi e emendas de R$ 57,4 bi.",
+      "status": "em_curso",
+      "texto": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e PIB 2027 de 0,9%.",
       "fontes": [
-        "Agência Brasil"
+        "Agência Brasil",
+        "Receita Federal",
+        "IFI"
       ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 18/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 19/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,73|Dólar PTAX venda · BCB · 17/12/2026",
+    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 18/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

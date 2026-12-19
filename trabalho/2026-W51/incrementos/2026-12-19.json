@@ -1,0 +1,84 @@
+{
+ "clipping": [
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Ibovespa fica estável em 165.061 pontos; dólar cai 0,33%, a R$ 5,659, e recua 1,59% na semana",
+   "texto": "Em 18/12, o Ibovespa subiu 0,02%, a 165.061 pontos, com Petrobras acompanhando o Brent a US$ 90,02; dólar à vista caiu 0,33%, a R$ 5,6593, e acumulou baixa de 1,59% na semana.",
+   "palavra": "Ibovespa",
+   "fontes": [
+    {
+     "nome": "O Repórter",
+     "url": "https://oreporter.com/economia/dolar-cai-ibovespa-sobe-fechamento-18-dezembro-2026"
+    },
+    {
+     "nome": "SpaceMoney",
+     "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-18-12-2026"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro, alta real de 6,84%",
+   "texto": "Receita Federal informou em 18/12 arrecadação de R$ 253,923 bi em novembro (+6,84% real), maior para o mês desde 1995; no ano, R$ 2,899 tri (+6,99%); IRPJ/CSLL somaram R$ 44,1 bi (+31,4%).",
+   "palavra": "arrecadação",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "transversal"
+   ],
+   "titulo": "IFI projeta dívida bruta em 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%",
+   "texto": "RAF de 18/12: pacote fiscal melhora primário em R$ 21,7 bi em 2027, mas dívida bruta vai de 82,8% do PIB em 2026 a 109,7% em 2037; PIB 2027 cai a 0,9%.",
+   "palavra": "IFI",
+   "tema": "fiscal",
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/economia/2026/12/18/ifi-pacote-fiscal-melhora-primario-em-rs-217-bi-em-2027-mas-divida-vai-a-1097-pib-em-2037.html"
+    },
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/"
+    }
+   ]
+  }
+ ],
+ "leituras_temas": {
+  "fiscal": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e PIB 2027 de 0,9%.",
+   "fontes": [
+    "Receita Federal",
+    "IFI"
+   ]
+  },
+  "cambio": {
+   "tipo": "oportunidade",
+   "status": "monitorar",
+   "texto": "Dólar cai 0,33%, a R$ 5,659, em 18/12 e acumula -1,59% na semana; Ibovespa estável em 165.061 pontos.",
+   "fontes": [
+    "O Repórter"
+   ]
+  },
+  "atividade": {
+   "tipo": "risco",
+   "status": "em_curso",
+   "texto": "IFI corta PIB 2026 a 1,7% e 2027 a 0,9% (18/12), em linha com BC (0,7% em 2027).",
+   "fontes": [
+    "IFI",
+    "Banco Central"
+   ]
+  }
+ },
+ "novos_temas": []
+}
