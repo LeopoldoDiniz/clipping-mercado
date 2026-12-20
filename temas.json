@@ -1,5 +1,5 @@
 {
- "versao": 42,
+ "versao": 43,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -850,7 +850,8 @@
   "RPM": "juros",
   "LOA": "fiscal",
   "Suzano": "atividade",
-  "IFI": "fiscal"
+  "IFI": "fiscal",
+  "VBP": "agro"
  },
  "leituras": [
   {
@@ -6082,7 +6083,13 @@
    "data": "2026-12-19",
    "semana": "2026-W51",
    "motivo": "palavras novas: IFI→fiscal"
+  },
+  {
+   "versao": 43,
+   "data": "2026-12-20",
+   "semana": "2026-W51",
+   "motivo": "palavras novas: VBP→agro"
   }
  ],
- "atualizado_em": "2026-12-19T10:08:20.817217+00:00"
+ "atualizado_em": "2026-12-20T10:08:49.832491+00:00"
 }

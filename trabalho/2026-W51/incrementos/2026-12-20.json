@@ -1,0 +1,56 @@
+{
+ "clipping": [
+  {
+   "setores": [
+    "transversal",
+    "comercio",
+    "industria",
+    "servicos"
+   ],
+   "titulo": "Governo aceita adiar para 1º de março de 2027 início da CBS e do IBS; setor produtivo elogia",
+   "texto": "STF manteve por 7 a 3 o início em 1º/1/2027, mas a Fazenda aceitou adiar CBS e IBS em 60 dias; PIS, Cofins e IPI seguem até 28/2. CNI, CNC, CNA e CNT elogiaram.",
+   "palavra": "tributária",
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+    }
+   ]
+  },
+  {
+   "setores": [
+    "agro"
+   ],
+   "titulo": "Mapa eleva VBP de 2026 a R$ 1,49 trilhão, ainda 2,4% abaixo de 2025, e projeta alta de 3% em 2027",
+   "texto": "Lavouras somam R$ 959,4 bi (-3,4%) e pecuária R$ 533,6 bi (-0,6%), com bovinocultura +9,5%; cacau (-56%), laranja (-50,3%) e trigo (-36,6%) lideram as perdas.",
+   "palavra": "VBP",
+   "tema": "agro",
+   "fontes": [
+    {
+     "nome": "Piranot",
+     "url": "https://www.piranot.com.br/2026/12/19/noticias/economia/mapa-vbp-agro-2026-queda-2027-alta/"
+    }
+   ]
+  }
+ ],
+ "leituras_temas": {
+  "regulacao": {
+   "tipo": "oportunidade",
+   "status": "em_curso",
+   "texto": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12), após STF manter 1º/1 por 7 a 3; testes em janeiro e fevereiro, pendente de aval do STF.",
+   "fontes": [
+    "Agência Brasil"
+   ]
+  },
+  "agro": {
+   "tipo": "risco",
+   "status": "materializado",
+   "texto": "Mapa vê VBP 2026 em R$ 1,49 tri (-2,4%), com lavouras -3,4%; bovinocultura +9,5% e boi-China perde os R$ 400/@ em 17/12.",
+   "fontes": [
+    "Mapa",
+    "Scot Consultoria"
+   ]
+  }
+ },
+ "novos_temas": []
+}

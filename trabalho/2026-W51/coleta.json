@@ -391,6 +391,38 @@
           "url": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "industria",
+        "servicos"
+      ],
+      "titulo": "Governo aceita adiar para 1º de março de 2027 início da CBS e do IBS; setor produtivo elogia",
+      "texto": "STF manteve por 7 a 3 o início em 1º/1/2027, mas a Fazenda aceitou adiar CBS e IBS em 60 dias; PIS, Cofins e IPI seguem até 28/2. CNI, CNC, CNA e CNT elogiaram.",
+      "palavra": "tributária",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Mapa eleva VBP de 2026 a R$ 1,49 trilhão, ainda 2,4% abaixo de 2025, e projeta alta de 3% em 2027",
+      "texto": "Lavouras somam R$ 959,4 bi (-3,4%) e pecuária R$ 533,6 bi (-0,6%), com bovinocultura +9,5%; cacau (-56%), laranja (-50,3%) e trigo (-36,6%) lideram as perdas.",
+      "palavra": "VBP",
+      "tema": "agro",
+      "fontes": [
+        {
+          "nome": "Piranot",
+          "url": "https://www.piranot.com.br/2026/12/19/noticias/economia/mapa-vbp-agro-2026-queda-2027-alta/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -467,7 +499,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 19/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 20/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -579,24 +611,24 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🏛️",
-          "txt": "IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%."
-        },
-        {
-          "ico": "💰",
-          "txt": "Arrecadação federal recorde de R$ 253,9 bi em novembro, alta real de 6,84%."
-        },
-        {
-          "ico": "💵",
-          "txt": "Dólar cai 0,33% em 18/12, a R$ 5,659, e recua 1,59% na semana; Ibovespa estável em 165.061."
+          "ico": "🧾",
+          "txt": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12); depende de aval do STF."
         },
         {
           "ico": "🏦",
-          "txt": "Selic segue em 13,75%; RPM (17/12) projeta PIB de 0,7% em 2027."
+          "txt": "Selic segue em 13,75%; RPM corta PIB de 2027 a 0,7% e IFI, a 0,9%."
         },
         {
-          "ico": "👷",
-          "txt": "Jornada de 42 horas vigora desde 16/12; 40 horas em 15/12/2027."
+          "ico": "💵",
+          "txt": "Dólar cai 1,59% na semana, a R$ 5,659 em 18/12; Ibovespa estável em 165.061."
+        },
+        {
+          "ico": "🏛️",
+          "txt": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI vê dívida a 109,7% do PIB em 2037."
+        },
+        {
+          "ico": "🌾",
+          "txt": "Mapa estima VBP 2026 em R$ 1,49 tri (-2,4%) e alta de 3% em 2027."
         }
       ]
     },
@@ -668,24 +700,24 @@
         ]
       },
       "agro": {
-        "prov": "Soja recua e boi-China perde os R$ 400: hora de rever a comercialização de 2027?",
-        "quote": "Em 17/12, a soja em Paranaguá caiu 1,97%, a R$ 163,17 a saca (Cepea), e o boi-China recuou a R$ 397/@ em São Paulo (Scot).",
+        "prov": "Faturamento do campo cai 2,4% em 2026: o que muda no planejamento de 2027?",
+        "quote": "O Mapa estima o VBP de 2026 em R$ 1,49 trilhão, queda de 2,4% sobre 2025, e projeta alta de 3% em 2027.",
         "edi": [
-          "A soja acumula queda de 1,17% em dezembro em Paranaguá e o trigo no Rio Grande do Sul cai 2,14% no mês, a R$ 1.440,25 por tonelada. No boi, a referência de exportação deixou os R$ 400/@ após 14 dias úteis, e as indústrias programaram só quatro dias de abate nas duas últimas semanas do ano. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12.",
-          "O dólar caiu 1,72% em 17/12, a R$ 5,678, o que reduz a receita em reais do exportador. O Banco Central cortou a projeção de PIB de 2027 para 0,7% no RPM, e a Suzano reduziu o capex de terras e florestas de R$ 2,7 bilhões para R$ 1,6 bilhão em 2027."
+          "As lavouras devem faturar R$ 959,4 bilhões em 2026, recuo de 3,4%, com perdas fortes em cacau (-56%), laranja (-50,3%) e trigo (-36,6%). A pecuária soma R$ 533,6 bilhões (-0,6%), puxada para cima pela bovinocultura (+9,5%). A soja em Paranaguá caiu a R$ 163,17 a saca em 17/12, e o boi-China perdeu os R$ 400/@ em São Paulo.",
+          "A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12, e o dólar recuou 1,59% na semana, a R$ 5,659 em 18/12, o que reduz a receita em reais do exportador. A cobrança de CBS e IBS deve começar em 1º/3/2027, se o STF aceitar o adiamento de 60 dias proposto pela Fazenda."
         ],
         "acoes": [
           {
             "ico": "🌱",
-            "txt": "Produtor de soja: escalone vendas de 2027, com a saca em queda e dólar a R$ 5,68."
+            "txt": "Produtor de grãos: escalone vendas de 2027, com soja em queda e dólar a R$ 5,66."
           },
           {
             "ico": "🐂",
-            "txt": "Pecuarista: programe embarques para 19 a 22/12, antes da pausa de abates do fim de ano."
+            "txt": "Pecuarista: aproveite a bovinocultura em alta (+9,5% no VBP) para travar preços de 2027."
           },
           {
-            "ico": "🌾",
-            "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."
+            "ico": "🧾",
+            "txt": "Agroindústria: use janeiro e fevereiro para testar notas com CBS e IBS antes de 1º/3/2027."
           }
         ]
       },
@@ -772,11 +804,12 @@
     "agro": {
       "tipo": "risco",
       "status": "materializado",
-      "texto": "Soja em Paranaguá cai a R$ 163,17 (-1,17% em dezembro) e boi-China perde os R$ 400/@ em 17/12.",
+      "texto": "Mapa vê VBP 2026 em R$ 1,49 tri (-2,4%), com lavouras -3,4%; bovinocultura +9,5% e boi-China perde os R$ 400/@ em 17/12.",
       "fontes": [
         "Cepea",
         "Conab",
-        "Scot Consultoria"
+        "Scot Consultoria",
+        "Mapa"
       ],
       "materializado": true
     },
@@ -834,11 +867,19 @@
         "Receita Federal",
         "IFI"
       ]
+    },
+    "regulacao": {
+      "tipo": "oportunidade",
+      "status": "em_curso",
+      "texto": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12), após STF manter 1º/1 por 7 a 3; testes em janeiro e fevereiro, pendente de aval do STF.",
+      "fontes": [
+        "Agência Brasil"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 19/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 20/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
     "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 18/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",

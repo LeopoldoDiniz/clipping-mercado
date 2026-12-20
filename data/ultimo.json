@@ -2,7 +2,7 @@
   "periodo": "2026-W51",
   "label": "Semana 51 · Dezembro 2026",
   "status": "em_andamento",
-  "gerado_em": "2026-12-19T10:08:59.587981",
+  "gerado_em": "2026-12-20T10:09:40.185799",
   "editorial": {
     "texto": "Com o ajuste fiscal aprovado, a nova jornada de trabalho, o recesso do Congresso e a inflação passam a ditar as próximas semanas. A projeção anterior se confirmou em parte: a Selic, o juro básico, ficou em 13,75% e a PEC do ajuste foi promulgada antes do recesso, mas desidratada para cerca de R$ 70 bilhões, o que não acalmou o câmbio: o dólar fechou a semana em R$ 5,75, acima dos R$ 5,708 anteriores. A ata do Copom sai em 15 de dezembro; com o IPCA de 12 meses em 4,82%, acima do teto de 4,5%, e o Focus projetando 5,18% para 2026, o cenário mais provável é de juro alto até o início de 2027. Luiz Trabuco, que assume a Fazenda, deve preparar novo ajuste para março, e a tendência é de câmbio sensível a cada sinal fiscal. O STF julga em 14 e 15 de dezembro as ações contra a transição da escala 6x1; se as liminares forem mantidas, a jornada cai para 42 horas em 16 de dezembro, em plena temporada de Natal. A Cide Digital de 5% ainda depende do Senado, e a CBS da reforma tributária começa em 1º de janeiro.\n\nPor setor: na indústria, com a confiança em 42,2 pontos e 68,2% das empresas planejando reajustes, o cenário provável é de produção fraca e preços em alta; negocie insumos antes de janeiro. No comércio e nos serviços, a CNC projeta Natal com alta real de só 0,4% e os serviços caíram 0,3% em outubro; priorize giro de estoque e escalas adequadas à nova jornada. No agro, a CNA projeta queda de 2,6% no PIB do setor em 2026 e o embargo europeu ao frango segue; acompanhe o levantamento de safra do IBGE em 15 de dezembro. Na construção, o Sinapi subiu só 0,23% em novembro, mas os lançamentos estão em freio; priorize obras contratadas. No e-commerce, se o Senado aprovar a Cide Digital, a tendência é de comissões maiores nos marketplaces a partir de abril; revise margens por canal.\n\nNa semana, o Copom manteve a Selic, o Congresso promulgou o ajuste, o IPCA de novembro subiu 0,36% e o Ibovespa fechou a 165.174 pontos.",
     "gerado_em": "2026-12-14T10:13:25.739566",
@@ -374,6 +374,35 @@
           "url": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "industria",
+        "servicos"
+      ],
+      "titulo": "Governo aceita adiar para 1º de março de 2027 início da CBS e do IBS; setor produtivo elogia",
+      "texto": "STF manteve por 7 a 3 o início em 1º/1/2027, mas a Fazenda aceitou adiar CBS e IBS em 60 dias; PIS, Cofins e IPI seguem até 28/2. CNI, CNC, CNA e CNT elogiaram.",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Mapa eleva VBP de 2026 a R$ 1,49 trilhão, ainda 2,4% abaixo de 2025, e projeta alta de 3% em 2027",
+      "texto": "Lavouras somam R$ 959,4 bi (-3,4%) e pecuária R$ 533,6 bi (-0,6%), com bovinocultura +9,5%; cacau (-56%), laranja (-50,3%) e trigo (-36,6%) lideram as perdas.",
+      "fontes": [
+        {
+          "nome": "Piranot",
+          "url": "https://www.piranot.com.br/2026/12/19/noticias/economia/mapa-vbp-agro-2026-queda-2027-alta/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -450,7 +479,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 19/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 20/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -668,24 +697,24 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🏛️",
-          "txt": "IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e corta PIB de 2027 a 0,9%."
-        },
-        {
-          "ico": "💰",
-          "txt": "Arrecadação federal recorde de R$ 253,9 bi em novembro, alta real de 6,84%."
-        },
-        {
-          "ico": "💵",
-          "txt": "Dólar cai 0,33% em 18/12, a R$ 5,659, e recua 1,59% na semana; Ibovespa estável em 165.061."
+          "ico": "🧾",
+          "txt": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12); depende de aval do STF."
         },
         {
           "ico": "🏦",
-          "txt": "Selic segue em 13,75%; RPM (17/12) projeta PIB de 0,7% em 2027."
+          "txt": "Selic segue em 13,75%; RPM corta PIB de 2027 a 0,7% e IFI, a 0,9%."
         },
         {
-          "ico": "👷",
-          "txt": "Jornada de 42 horas vigora desde 16/12; 40 horas em 15/12/2027."
+          "ico": "💵",
+          "txt": "Dólar cai 1,59% na semana, a R$ 5,659 em 18/12; Ibovespa estável em 165.061."
+        },
+        {
+          "ico": "🏛️",
+          "txt": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI vê dívida a 109,7% do PIB em 2037."
+        },
+        {
+          "ico": "🌾",
+          "txt": "Mapa estima VBP 2026 em R$ 1,49 tri (-2,4%) e alta de 3% em 2027."
         }
       ]
     },
@@ -757,24 +786,24 @@
         ]
       },
       "agro": {
-        "prov": "Soja recua e boi-China perde os R$ 400: hora de rever a comercialização de 2027?",
-        "quote": "Em 17/12, a soja em Paranaguá caiu 1,97%, a R$ 163,17 a saca (Cepea), e o boi-China recuou a R$ 397/@ em São Paulo (Scot).",
+        "prov": "Faturamento do campo cai 2,4% em 2026: o que muda no planejamento de 2027?",
+        "quote": "O Mapa estima o VBP de 2026 em R$ 1,49 trilhão, queda de 2,4% sobre 2025, e projeta alta de 3% em 2027.",
         "edi": [
-          "A soja acumula queda de 1,17% em dezembro em Paranaguá e o trigo no Rio Grande do Sul cai 2,14% no mês, a R$ 1.440,25 por tonelada. No boi, a referência de exportação deixou os R$ 400/@ após 14 dias úteis, e as indústrias programaram só quatro dias de abate nas duas últimas semanas do ano. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12.",
-          "O dólar caiu 1,72% em 17/12, a R$ 5,678, o que reduz a receita em reais do exportador. O Banco Central cortou a projeção de PIB de 2027 para 0,7% no RPM, e a Suzano reduziu o capex de terras e florestas de R$ 2,7 bilhões para R$ 1,6 bilhão em 2027."
+          "As lavouras devem faturar R$ 959,4 bilhões em 2026, recuo de 3,4%, com perdas fortes em cacau (-56%), laranja (-50,3%) e trigo (-36,6%). A pecuária soma R$ 533,6 bilhões (-0,6%), puxada para cima pela bovinocultura (+9,5%). A soja em Paranaguá caiu a R$ 163,17 a saca em 17/12, e o boi-China perdeu os R$ 400/@ em São Paulo.",
+          "A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12, e o dólar recuou 1,59% na semana, a R$ 5,659 em 18/12, o que reduz a receita em reais do exportador. A cobrança de CBS e IBS deve começar em 1º/3/2027, se o STF aceitar o adiamento de 60 dias proposto pela Fazenda."
         ],
         "acoes": [
           {
             "ico": "🌱",
-            "txt": "Produtor de soja: escalone vendas de 2027, com a saca em queda e dólar a R$ 5,68."
+            "txt": "Produtor de grãos: escalone vendas de 2027, com soja em queda e dólar a R$ 5,66."
           },
           {
             "ico": "🐂",
-            "txt": "Pecuarista: programe embarques para 19 a 22/12, antes da pausa de abates do fim de ano."
+            "txt": "Pecuarista: aproveite a bovinocultura em alta (+9,5% no VBP) para travar preços de 2027."
           },
           {
-            "ico": "🌾",
-            "txt": "Moinhos e cooperativas: garanta trigo importado, com safra nacional 36,7% menor."
+            "ico": "🧾",
+            "txt": "Agroindústria: use janeiro e fevereiro para testar notas com CBS e IBS antes de 1º/3/2027."
           }
         ]
       },
@@ -836,13 +865,13 @@
       "status": "materializado",
       "relevancia": 100.0,
       "severidade": 10.0,
-      "iminencia": 8.0,
-      "ultima_observacao": "Soja em Paranaguá cai a R$ 163,17 (-1,17% em dezembro) e boi-China perde os R$ 400/@ em 17/12.",
+      "iminencia": 10.0,
+      "ultima_observacao": "Mapa vê VBP 2026 em R$ 1,49 tri (-2,4%), com lavouras -3,4%; bovinocultura +9,5% e boi-China perde os R$ 400/@ em 17/12.",
       "periodo_observacao": "2026-W51",
       "data_identificacao": "2026-W01",
       "origem": "real",
-      "direcao": "estável",
-      "noticias_semana": 4
+      "direcao": "esquentando",
+      "noticias_semana": 5
     },
     {
       "id": "tema-cambio",
@@ -853,8 +882,8 @@
         "transversal"
       ],
       "status": "monitorar",
-      "relevancia": 86.5,
-      "severidade": 7.3,
+      "relevancia": 85.0,
+      "severidade": 7.0,
       "iminencia": 10.0,
       "ultima_observacao": "Dólar cai 0,33%, a R$ 5,659, em 18/12 e acumula -1,59% na semana; Ibovespa estável em 165.061 pontos.",
       "periodo_observacao": "2026-W51",
@@ -874,8 +903,8 @@
         "agro"
       ],
       "status": "em_curso",
-      "relevancia": 74.0,
-      "severidade": 8.8,
+      "relevancia": 72.5,
+      "severidade": 8.5,
       "iminencia": 6.0,
       "ultima_observacao": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e PIB 2027 de 0,9%.",
       "periodo_observacao": "2026-W51",
@@ -897,8 +926,8 @@
         "construcao"
       ],
       "status": "em_curso",
-      "relevancia": 54.5,
-      "severidade": 6.9,
+      "relevancia": 53.5,
+      "severidade": 6.7,
       "iminencia": 4.0,
       "ultima_observacao": "IFI corta PIB 2026 a 1,7% e 2027 a 0,9% (18/12), em linha com BC (0,7% em 2027).",
       "periodo_observacao": "2026-W51",
@@ -920,8 +949,8 @@
         "construcao"
       ],
       "status": "materializado",
-      "relevancia": 48.8,
-      "severidade": 5.8,
+      "relevancia": 47.5,
+      "severidade": 5.6,
       "iminencia": 2.0,
       "ultima_observacao": "Varejo cai 2,9% em novembro (Stone), maior queda desde dezembro de 2024; supermercados -6,2% no mês.",
       "periodo_observacao": "2026-W51",
@@ -939,8 +968,8 @@
         "transversal"
       ],
       "status": "em_curso",
-      "relevancia": 47.5,
-      "severidade": 3.5,
+      "relevancia": 46.5,
+      "severidade": 3.3,
       "iminencia": 6.0,
       "ultima_observacao": "RPM de 17/12 corta PIB 2027 a 0,7% e eleva inflação 2027 a 5,1%; Selic segue em 13,75% sem sinal de alívio.",
       "periodo_observacao": "2026-W51",
@@ -963,8 +992,8 @@
         "agro"
       ],
       "status": "materializado",
-      "relevancia": 38.8,
-      "severidade": 4.2,
+      "relevancia": 38.1,
+      "severidade": 4.1,
       "iminencia": 2.0,
       "ultima_observacao": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.",
       "periodo_observacao": "2026-W51",
@@ -985,8 +1014,8 @@
         "servicos"
       ],
       "status": "em_curso",
-      "relevancia": 37.5,
-      "severidade": 3.5,
+      "relevancia": 36.5,
+      "severidade": 3.3,
       "iminencia": 4.0,
       "ultima_observacao": "Gecex prorroga por 60 dias (16/12) imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18 com tensão EUA-Irã.",
       "periodo_observacao": "2026-W51",
@@ -1008,8 +1037,8 @@
         "comercio"
       ],
       "status": "em_curso",
-      "relevancia": 25.5,
-      "severidade": 3.1,
+      "relevancia": 25.0,
+      "severidade": 3.0,
       "iminencia": 2.0,
       "ultima_observacao": "Copom projeta IPCA de 5,5% em 2026 e 5,1% em 2027 (ata de 15/12); IGP-10 de dezembro 0,65%, 6,27% no ano.",
       "periodo_observacao": "2026-W51",

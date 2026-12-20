@@ -110,5 +110,19 @@
         "indicador Câmbio (US$) atualizado: R$ 5,68"
       ]
     }
+  },
+  {
+    "data": "2026-12-20",
+    "em": "2026-12-20T10:09:03.447543+00:00",
+    "noticias_novas": 2,
+    "total_semana": 25,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a."
+      ],
+      "agro": [
+        "tema materializou: agro"
+      ]
+    }
   }
 ]
