@@ -10810,6 +10810,59 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Governo edita MP 1.408 para proteger depósitos no BRB, com linha de R$ 3 bilhões da Caixa",
+    "palavra": "BRB",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Reclame Aqui: 76,7% dos consumidores ainda não fecharam as compras de Natal",
+    "palavra": "Natal",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Feijão sobe 3,77% em Minas, a R$ 353,63 a saca, e acumula alta de 58,9% em 2026",
+    "palavra": "feijão",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Câmara pauta marco legal da IA para 21/12, com remuneração de autores e multa de até 2% do faturamento",
+    "palavra": "IA",
+    "tema": "digital",
+    "setores": [
+     "transversal",
+     "servicos"
+    ]
+   }
+  ],
+  "2026-W52": [
+   {
+    "titulo": "Novo ataque em Ormuz atinge petroleiro e graneleiro; Petrobras está há 239 dias sem reajustar o diesel",
+    "palavra": "Ormuz",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Minério de ferro cai 1,68% em Dalian e vai ao menor nível em mais de quatro anos",
+    "palavra": "minério",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
    }
   ]
  }

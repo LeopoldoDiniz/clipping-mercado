@@ -1,0 +1,405 @@
+{
+  "clipping": [
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Novo ataque em Ormuz atinge petroleiro e graneleiro; Petrobras está há 239 dias sem reajustar o diesel",
+      "texto": "Navios foram atingidos por projéteis em 20/12, sem vítimas, segundo a UKMTO; gasolina da Petrobras está 9% a 10% acima da paridade de importação, segundo a Abicom.",
+      "palavra": "Ormuz",
+      "tema": "combustiveis",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/21/ataque-ormuz-leva-brent-us-90-50-pressiona-gasolina-brasil"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "Minério de ferro cai 1,68% em Dalian e vai ao menor nível em mais de quatro anos",
+      "texto": "Queda de 21/12 reflete estoques altos na China; Ibovespa acumula -7,45% em dezembro e ganho de só 2,44% em 2026.",
+      "palavra": "minério",
+      "tema": "atividade",
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
+        }
+      ]
+    }
+  ],
+  "pestel": [
+    {
+      "dim": "P",
+      "nome": "Político",
+      "tema": "Primeiras semanas do novo mandato",
+      "texto": "Mercado aguarda sinais fiscais do governo reeleito; dólar sobe a R$ 5,51.",
+      "score": 7.2,
+      "setores": [
+        "transversal",
+        "servicos"
+      ]
+    },
+    {
+      "dim": "E",
+      "nome": "Econômico",
+      "tema": "Juros param de cair",
+      "texto": "Copom mantém 13,75% e projeta IPCA de 5,6%; indústria cai 0,8% em setembro.",
+      "score": 7.8,
+      "setores": [
+        "transversal",
+        "industria",
+        "construcao"
+      ]
+    },
+    {
+      "dim": "S",
+      "nome": "Social",
+      "tema": "Emprego perde fôlego",
+      "texto": "Caged cria 121,3 mil vagas, pior setembro desde 2020.",
+      "score": 6.6,
+      "setores": [
+        "servicos",
+        "comercio"
+      ]
+    },
+    {
+      "dim": "T",
+      "nome": "Tecnológico",
+      "tema": "Black Friday no 11.11",
+      "texto": "Plataformas antecipam campanhas com R$ 125 milhões em cupons.",
+      "score": 6.2,
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ]
+    },
+    {
+      "dim": "A",
+      "nome": "Ambiental",
+      "tema": "Chuvas no plantio",
+      "texto": "Chuva acelera a soja no Centro-Oeste, mas prejudica trigo e arroz no Sul.",
+      "score": 5.8,
+      "setores": [
+        "agro"
+      ]
+    },
+    {
+      "dim": "L",
+      "nome": "Legal",
+      "tema": "Fim da escala 6x1",
+      "texto": "Construção pede cinco anos de transição e estima 300 mil contratações necessárias.",
+      "score": 6.5,
+      "setores": [
+        "construcao",
+        "servicos",
+        "comercio"
+      ]
+    }
+  ],
+  "kpis": [
+    {
+      "label": "SELIC",
+      "valor": "13,75% a.a.",
+      "cor": "neutral",
+      "sub": "Taxa básica de juros · BCB/SGS · 21/12/2026",
+      "fonte": "BCB/SGS"
+    },
+    {
+      "label": "IPCA",
+      "valor": "0,36%",
+      "cor": "down",
+      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,20%",
+      "fonte": "IBGE",
+      "acum_ano": 4.47,
+      "ipca_12m": 4.82,
+      "meta_inflacao": 3.0,
+      "meta_desde": "2026-01-01",
+      "meta_fonte": "BCB/SGS 13521",
+      "projecao": 5.2,
+      "projecao_em": "2026-12-11",
+      "projecao_fonte": "Focus/BCB"
+    },
+    {
+      "label": "Câmbio (US$)",
+      "valor": "R$ 5,68",
+      "cor": "down",
+      "sub": "Dólar PTAX venda · BCB · 18/12/2026",
+      "fonte": "BCB/PTAX"
+    },
+    {
+      "label": "Desemprego",
+      "valor": "5,1%",
+      "cor": "up",
+      "sub": "PNAD Contínua · IBGE · ago-set-out 2026",
+      "fonte": "IBGE"
+    },
+    {
+      "label": "Varejo (PMC)",
+      "valor": "0,1%",
+      "cor": "neutral",
+      "sub": "Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 1.7
+    },
+    {
+      "label": "PIM (Indústria)",
+      "valor": "-0,2%",
+      "cor": "up",
+      "sub": "Produção física m/m · acum. ano 0,1% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 0.1
+    },
+    {
+      "label": "IPP",
+      "valor": "0,98%",
+      "cor": "up",
+      "sub": "Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 6.06
+    }
+  ],
+  "indicador_ecommerce": null,
+  "porter": {
+    "industria": {
+      "rivalidade": 7,
+      "entrantes": 4,
+      "fornecedores": 8,
+      "compradores": 6,
+      "substitutos": 6,
+      "nota": "Importados de baixo valor sem imposto federal elevam a ameaça de substitutos para a indústria leve."
+    },
+    "comercio": {
+      "rivalidade": 8,
+      "entrantes": 7,
+      "fornecedores": 5,
+      "compradores": 8,
+      "substitutos": 7,
+      "nota": "Alta rivalidade e poder dos compradores, com entrada facilitada por novos formatos."
+    },
+    "servicos": {
+      "rivalidade": 7,
+      "entrantes": 6,
+      "fornecedores": 5,
+      "compradores": 6,
+      "substitutos": 6,
+      "nota": "Fragmentado, com rivalidade crescente e diferenciação por especialização."
+    },
+    "agro": {
+      "rivalidade": 6,
+      "entrantes": 3,
+      "fornecedores": 7,
+      "compradores": 7,
+      "substitutos": 3,
+      "nota": "Setor com altas barreiras de entrada e forte influência de fornecedores e compradores globais."
+    },
+    "construcao": {
+      "rivalidade": 6,
+      "entrantes": 5,
+      "fornecedores": 7,
+      "compradores": 6,
+      "substitutos": 3,
+      "nota": "Setor cíclico, com custos de insumos relevantes e menor ameaça de substitutos."
+    },
+    "ecommerce": {
+      "rivalidade": 9,
+      "entrantes": 8,
+      "fornecedores": 6,
+      "compradores": 9,
+      "substitutos": 7,
+      "nota": "Altíssima rivalidade e poder dos compradores, com constante entrada de novos players e modelos."
+    }
+  },
+  "analise": {
+    "panorama": {
+      "acoes": [
+        {
+          "ico": "🛍️",
+          "txt": "76,7% ainda não fecharam o Natal (Reclame Aqui, 20/12); varejo caiu 2,9% em novembro (Stone)."
+        },
+        {
+          "ico": "🧾",
+          "txt": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12); depende de aval do STF."
+        },
+        {
+          "ico": "🏦",
+          "txt": "MP 1.408 (20/12) protege R$ 24 bi em depósitos do BRB, com linha de R$ 3 bi da Caixa."
+        },
+        {
+          "ico": "💵",
+          "txt": "Selic em 13,75%; dólar cai 1,59% na semana, a R$ 5,659 em 18/12."
+        },
+        {
+          "ico": "🤖",
+          "txt": "Câmara pauta marco legal da IA para 21/12; texto volta ao Senado."
+        }
+      ]
+    },
+    "setores": {
+      "industria": {
+        "prov": "STF manteve a jornada de 42 horas e o Copom não corta juros em janeiro: seu custo de 2027 já está refeito?",
+        "quote": "O STF rejeitou por 8 a 2, em 15/12, os pedidos da CNI e do comércio para adiar o fim da 6x1; a jornada caiu para 42 horas em 16/12.",
+        "edi": [
+          "A indústria entra na nova jornada em campo pessimista: ICEI de 42,2 pontos em dezembro (CNI, 11/12), 24 meses abaixo de 50. O STF manteve a transição por 8 a 2 e a jornada vai a 40 horas em 15/12/2027; a ata do Copom (15/12) indica Selic de 13,75% por mais tempo e IPCA de 5,1% em 2027.",
+          "Do lado dos insumos, o IPA-10 desacelerou para 0,71% em dezembro (FGV), mas o dólar segue em R$ 5,77. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas, o que afeta a demanda de máquinas e alimentos processados."
+        ],
+        "acoes": [
+          {
+            "ico": "👷",
+            "txt": "Aplique as escalas de 42 horas desde 16/12 e planeje a etapa de 40 horas em dezembro de 2027."
+          },
+          {
+            "ico": "💰",
+            "txt": "Refaça o orçamento de 2027 sem corte de Selic no início do ano."
+          },
+          {
+            "ico": "🚜",
+            "txt": "Fornecedores do agro: ajuste metas à safra de 365,3 milhões de t, com trigo -36,7%."
+          }
+        ]
+      },
+      "comercio": {
+        "prov": "Três em cada quatro clientes ainda não fecharam o Natal: sua loja está pronta para a última semana?",
+        "quote": "Em 20/12, 76,7% dos consumidores que vão presentear ainda não tinham fechado a lista e 33,1% pretendem comprar entre 21 e 23/12 (Reclame Aqui).",
+        "edi": [
+          "O varejo chega à reta final do Natal depois de cair 2,9% em novembro no Índice do Varejo Stone, com os oito segmentos em queda. A pesquisa do Reclame Aqui divulgada em 20/12 mostra a compra concentrada nos últimos dias: 40,9% nem começaram a pesquisar, e roupas e calçados (56,9%) lideram os presentes, seguidos de beleza (25,9%) e brinquedos (24,1%).",
+          "A Selic segue em 13,75% e a jornada máxima caiu para 42 horas em 16/12, o que pressiona as escalas justamente nos dias de pico. A Fazenda aceitou adiar CBS e IBS para 1º/3/2027, mas a mudança ainda depende do STF."
+        ],
+        "acoes": [
+          {
+            "ico": "👗",
+            "txt": "Reforce estoque e equipe de vestuário e calçados para 21 a 23/12, quando 33,1% vão às compras."
+          },
+          {
+            "ico": "👥",
+            "txt": "Monte as escalas de pico já dentro da jornada de 42 horas."
+          },
+          {
+            "ico": "🧾",
+            "txt": "Mantenha a emissão de notas pronta para 1º/1 até o STF decidir o adiamento da CBS."
+          }
+        ]
+      },
+      "servicos": {
+        "prov": "Natal de última hora e folha mais cara: seus serviços estão escalados para a semana?",
+        "quote": "A jornada máxima caiu de 44 para 42 horas semanais em 16/12, após o STF rejeitar o adiamento por 8 a 2.",
+        "edi": [
+          "Os serviços entram no fim de ano com volume 1,3% menor em 12 meses (PMS de outubro) e renda das famílias apertada: o varejo caiu 2,9% em novembro (Stone) e 76,7% dos consumidores ainda não fecharam as compras de Natal (Reclame Aqui, 20/12). A procura deve se concentrar entre 21 e 23/12.",
+          "A Câmara pautou para 21/12 o marco legal da IA, com remuneração de autores por IA generativa e multas de até 2% do faturamento global. A Selic segue em 13,75%, e o recesso do Congresso começa em 23/12."
+        ],
+        "acoes": [
+          {
+            "ico": "👥",
+            "txt": "Ajuste turnos de 21 a 23/12 à jornada de 42 horas."
+          },
+          {
+            "ico": "🤖",
+            "txt": "Mapeie o uso de IA generativa com conteúdo de terceiros antes da regra de remuneração."
+          },
+          {
+            "ico": "📉",
+            "txt": "Planeje o 1º trimestre com demanda estável ou menor."
+          }
+        ]
+      },
+      "agro": {
+        "prov": "Faturamento do campo cai 2,4% em 2026: o que muda no planejamento de 2027?",
+        "quote": "O Mapa estima o VBP de 2026 em R$ 1,49 trilhão, queda de 2,4% sobre 2025, e projeta alta de 3% em 2027.",
+        "edi": [
+          "As lavouras devem faturar R$ 959,4 bilhões em 2026, recuo de 3,4%, com perdas fortes em cacau (-56%), laranja (-50,3%) e trigo (-36,6%). A pecuária soma R$ 533,6 bilhões (-0,6%), puxada para cima pela bovinocultura (+9,5%). A soja em Paranaguá caiu a R$ 163,17 a saca em 17/12, e o boi-China perdeu os R$ 400/@ em São Paulo.",
+          "A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12, e o dólar recuou 1,59% na semana, a R$ 5,659 em 18/12, o que reduz a receita em reais do exportador. A cobrança de CBS e IBS deve começar em 1º/3/2027, se o STF aceitar o adiamento de 60 dias proposto pela Fazenda."
+        ],
+        "acoes": [
+          {
+            "ico": "🌱",
+            "txt": "Produtor de grãos: escalone vendas de 2027, com soja em queda e dólar a R$ 5,66."
+          },
+          {
+            "ico": "🐂",
+            "txt": "Pecuarista: aproveite a bovinocultura em alta (+9,5% no VBP) para travar preços de 2027."
+          },
+          {
+            "ico": "🧾",
+            "txt": "Agroindústria: use janeiro e fevereiro para testar notas com CBS e IBS antes de 1º/3/2027."
+          }
+        ]
+      },
+      "construcao": {
+        "prov": "Consumo em queda e juros parados: seu cronograma de lançamentos de 2027 é conservador o bastante?",
+        "quote": "O INCC-10 subiu 0,24% em dezembro, abaixo dos 0,33% de novembro (FGV, 15/12).",
+        "edi": [
+          "O custo da obra desacelera, mas a demanda das famílias enfraqueceu: o varejo caiu 2,9% em novembro (Stone), com material de construção em -0,8%. A Selic segue em 13,75% sem corte à vista, e o BC cortou o PIB de 2027 para 0,7% no RPM de 17/12.",
+          "A jornada de 42 horas vale desde 16/12 e encarece a mão de obra nos canteiros. A Fazenda aceitou adiar CBS e IBS para 1º/3/2027, mas a mudança ainda depende do STF."
+        ],
+        "acoes": [
+          {
+            "ico": "🏗️",
+            "txt": "Priorize lançamentos no MCMV, menos sensível à Selic de 13,75%."
+          },
+          {
+            "ico": "📑",
+            "txt": "Aproveite o INCC em desaceleração para fechar contratos de insumos de 2027."
+          },
+          {
+            "ico": "👷",
+            "txt": "Recalcule cronogramas de obra com a jornada de 42 horas."
+          }
+        ]
+      },
+      "ecommerce": {
+        "prov": "O online lidera os canais de Natal: seu frete e seu estoque aguentam a última semana?",
+        "quote": "Sites, apps e marketplaces são o canal preferido de 64,4% de quem vai presentear no Natal, segundo pesquisa do Reclame Aqui divulgada em 20/12.",
+        "edi": [
+          "A pesquisa do Reclame Aqui mostra o online à frente das lojas físicas (25,6%) e das vendas por redes sociais (26,7%), mas com a decisão adiada: 76,7% ainda não fecharam as compras e 33,1% devem comprar entre 21 e 23/12, perto do limite de entrega antes do Natal. A Abiacom projeta R$ 33,34 bilhões no e-commerce entre a Black Friday e o Natal, com tíquete médio menor.",
+          "O varejo total caiu 2,9% em novembro (Stone). A Câmara pautou para 21/12 o marco legal da IA, que obriga a IA generativa a remunerar autores; o texto volta ao Senado se for aprovado."
+        ],
+        "acoes": [
+          {
+            "ico": "🚚",
+            "txt": "Divulgue com clareza o último dia de compra com entrega antes do Natal."
+          },
+          {
+            "ico": "🎁",
+            "txt": "Destaque retirada em loja e vale-presente digital para quem comprar depois de 23/12."
+          },
+          {
+            "ico": "📦",
+            "txt": "Priorize estoque em roupas, calçados e beleza, as categorias mais citadas."
+          }
+        ]
+      }
+    }
+  },
+  "leituras_temas": {
+    "combustiveis": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Petroleiro e graneleiro atingidos em Ormuz em 20/12; Petrobras há 239 dias sem reajustar diesel e gasolina 9% a 10% acima da paridade (Abicom).",
+      "fontes": [
+        "TV Sim Brasil"
+      ]
+    },
+    "atividade": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Minério de ferro cai 1,68% em Dalian em 21/12, ao menor nível em mais de quatro anos, com estoques altos na China.",
+      "fontes": [
+        "Exame"
+      ]
+    }
+  },
+  "novos_temas": [],
+  "_kpis_vistos": {
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 21/12/2026",
+    "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
+    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 18/12/2026",
+    "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
+    "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
+    "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",
+    "ipp": "0,98%|Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26"
+  }
+}

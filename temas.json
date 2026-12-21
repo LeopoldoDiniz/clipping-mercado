@@ -1,5 +1,5 @@
 {
- "versao": 43,
+ "versao": 45,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -21,7 +21,7 @@
   "juros"
  ],
  "regra_incremento": "Claude cria tema novo sem pedir ok (decisão do usuário em 10/11/2026) quando um assunto sem tema se repete; registra versão e motivo em historico.",
- "ultimo_ciclo": "2026-W50",
+ "ultimo_ciclo": "2026-W51",
  "temas": [
   {
    "id": "juros",
@@ -851,7 +851,10 @@
   "LOA": "fiscal",
   "Suzano": "atividade",
   "IFI": "fiscal",
-  "VBP": "agro"
+  "VBP": "agro",
+  "BRB": "cambio",
+  "Ormuz": "combustiveis",
+  "minério": "atividade"
  },
  "leituras": [
   {
@@ -5833,6 +5836,158 @@
     "Exame",
     "CNN Brasil"
    ]
+  },
+  {
+   "tema": "agro",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "Mapa vê VBP 2026 em R$ 1,49 tri (-2,4%), com lavouras -3,4%; bovinocultura +9,5% e boi-China perde os R$ 400/@ em 17/12.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Cepea",
+    "Conab",
+    "Scot Consultoria",
+    "Mapa"
+   ]
+  },
+  {
+   "tema": "atividade",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "IFI corta PIB 2026 a 1,7% e 2027 a 0,9% (18/12), em linha com BC (0,7% em 2027).",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "CNI",
+    "Banco Central",
+    "Suzano",
+    "IFI"
+   ]
+  },
+  {
+   "tema": "cambio",
+   "periodo": "2026-W51",
+   "tipo": "oportunidade",
+   "texto": "Dólar fecha a semana a R$ 5,659 (-1,59%); MP 1.408 (20/12) isola R$ 24 bi de depósitos do BRB e dá linha de R$ 3 bi da Caixa.",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "CNN Brasil",
+    "Agência Brasil",
+    "NC News",
+    "ADVFN",
+    "Floresta Notícias",
+    "SpaceMoney",
+    "Money Times",
+    "O Repórter"
+   ]
+  },
+  {
+   "tema": "combustiveis",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "Gecex prorroga por 60 dias (16/12) imposto de 12% sobre exportação de petróleo; Brent a US$ 86,18 com tensão EUA-Irã.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "eixos",
+    "Gecex-Camex"
+   ]
+  },
+  {
+   "tema": "consumo",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "Varejo cai 2,9% em novembro (Stone); em 20/12, 76,7% ainda não fecharam compras de Natal e 33,1% deixam para 21 a 23/12 (Reclame Aqui).",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "Stone",
+    "Agência Brasil"
+   ]
+  },
+  {
+   "tema": "digital",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "Marco legal da IA pautado na Câmara para 21/12: remuneração de autores por IA generativa e multas de até 2% do faturamento global; texto volta ao Senado.",
+   "status": "monitorar",
+   "materializado": false,
+   "fontes": [
+    "O Tempo"
+   ]
+  },
+  {
+   "tema": "exterior",
+   "periodo": "2026-W51",
+   "tipo": "oportunidade",
+   "texto": "Superávit de US$ 1,459 bi na 2ª semana de dezembro; exportações do mês +26,9% e saldo anual de US$ 81,1 bi.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "MDIC"
+   ]
+  },
+  {
+   "tema": "fiscal",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e PIB 2027 de 0,9%.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Agência Brasil",
+    "Receita Federal",
+    "IFI"
+   ]
+  },
+  {
+   "tema": "inflacao",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "Copom projeta IPCA de 5,5% em 2026 e 5,1% em 2027 (ata de 15/12); IGP-10 de dezembro 0,65%, 6,27% no ano.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Focus/BCB",
+    "Banco Central",
+    "FGV"
+   ]
+  },
+  {
+   "tema": "juros",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "RPM de 17/12 corta PIB 2027 a 0,7% e eleva inflação 2027 a 5,1%; Selic segue em 13,75% sem sinal de alívio.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Banco Central",
+    "CNN Brasil"
+   ]
+  },
+  {
+   "tema": "regulacao",
+   "periodo": "2026-W51",
+   "tipo": "oportunidade",
+   "texto": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12), após STF manter 1º/1 por 7 a 3; testes em janeiro e fevereiro, pendente de aval do STF.",
+   "status": "em_curso",
+   "materializado": false,
+   "fontes": [
+    "Agência Brasil"
+   ]
+  },
+  {
+   "tema": "trabalho",
+   "periodo": "2026-W51",
+   "tipo": "risco",
+   "texto": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.",
+   "status": "materializado",
+   "materializado": true,
+   "fontes": [
+    "STF"
+   ]
   }
  ],
  "historico": [
@@ -6089,7 +6244,19 @@
    "data": "2026-12-20",
    "semana": "2026-W51",
    "motivo": "palavras novas: VBP→agro"
+  },
+  {
+   "versao": 44,
+   "data": "2026-12-21",
+   "semana": "2026-W51",
+   "motivo": "palavras novas: BRB→cambio"
+  },
+  {
+   "versao": 45,
+   "data": "2026-12-21",
+   "semana": "2026-W52",
+   "motivo": "palavras novas: Ormuz→combustiveis, minério→atividade"
   }
  ],
- "atualizado_em": "2026-12-20T10:08:49.832491+00:00"
+ "atualizado_em": "2026-12-21T10:11:26.127832+00:00"
 }

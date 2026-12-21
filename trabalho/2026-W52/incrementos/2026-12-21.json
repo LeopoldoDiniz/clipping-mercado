@@ -1,0 +1,17 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "industria"], "titulo": "Novo ataque em Ormuz atinge petroleiro e graneleiro; Petrobras está há 239 dias sem reajustar o diesel",
+     "texto": "Navios foram atingidos por projéteis em 20/12, sem vítimas, segundo a UKMTO; gasolina da Petrobras está 9% a 10% acima da paridade de importação, segundo a Abicom.",
+     "palavra": "Ormuz", "tema": "combustiveis",
+     "fontes": [{"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/21/ataque-ormuz-leva-brent-us-90-50-pressiona-gasolina-brasil"}]},
+    {"setores": ["industria"], "titulo": "Minério de ferro cai 1,68% em Dalian e vai ao menor nível em mais de quatro anos",
+     "texto": "Queda de 21/12 reflete estoques altos na China; Ibovespa acumula -7,45% em dezembro e ganho de só 2,44% em 2026.",
+     "palavra": "minério", "tema": "atividade",
+     "fontes": [{"nome": "Exame", "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"}]}
+  ],
+  "leituras_temas": {
+    "combustiveis": {"tipo": "risco", "status": "em_curso", "texto": "Petroleiro e graneleiro atingidos em Ormuz em 20/12; Petrobras há 239 dias sem reajustar diesel e gasolina 9% a 10% acima da paridade (Abicom).", "fontes": ["TV Sim Brasil"]},
+    "atividade": {"tipo": "risco", "status": "em_curso", "texto": "Minério de ferro cai 1,68% em Dalian em 21/12, ao menor nível em mais de quatro anos, com estoques altos na China.", "fontes": ["Exame"]}
+  },
+  "novos_temas": []
+}

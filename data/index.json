@@ -1,11 +1,18 @@
 {
   "semanas": [
     {
+      "chave": "2026-W52",
+      "label": "Semana 52 · Dezembro 2026",
+      "arquivo": "2026-W52.json",
+      "ordem": 202652,
+      "status": "em_andamento"
+    },
+    {
       "chave": "2026-W51",
       "label": "Semana 51 · Dezembro 2026",
       "arquivo": "2026-W51.json",
       "ordem": 202651,
-      "status": "em_andamento"
+      "status": "fechada"
     },
     {
       "chave": "2026-W50",
@@ -319,5 +326,5 @@
       "ordem": 202601
     }
   ],
-  "atualizado_em": "2026-12-20T10:09:40.189450"
+  "atualizado_em": "2026-12-21T10:11:50.596206"
 }

@@ -1,0 +1,26 @@
+{
+  "clipping": [
+    {"setores": ["transversal"], "titulo": "Governo edita MP 1.408 para proteger depósitos no BRB, com linha de R$ 3 bilhões da Caixa",
+     "texto": "MP de 20/12 transfere cerca de R$ 24 bi em depósitos judiciais e precatórios a uma empresa pública do DF; Caixa empresta R$ 3 bi por dez anos, a até 100% do CDI.",
+     "palavra": "BRB", "tema": "cambio",
+     "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"}]},
+    {"setores": ["comercio", "ecommerce"], "titulo": "Reclame Aqui: 76,7% dos consumidores ainda não fecharam as compras de Natal",
+     "texto": "Pesquisa divulgada em 20/12: 40,9% nem começaram a pesquisar e 33,1% pretendem comprar entre 21 e 23/12; sites, apps e marketplaces lideram os canais, com 64,4%.",
+     "palavra": "Natal",
+     "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana"}]},
+    {"setores": ["agro"], "titulo": "Feijão sobe 3,77% em Minas, a R$ 353,63 a saca, e acumula alta de 58,9% em 2026",
+     "texto": "Cotações BBM/Faemg de 20/12: soja estável a R$ 151 (+17,05% no ano), milho a R$ 61,50 (-6,39%), café arábica a R$ 1.785 (-22,39%) e boi a R$ 389/@.",
+     "palavra": "feijão",
+     "fontes": [{"nome": "O Tempo", "url": "https://www.otempo.com.br/agro/2026/12/20/cotacoes-do-agro-em-minas-20-12-2026"}]},
+    {"setores": ["transversal", "servicos"], "titulo": "Câmara pauta marco legal da IA para 21/12, com remuneração de autores e multa de até 2% do faturamento",
+     "texto": "Substitutivo de Aguinaldo Ribeiro obriga IA generativa a remunerar autores de obras protegidas; urgência aprovada por 298 a 154 em 16/12. Aprovado, volta ao Senado; recesso começa em 23/12.",
+     "palavra": "IA",
+     "fontes": [{"nome": "O Tempo", "url": "https://www.otempo.com.br/politica/congresso/2026/12/20/camara-dos-deputados-deve-votar-marco-legal-da-inteligencia-artificial-nesta-segunda-feira-21-12"}]}
+  ],
+  "leituras_temas": {
+    "consumo": {"tipo": "risco", "status": "materializado", "texto": "Varejo cai 2,9% em novembro (Stone); em 20/12, 76,7% ainda não fecharam compras de Natal e 33,1% deixam para 21 a 23/12 (Reclame Aqui).", "fontes": ["Stone", "Agência Brasil"]},
+    "digital": {"tipo": "risco", "status": "monitorar", "texto": "Marco legal da IA pautado na Câmara para 21/12: remuneração de autores por IA generativa e multas de até 2% do faturamento global; texto volta ao Senado.", "fontes": ["O Tempo"]},
+    "cambio": {"tipo": "oportunidade", "status": "monitorar", "texto": "Dólar fecha a semana a R$ 5,659 (-1,59%); MP 1.408 (20/12) isola R$ 24 bi de depósitos do BRB e dá linha de R$ 3 bi da Caixa.", "fontes": ["Agência Brasil", "CNN Brasil"]}
+  },
+  "novos_temas": []
+}

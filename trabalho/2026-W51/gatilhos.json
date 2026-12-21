@@ -1,11 +1,20 @@
 {
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "setores": {
-    "panorama": [
-      "indicador SELIC atualizado: 13,75% a.a."
+    "comercio": [
+      "tema materializou: consumo"
     ],
-    "agro": [
-      "tema materializou: agro"
+    "ecommerce": [
+      "tema materializou: consumo"
+    ],
+    "servicos": [
+      "tema materializou: consumo"
+    ],
+    "panorama": [
+      "tema materializou: consumo"
+    ],
+    "construcao": [
+      "tema materializou: consumo"
     ]
   }
 }

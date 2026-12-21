@@ -1,0 +1,57 @@
+{"setores": {
+ "comercio": {
+  "prov": "Três em cada quatro clientes ainda não fecharam o Natal: sua loja está pronta para a última semana?",
+  "quote": "Em 20/12, 76,7% dos consumidores que vão presentear ainda não tinham fechado a lista e 33,1% pretendem comprar entre 21 e 23/12 (Reclame Aqui).",
+  "edi": [
+   "O varejo chega à reta final do Natal depois de cair 2,9% em novembro no Índice do Varejo Stone, com os oito segmentos em queda. A pesquisa do Reclame Aqui divulgada em 20/12 mostra a compra concentrada nos últimos dias: 40,9% nem começaram a pesquisar, e roupas e calçados (56,9%) lideram os presentes, seguidos de beleza (25,9%) e brinquedos (24,1%).",
+   "A Selic segue em 13,75% e a jornada máxima caiu para 42 horas em 16/12, o que pressiona as escalas justamente nos dias de pico. A Fazenda aceitou adiar CBS e IBS para 1º/3/2027, mas a mudança ainda depende do STF."
+  ],
+  "acoes": [
+   {"ico": "👗", "txt": "Reforce estoque e equipe de vestuário e calçados para 21 a 23/12, quando 33,1% vão às compras."},
+   {"ico": "👥", "txt": "Monte as escalas de pico já dentro da jornada de 42 horas."},
+   {"ico": "🧾", "txt": "Mantenha a emissão de notas pronta para 1º/1 até o STF decidir o adiamento da CBS."}
+  ]},
+ "ecommerce": {
+  "prov": "O online lidera os canais de Natal: seu frete e seu estoque aguentam a última semana?",
+  "quote": "Sites, apps e marketplaces são o canal preferido de 64,4% de quem vai presentear no Natal, segundo pesquisa do Reclame Aqui divulgada em 20/12.",
+  "edi": [
+   "A pesquisa do Reclame Aqui mostra o online à frente das lojas físicas (25,6%) e das vendas por redes sociais (26,7%), mas com a decisão adiada: 76,7% ainda não fecharam as compras e 33,1% devem comprar entre 21 e 23/12, perto do limite de entrega antes do Natal. A Abiacom projeta R$ 33,34 bilhões no e-commerce entre a Black Friday e o Natal, com tíquete médio menor.",
+   "O varejo total caiu 2,9% em novembro (Stone). A Câmara pautou para 21/12 o marco legal da IA, que obriga a IA generativa a remunerar autores; o texto volta ao Senado se for aprovado."
+  ],
+  "acoes": [
+   {"ico": "🚚", "txt": "Divulgue com clareza o último dia de compra com entrega antes do Natal."},
+   {"ico": "🎁", "txt": "Destaque retirada em loja e vale-presente digital para quem comprar depois de 23/12."},
+   {"ico": "📦", "txt": "Priorize estoque em roupas, calçados e beleza, as categorias mais citadas."}
+  ]},
+ "servicos": {
+  "prov": "Natal de última hora e folha mais cara: seus serviços estão escalados para a semana?",
+  "quote": "A jornada máxima caiu de 44 para 42 horas semanais em 16/12, após o STF rejeitar o adiamento por 8 a 2.",
+  "edi": [
+   "Os serviços entram no fim de ano com volume 1,3% menor em 12 meses (PMS de outubro) e renda das famílias apertada: o varejo caiu 2,9% em novembro (Stone) e 76,7% dos consumidores ainda não fecharam as compras de Natal (Reclame Aqui, 20/12). A procura deve se concentrar entre 21 e 23/12.",
+   "A Câmara pautou para 21/12 o marco legal da IA, com remuneração de autores por IA generativa e multas de até 2% do faturamento global. A Selic segue em 13,75%, e o recesso do Congresso começa em 23/12."
+  ],
+  "acoes": [
+   {"ico": "👥", "txt": "Ajuste turnos de 21 a 23/12 à jornada de 42 horas."},
+   {"ico": "🤖", "txt": "Mapeie o uso de IA generativa com conteúdo de terceiros antes da regra de remuneração."},
+   {"ico": "📉", "txt": "Planeje o 1º trimestre com demanda estável ou menor."}
+  ]},
+ "construcao": {
+  "prov": "Consumo em queda e juros parados: seu cronograma de lançamentos de 2027 é conservador o bastante?",
+  "quote": "O INCC-10 subiu 0,24% em dezembro, abaixo dos 0,33% de novembro (FGV, 15/12).",
+  "edi": [
+   "O custo da obra desacelera, mas a demanda das famílias enfraqueceu: o varejo caiu 2,9% em novembro (Stone), com material de construção em -0,8%. A Selic segue em 13,75% sem corte à vista, e o BC cortou o PIB de 2027 para 0,7% no RPM de 17/12.",
+   "A jornada de 42 horas vale desde 16/12 e encarece a mão de obra nos canteiros. A Fazenda aceitou adiar CBS e IBS para 1º/3/2027, mas a mudança ainda depende do STF."
+  ],
+  "acoes": [
+   {"ico": "🏗️", "txt": "Priorize lançamentos no MCMV, menos sensível à Selic de 13,75%."},
+   {"ico": "📑", "txt": "Aproveite o INCC em desaceleração para fechar contratos de insumos de 2027."},
+   {"ico": "👷", "txt": "Recalcule cronogramas de obra com a jornada de 42 horas."}
+  ]}
+},
+ "panorama": {"acoes": [
+  {"ico": "🛍️", "txt": "76,7% ainda não fecharam o Natal (Reclame Aqui, 20/12); varejo caiu 2,9% em novembro (Stone)."},
+  {"ico": "🧾", "txt": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12); depende de aval do STF."},
+  {"ico": "🏦", "txt": "MP 1.408 (20/12) protege R$ 24 bi em depósitos do BRB, com linha de R$ 3 bi da Caixa."},
+  {"ico": "💵", "txt": "Selic em 13,75%; dólar cai 1,59% na semana, a R$ 5,659 em 18/12."},
+  {"ico": "🤖", "txt": "Câmara pauta marco legal da IA para 21/12; texto volta ao Senado."}
+ ]}}

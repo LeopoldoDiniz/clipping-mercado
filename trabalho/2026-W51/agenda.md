@@ -1,0 +1,15 @@
+- 21/12 (seg): Boletim Focus (BCB), às 8h25. IPCA 2026 projetado em 5,20% na edição anterior.
+- 21/12 (seg): Câmara vota o marco legal da IA (O Tempo). se aprovado, o texto volta ao Senado.
+- 22/12 (ter): Sondagem do Consumidor de dezembro (FGV), às 8h (Investidor10).
+- 23/12 (qua): IPCA-15 de dezembro (IBGE), às 9h (Exame). consenso de 0,67% no mês e 5,07% em 12 meses.
+- 23/12 (qua): início do recesso do Congresso (O Tempo).
+- 24 e 25/12 (qui e sex): B3 fechada no Natal (Exame).
+- 29/12 (ter): PNAD Contínua do trimestre set-out-nov (IBGE). desemprego em 5,1%.
+- 01/01/2027 (sex): início previsto da CBS e do IBS; Fazenda aceitou adiar para 01/03/2027, pendente de aval do STF (Agência Brasil).
+- 06/01/2027 (qua): IPP de novembro (IBGE). outubro subiu 0,98%.
+- 07/01/2027 (qui): Produção industrial (PIM) de novembro (IBGE). outubro caiu 0,2%.
+- 08/01/2027 (sex): INCC-M de dezembro (FGV).
+- 12/01/2027 (ter): IPCA e SINAPI de dezembro (IBGE). IPCA de novembro foi 0,36%.
+- 13/01/2027 (qua): Pesquisa Mensal de Serviços de novembro (IBGE). outubro caiu 0,3%.
+- 14/01/2027 (qui): Levantamento Sistemático da Produção Agrícola de dezembro (IBGE).
+- 15/01/2027 (sex): Pesquisa Mensal do Comércio de novembro (IBGE). outubro subiu 0,1%.
