@@ -1,0 +1,27 @@
+{"setores": {
+  "industria": {
+    "prov": "Exportações sobem 16,7% em dezembro, mas o minério está na mínima de quatro anos: quem ganha com o saldo comercial?",
+    "quote": "A balança teve superávit de US$ 1,872 bilhão na terceira semana de dezembro, e o MDIC projeta saldo de US$ 84,4 bilhões em 2026.",
+    "edi": ["As exportações cresceram 16,7% em dezembro até a terceira semana, na média diária, mas as importações subiram mais rápido (37,2%), o que indica concorrência maior de importados no mercado interno. O minério de ferro caiu 1,68% em Dalian em 21/12, ao menor nível em mais de quatro anos, com estoques altos na China.",
+            "O Focus de 21/12 cortou o PIB de 2027 para 0,60%, a décima queda seguida, e bancos como XP e BofA projetam 0,3%. O Ibovespa subiu 1,41% em 21/12, a 167.388 pontos, puxado pela Petrobras, e o dólar fechou a R$ 5,65."],
+    "acoes": [{"ico": "🚢", "txt": "Exportadores: aproveite o dólar a R$ 5,65 para fechar contratos do 1º trimestre de 2027."},
+              {"ico": "🏭", "txt": "Monitore a entrada de importados: compras externas sobem 37,2% em dezembro."},
+              {"ico": "⛏️", "txt": "Cadeia de mineração e aço: revise receitas de 2027 com minério na mínima de quatro anos."}]
+  },
+  "agro": {
+    "prov": "Boi perde fôlego antes do Natal e suíno dispara: hora de travar preço para 2027?",
+    "quote": "O boi gordo subiu 0,27% em 21/12, a R$ 394,60 a arroba no Cepea, mas acumula queda de 0,88% em dezembro.",
+    "edi": ["Os frigoríficos estão com escalas cheias até o Natal e início de janeiro, o que reduz a pressão de compra de boi. A carcaça suína especial subiu 2,63% em 21/12, a R$ 8,57/kg, e acumula alta de 7,13% no mês, enquanto o frango congelado caiu a R$ 8,21/kg em São Paulo.",
+            "A balança comercial teve superávit de US$ 1,872 bilhão na terceira semana de dezembro, com exportações 16,7% acima de dezembro de 2025. O Focus de 21/12 elevou o dólar de fim de 2026 para R$ 5,68, e o câmbio fechou a R$ 5,65 em 21/12."],
+    "acoes": [{"ico": "🐂", "txt": "Pecuarista: evite ofertar boi na semana do Natal, com escalas cheias até janeiro."},
+              {"ico": "🐖", "txt": "Suinocultor: aproveite a carcaça a R$ 8,57/kg (+7,13% no mês) para negociar contratos."},
+              {"ico": "🚢", "txt": "Exportador de grãos: dólar a R$ 5,65 favorece vendas antecipadas da safra 2026/27."}]
+  }
+},
+"panorama": {"acoes": [
+  {"ico": "📉", "txt": "Focus de 21/12: Selic 2027 cai a 12,75%, IPCA 2027 sobe a 5,38% e PIB 2027 a 0,60%."},
+  {"ico": "🚢", "txt": "Balança tem superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC vê US$ 84,4 bi em 2026."},
+  {"ico": "💵", "txt": "Selic em 13,75%; Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12."},
+  {"ico": "🛢️", "txt": "Novo ataque em Ormuz (20/12); Petrobras há 239 dias sem reajustar o diesel."},
+  {"ico": "🏦", "txt": "Bancos projetam PIB de 0% a 0,6% em 2027; XP calcula ajuste fiscal de R$ 250 bi."}
+]}}

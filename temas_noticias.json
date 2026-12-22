@@ -10863,6 +10863,48 @@
     "setores": [
      "industria"
     ]
+   },
+   {
+    "titulo": "Focus de 21/12 corta Selic de 2027 a 12,75% e eleva IPCA de 2027 a 5,38%",
+    "palavra": "Focus",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Balança tem superávit de US$ 1,872 bilhão na 3ª semana de dezembro",
+    "palavra": "balança",
+    "tema": "exterior",
+    "setores": [
+     "transversal",
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Boi gordo sobe 0,27% a R$ 394,60/@ no Cepea; carcaça suína avança 2,63%",
+    "palavra": "boi",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "XP, BTG, BofA e UBS veem PIB de 0% a 0,6% em 2027 e IPCA acima do teto",
+    "palavra": "PIB",
+    "tema": "atividade",
+    "setores": [
+     "transversal"
+    ]
    }
   ]
  }

@@ -30,6 +30,86 @@
           "url": "https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Focus de 21/12 corta Selic de 2027 a 12,75% e eleva IPCA de 2027 a 5,38%",
+      "texto": "IPCA 2026 fica em 5,20%; PIB 2027 cai de 0,70% para 0,60%, décima queda seguida; dólar no fim de 2026 sobe de R$ 5,60 para R$ 5,68.",
+      "palavra": "Focus",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12",
+      "texto": "Alta puxada pelo exterior e pela Petrobras, com 67 das 76 ações em alta e liquidez reduzida pelas festas de fim de ano.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria",
+        "agro"
+      ],
+      "titulo": "Balança tem superávit de US$ 1,872 bilhão na 3ª semana de dezembro",
+      "texto": "Exportações de US$ 7,212 bi e importações de US$ 5,341 bi; saldo do mês chega a US$ 4,145 bi e MDIC projeta superávit de US$ 84,4 bi em 2026.",
+      "palavra": "balança",
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/balanca-comercial-superavit-1872-bilhao-terceira-semana-dezembro/"
+        },
+        {
+          "nome": "Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/21/1050382-balanca-comercial-tem-superavit-de-us-1872-bilhao-na-terceira-semana-de-dezembro"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Boi gordo sobe 0,27% a R$ 394,60/@ no Cepea; carcaça suína avança 2,63%",
+      "texto": "Em 21/12, boi acumula -0,88% em dezembro com escalas cheias até o Natal; carcaça suína vai a R$ 8,57/kg (+7,13% no mês) e frango congelado cai a R$ 8,21/kg.",
+      "palavra": "boi",
+      "fontes": [
+        {
+          "nome": "Brasil 61",
+          "url": "https://brasil61.com/n/precos-do-boi-gordo-e-do-suino-vivo-sobem-em-algumas-pracas-carcaca-suina-avanca-2-63-pagr266728"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "XP, BTG, BofA e UBS veem PIB de 0% a 0,6% em 2027 e IPCA acima do teto",
+      "texto": "Média de PIB em 0,3% e IPCA de 5,2% a 5,9%; BTG não vê corte da Selic em 2027, XP projeta 12,50% e estima ajuste fiscal de R$ 250 bi.",
+      "palavra": "PIB",
+      "fontes": [
+        {
+          "nome": "Seu Dinheiro",
+          "url": "https://www.seudinheiro.com/2026/economia/economia-brasileira-nao-vai-muito-longe-em-2027-veja-as-projecoes-para-pib-inflacao-selic-e-dolar-no-ano-que-vem-jcav/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -106,7 +186,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 21/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 22/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -121,14 +201,14 @@
       "meta_desde": "2026-01-01",
       "meta_fonte": "BCB/SGS 13521",
       "projecao": 5.2,
-      "projecao_em": "2026-12-11",
+      "projecao_em": "2026-12-18",
       "projecao_fonte": "Focus/BCB"
     },
     {
       "label": "Câmbio (US$)",
       "valor": "R$ 5,68",
       "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 18/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 21/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -218,47 +298,47 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "🛍️",
-          "txt": "76,7% ainda não fecharam o Natal (Reclame Aqui, 20/12); varejo caiu 2,9% em novembro (Stone)."
+          "ico": "📉",
+          "txt": "Focus de 21/12: Selic 2027 cai a 12,75%, IPCA 2027 sobe a 5,38% e PIB 2027 a 0,60%."
         },
         {
-          "ico": "🧾",
-          "txt": "Fazenda aceita adiar CBS e IBS para 1º/3/2027 (19/12); depende de aval do STF."
-        },
-        {
-          "ico": "🏦",
-          "txt": "MP 1.408 (20/12) protege R$ 24 bi em depósitos do BRB, com linha de R$ 3 bi da Caixa."
+          "ico": "🚢",
+          "txt": "Balança tem superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC vê US$ 84,4 bi em 2026."
         },
         {
           "ico": "💵",
-          "txt": "Selic em 13,75%; dólar cai 1,59% na semana, a R$ 5,659 em 18/12."
+          "txt": "Selic em 13,75%; Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12."
         },
         {
-          "ico": "🤖",
-          "txt": "Câmara pauta marco legal da IA para 21/12; texto volta ao Senado."
+          "ico": "🛢️",
+          "txt": "Novo ataque em Ormuz (20/12); Petrobras há 239 dias sem reajustar o diesel."
+        },
+        {
+          "ico": "🏦",
+          "txt": "Bancos projetam PIB de 0% a 0,6% em 2027; XP calcula ajuste fiscal de R$ 250 bi."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "STF manteve a jornada de 42 horas e o Copom não corta juros em janeiro: seu custo de 2027 já está refeito?",
-        "quote": "O STF rejeitou por 8 a 2, em 15/12, os pedidos da CNI e do comércio para adiar o fim da 6x1; a jornada caiu para 42 horas em 16/12.",
+        "prov": "Exportações sobem 16,7% em dezembro, mas o minério está na mínima de quatro anos: quem ganha com o saldo comercial?",
+        "quote": "A balança teve superávit de US$ 1,872 bilhão na terceira semana de dezembro, e o MDIC projeta saldo de US$ 84,4 bilhões em 2026.",
         "edi": [
-          "A indústria entra na nova jornada em campo pessimista: ICEI de 42,2 pontos em dezembro (CNI, 11/12), 24 meses abaixo de 50. O STF manteve a transição por 8 a 2 e a jornada vai a 40 horas em 15/12/2027; a ata do Copom (15/12) indica Selic de 13,75% por mais tempo e IPCA de 5,1% em 2027.",
-          "Do lado dos insumos, o IPA-10 desacelerou para 0,71% em dezembro (FGV), mas o dólar segue em R$ 5,77. A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas, o que afeta a demanda de máquinas e alimentos processados."
+          "As exportações cresceram 16,7% em dezembro até a terceira semana, na média diária, mas as importações subiram mais rápido (37,2%), o que indica concorrência maior de importados no mercado interno. O minério de ferro caiu 1,68% em Dalian em 21/12, ao menor nível em mais de quatro anos, com estoques altos na China.",
+          "O Focus de 21/12 cortou o PIB de 2027 para 0,60%, a décima queda seguida, e bancos como XP e BofA projetam 0,3%. O Ibovespa subiu 1,41% em 21/12, a 167.388 pontos, puxado pela Petrobras, e o dólar fechou a R$ 5,65."
         ],
         "acoes": [
           {
-            "ico": "👷",
-            "txt": "Aplique as escalas de 42 horas desde 16/12 e planeje a etapa de 40 horas em dezembro de 2027."
+            "ico": "🚢",
+            "txt": "Exportadores: aproveite o dólar a R$ 5,65 para fechar contratos do 1º trimestre de 2027."
           },
           {
-            "ico": "💰",
-            "txt": "Refaça o orçamento de 2027 sem corte de Selic no início do ano."
+            "ico": "🏭",
+            "txt": "Monitore a entrada de importados: compras externas sobem 37,2% em dezembro."
           },
           {
-            "ico": "🚜",
-            "txt": "Fornecedores do agro: ajuste metas à safra de 365,3 milhões de t, com trigo -36,7%."
+            "ico": "⛏️",
+            "txt": "Cadeia de mineração e aço: revise receitas de 2027 com minério na mínima de quatro anos."
           }
         ]
       },
@@ -307,24 +387,24 @@
         ]
       },
       "agro": {
-        "prov": "Faturamento do campo cai 2,4% em 2026: o que muda no planejamento de 2027?",
-        "quote": "O Mapa estima o VBP de 2026 em R$ 1,49 trilhão, queda de 2,4% sobre 2025, e projeta alta de 3% em 2027.",
+        "prov": "Boi perde fôlego antes do Natal e suíno dispara: hora de travar preço para 2027?",
+        "quote": "O boi gordo subiu 0,27% em 21/12, a R$ 394,60 a arroba no Cepea, mas acumula queda de 0,88% em dezembro.",
         "edi": [
-          "As lavouras devem faturar R$ 959,4 bilhões em 2026, recuo de 3,4%, com perdas fortes em cacau (-56%), laranja (-50,3%) e trigo (-36,6%). A pecuária soma R$ 533,6 bilhões (-0,6%), puxada para cima pela bovinocultura (+9,5%). A soja em Paranaguá caiu a R$ 163,17 a saca em 17/12, e o boi-China perdeu os R$ 400/@ em São Paulo.",
-          "A Conab cortou a safra 2026/27 para 365,3 milhões de toneladas em 15/12, e o dólar recuou 1,59% na semana, a R$ 5,659 em 18/12, o que reduz a receita em reais do exportador. A cobrança de CBS e IBS deve começar em 1º/3/2027, se o STF aceitar o adiamento de 60 dias proposto pela Fazenda."
+          "Os frigoríficos estão com escalas cheias até o Natal e início de janeiro, o que reduz a pressão de compra de boi. A carcaça suína especial subiu 2,63% em 21/12, a R$ 8,57/kg, e acumula alta de 7,13% no mês, enquanto o frango congelado caiu a R$ 8,21/kg em São Paulo.",
+          "A balança comercial teve superávit de US$ 1,872 bilhão na terceira semana de dezembro, com exportações 16,7% acima de dezembro de 2025. O Focus de 21/12 elevou o dólar de fim de 2026 para R$ 5,68, e o câmbio fechou a R$ 5,65 em 21/12."
         ],
         "acoes": [
           {
-            "ico": "🌱",
-            "txt": "Produtor de grãos: escalone vendas de 2027, com soja em queda e dólar a R$ 5,66."
-          },
-          {
             "ico": "🐂",
-            "txt": "Pecuarista: aproveite a bovinocultura em alta (+9,5% no VBP) para travar preços de 2027."
+            "txt": "Pecuarista: evite ofertar boi na semana do Natal, com escalas cheias até janeiro."
           },
           {
-            "ico": "🧾",
-            "txt": "Agroindústria: use janeiro e fevereiro para testar notas com CBS e IBS antes de 1º/3/2027."
+            "ico": "🐖",
+            "txt": "Suinocultor: aproveite a carcaça a R$ 8,57/kg (+7,13% no mês) para negociar contratos."
+          },
+          {
+            "ico": "🚢",
+            "txt": "Exportador de grãos: dólar a R$ 5,65 favorece vendas antecipadas da safra 2026/27."
           }
         ]
       },
@@ -386,17 +466,53 @@
     "atividade": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Minério de ferro cai 1,68% em Dalian em 21/12, ao menor nível em mais de quatro anos, com estoques altos na China.",
+      "texto": "Focus corta PIB 2027 a 0,60% (10ª queda); bancos projetam de 0% a 0,6%, média de 0,3%.",
       "fontes": [
-        "Exame"
+        "Exame",
+        "InfoMoney",
+        "Seu Dinheiro"
+      ]
+    },
+    "juros": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Focus de 21/12 corta Selic de 2027 a 12,75%, mas IPCA 2027 sobe a 5,38%; BTG não vê corte em 2027.",
+      "fontes": [
+        "InfoMoney",
+        "Seu Dinheiro"
+      ]
+    },
+    "cambio": {
+      "tipo": "oportunidade",
+      "status": "monitorar",
+      "texto": "Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12; Focus eleva dólar de fim de 2026 a R$ 5,68.",
+      "fontes": [
+        "SpaceMoney",
+        "InfoMoney"
+      ]
+    },
+    "exterior": {
+      "tipo": "oportunidade",
+      "status": "materializado",
+      "texto": "Superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC projeta saldo recorde de US$ 84,4 bi em 2026 (+24%).",
+      "fontes": [
+        "BPMoney"
+      ]
+    },
+    "agro": {
+      "tipo": "risco",
+      "status": "monitorar",
+      "texto": "Boi a R$ 394,60/@ em 21/12, -0,88% em dezembro com escalas cheias; carcaça suína +7,13% no mês (Cepea).",
+      "fontes": [
+        "Brasil 61"
       ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 21/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 22/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 18/12/2026",
+    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 21/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",
