@@ -2,7 +2,7 @@
   "periodo": "2026-W52",
   "label": "Semana 52 · Dezembro 2026",
   "status": "em_andamento",
-  "gerado_em": "2026-12-22T10:09:29.611060",
+  "gerado_em": "2026-12-23T10:10:00.432033",
   "editorial": {
     "texto": "A semana do Natal será curta e decidida pela inflação. O IPCA-15, prévia da inflação oficial, sai na quarta-feira, 23 de dezembro, com consenso de alta de 0,67% no mês e 5,07% em 12 meses, acima do teto da meta de 4,5%. Se o número vier nessa linha, o cenário mais provável é de Selic, o juro básico, parada em 13,75% até bem dentro de 2027. A projeção anterior de juro alto se confirmou: a ata do Copom elevou a inflação esperada para 2027 a 5,1%, e o Banco Central cortou o crescimento de 2027 para 0,7%. Já o câmbio aliviou, ao contrário do previsto: o dólar caiu 1,59% na semana, a R$ 5,659. O Congresso entra em recesso no mesmo dia 23, e a Câmara vota nesta segunda o marco legal da inteligência artificial, que obriga a IA generativa a remunerar autores e volta ao Senado se aprovado. A CBS e o IBS, novos tributos da reforma, devem começar em 1º de março, e não em 1º de janeiro, se o STF aceitar o adiamento proposto pela Fazenda. Em janeiro, a agenda concentra IPP em 6, produção industrial em 7, IPCA em 12 e varejo em 15.\n\nPor setor: na indústria, com o emprego em 46,6 pontos na sondagem da CNI, a tendência é de produção fraca até o 1º trimestre; adie expansões. No comércio e nos serviços, o varejo caiu 2,9% em novembro (Stone) e 76,7% dos consumidores ainda não fecharam o Natal; concentre estoque e equipe entre 21 e 23 de dezembro, já com a jornada de 42 horas. No agro, a Conab reduziu a safra para 365,3 milhões de toneladas e o Mapa projeta faturamento 3% maior em 2027; escalone vendas. Na construção, o INCC-10 desacelerou a 0,24%, mas a demanda é fraca; priorize o MCMV. No e-commerce, o online lidera com 64,4% das intenções de compra; garanta prazos de entrega.\n\nNa semana, o STF manteve a jornada de 42 horas, o Congresso aprovou o Orçamento de 2027 de R$ 7,5 trilhões, a arrecadação bateu R$ 253,9 bilhões em novembro e o Ibovespa fechou a 165.061 pontos.",
     "gerado_em": "2026-12-21T10:11:05.130679",
@@ -112,6 +112,118 @@
           "url": "https://www.seudinheiro.com/2026/economia/economia-brasileira-nao-vai-muito-longe-em-2027-veja-as-projecoes-para-pib-inflacao-selic-e-dolar-no-ano-que-vem-jcav/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12",
+      "texto": "Vale recua 1,45% com o minério e índice de bancos cai 1,06%; Dino leva ao plenário físico o acordo que adia CBS e IBS para 1º/3/2027.",
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/ibovespa-22-12-26-lils/"
+        },
+        {
+          "nome": "Gazeta Mercantil",
+          "url": "https://gazetamercantil.com/ibovespa-fechamento-22-dezembro-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria",
+        "agro"
+      ],
+      "titulo": "Petrobras estende até 30/6/2027 prazo para alinhar diesel e gasolina à paridade",
+      "texto": "Em 22/12, diesel estava R$ 2,28/litro abaixo da paridade de importação, com subsídio de R$ 2,12/litro; gasolina, R$ 0,49 abaixo. Estatal recebeu R$ 28 bi em subvenções em 2026.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/petrobras-ganha-6-meses-alinhar-preco-mercado-externo"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/22/petrobras-prorroga-politica-precos/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "Confiança do consumidor sobe 0,5 ponto a 84,0 em dezembro, mas fecha 2026 5,1 pontos abaixo",
+      "texto": "Índice de Expectativas sobe 1,3 ponto a 88,2, maior desde julho; Situação Atual cai 0,8 ponto a 79,1, menor desde fevereiro de 2024 (FGV, 22/12).",
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/confianca-do-consumidor-sobe-em-dezembro-com-melhora-das-expectativas-fgv/"
+        },
+        {
+          "nome": "FGV IBRE",
+          "url": "https://portalibre.fgv.br/noticias/confianca-do-consumidor-avancou-em-dezembro-revertendo-parte-da-queda-do-mes-anterior"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Trabuco escolhe Samuel Pessôa para a SPE e George Santoro como nº 2 da Fazenda",
+      "texto": "Felipe Salto iria para o Tesouro Nacional; nomes, noticiados em 22/12, ainda dependem de conversa com Lula, prevista para 23/12.",
+      "fontes": [
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/trabuco-escolhe-samuel-pessoa-para-a-spe-e-santoro-para-n-2-da-pasta.html"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/trabuco-define-equipe-fazenda-critico-pt"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro",
+        "industria"
+      ],
+      "titulo": "Exportações da agropecuária recuam 0,8% na parcial de dezembro, a US$ 3,59 bi",
+      "texto": "Até a 3ª semana, indústria extrativa sobe 46,8% (US$ 7,15 bi) e transformação 9,1% (US$ 11,96 bi); saldo do mês soma US$ 4,15 bi (Secex).",
+      "fontes": [
+        {
+          "nome": "Agrimídia",
+          "url": "https://agrimidia.com.br/avicultura-industrial/2026/12/22/exportacoes-da-agropecuaria-recuam-08-na-parcial-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "servicos"
+      ],
+      "titulo": "Aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1",
+      "texto": "Projeção do Ministério do Turismo com concessionárias: Guarulhos lidera com 1,6 milhão, seguido por Brasília (1,5 milhão) e Belo Horizonte (480 mil).",
+      "fontes": [
+        {
+          "nome": "Portal Turismo Total",
+          "url": "https://portalturismototal.com.br/index.php/2026/12/22/mais-de-85-milhoes-de-passageiros-devem-circular-pelos-aeroportos-brasileiros-entre-o-natal-e-o-ano-novo/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ],
+      "titulo": "Varejo chega ao Natal pressionado por marketplaces e recuperações judiciais",
+      "texto": "TikTok Shop cresce 219% na Black Friday e Magalu cai do 4º ao 6º lugar; 8.745 empresas em recuperação judicial em dezembro, 24% acima de 2025.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/varejo-chega-natal-pressionado-gigantes-digitais-dividas"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -188,7 +300,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 22/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 23/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -208,9 +320,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,68",
+      "valor": "R$ 5,66",
       "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 21/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 22/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -406,24 +518,24 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "📉",
-          "txt": "Focus de 21/12: Selic 2027 cai a 12,75%, IPCA 2027 sobe a 5,38% e PIB 2027 a 0,60%."
-        },
-        {
-          "ico": "🚢",
-          "txt": "Balança tem superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC vê US$ 84,4 bi em 2026."
-        },
-        {
           "ico": "💵",
-          "txt": "Selic em 13,75%; Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12."
+          "txt": "Selic em 13,75%; Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12."
         },
         {
           "ico": "🛢️",
-          "txt": "Novo ataque em Ormuz (20/12); Petrobras há 239 dias sem reajustar o diesel."
+          "txt": "Petrobras estende a 30/6/2027 o prazo de paridade; diesel R$ 2,28/litro abaixo da importação em 22/12."
         },
         {
-          "ico": "🏦",
-          "txt": "Bancos projetam PIB de 0% a 0,6% em 2027; XP calcula ajuste fiscal de R$ 250 bi."
+          "ico": "🧾",
+          "txt": "Dino leva ao plenário físico o acordo que adia CBS e IBS para 1º/3/2027; adiamento segue válido."
+        },
+        {
+          "ico": "🛒",
+          "txt": "Confiança do consumidor sobe a 84,0 em dezembro, mas Situação Atual cai ao menor nível desde fev/2024."
+        },
+        {
+          "ico": "📉",
+          "txt": "Focus de 21/12: Selic 2027 a 12,75%, IPCA 2027 a 5,38% e PIB 2027 a 0,60%; IPCA-15 sai em 23/12."
         }
       ]
     },
@@ -564,8 +676,28 @@
   },
   "longitudinal": [
     {
-      "id": "tema-atividade",
+      "id": "tema-agro",
       "tipo": "risco",
+      "titulo": "Safra, clima e agro",
+      "dimensao": "E",
+      "setores": [
+        "agro",
+        "industria"
+      ],
+      "status": "monitorar",
+      "relevancia": 83.5,
+      "severidade": 10.0,
+      "iminencia": 6.7,
+      "ultima_observacao": "Boi a R$ 394,60/@ em 21/12, -0,88% em dezembro com escalas cheias; carcaça suína +7,13% no mês (Cepea).",
+      "periodo_observacao": "2026-W52",
+      "data_identificacao": "2026-W01",
+      "origem": "real",
+      "direcao": "estável",
+      "noticias_semana": 2
+    },
+    {
+      "id": "tema-atividade",
+      "tipo": "oportunidade",
       "titulo": "Atividade: indústria e serviços",
       "dimensao": "E",
       "setores": [
@@ -575,35 +707,16 @@
         "agro",
         "construcao"
       ],
-      "status": "em_curso",
-      "relevancia": 82.5,
-      "severidade": 6.5,
+      "status": "monitorar",
+      "relevancia": 83.5,
+      "severidade": 6.7,
       "iminencia": 10.0,
-      "ultima_observacao": "Focus corta PIB 2027 a 0,60% (10ª queda); bancos projetam de 0% a 0,6%, média de 0,3%.",
+      "ultima_observacao": "Aeroportos devem receber 8,5 milhões de passageiros de 19/12 a 5/1; extrativa exporta +46,8% na parcial de dezembro.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W02",
       "origem": "real",
       "direcao": "esquentando",
-      "noticias_semana": 2
-    },
-    {
-      "id": "tema-agro",
-      "tipo": "risco",
-      "titulo": "Safra, clima e agro",
-      "dimensao": "E",
-      "setores": [
-        "agro"
-      ],
-      "status": "monitorar",
-      "relevancia": 75.0,
-      "severidade": 10.0,
-      "iminencia": 5.0,
-      "ultima_observacao": "Boi a R$ 394,60/@ em 21/12, -0,88% em dezembro com escalas cheias; carcaça suína +7,13% no mês (Cepea).",
-      "periodo_observacao": "2026-W52",
-      "data_identificacao": "2026-W01",
-      "origem": "real",
-      "direcao": "estável",
-      "noticias_semana": 1
+      "noticias_semana": 3
     },
     {
       "id": "tema-cambio",
@@ -614,12 +727,76 @@
         "transversal"
       ],
       "status": "monitorar",
-      "relevancia": 62.0,
-      "severidade": 7.4,
-      "iminencia": 5.0,
-      "ultima_observacao": "Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12; Focus eleva dólar de fim de 2026 a R$ 5,68.",
+      "relevancia": 71.0,
+      "severidade": 7.5,
+      "iminencia": 6.7,
+      "ultima_observacao": "Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12, com liquidez baixa de fim de ano.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W01",
+      "origem": "real",
+      "direcao": "estável",
+      "noticias_semana": 2
+    },
+    {
+      "id": "tema-combustiveis",
+      "tipo": "risco",
+      "titulo": "Combustíveis, petróleo e geopolítica",
+      "dimensao": "E",
+      "setores": [
+        "transversal",
+        "industria",
+        "agro",
+        "servicos"
+      ],
+      "status": "em_curso",
+      "relevancia": 52.5,
+      "severidade": 3.8,
+      "iminencia": 6.7,
+      "ultima_observacao": "Petrobras estende a 30/6/2027 prazo de paridade; diesel R$ 2,28/litro abaixo da importação em 22/12, com R$ 28 bi em subvenções no ano.",
+      "periodo_observacao": "2026-W52",
+      "data_identificacao": "2026-W15",
+      "origem": "real",
+      "direcao": "esquentando",
+      "noticias_semana": 2
+    },
+    {
+      "id": "tema-fiscal",
+      "tipo": "risco",
+      "titulo": "Fiscal, eleição e instituições",
+      "dimensao": "P",
+      "setores": [
+        "transversal",
+        "agro"
+      ],
+      "status": "monitorar",
+      "relevancia": 50.0,
+      "severidade": 6.7,
+      "iminencia": 3.3,
+      "ultima_observacao": "Trabuco monta equipe com Pessôa na SPE e Salto no Tesouro (22/12); Dino leva adiamento da CBS/IBS ao plenário físico.",
+      "periodo_observacao": "2026-W52",
+      "data_identificacao": "2026-W14",
+      "origem": "real",
+      "direcao": "esfriando",
+      "noticias_semana": 1
+    },
+    {
+      "id": "tema-consumo",
+      "tipo": "risco",
+      "titulo": "Consumo, renda e endividamento",
+      "dimensao": "E",
+      "setores": [
+        "comercio",
+        "ecommerce",
+        "servicos",
+        "construcao"
+      ],
+      "status": "em_curso",
+      "relevancia": 41.5,
+      "severidade": 5.0,
+      "iminencia": 3.3,
+      "ultima_observacao": "ICC sobe a 84,0 em dezembro, mas Situação Atual cai a 79,1, menor desde fev/2024; recuperações judiciais +24% no ano.",
+      "periodo_observacao": "2026-W52",
+      "data_identificacao": "2026-W03",
       "origem": "real",
       "direcao": "estável",
       "noticias_semana": 1
@@ -635,34 +812,12 @@
         "industria"
       ],
       "status": "materializado",
-      "relevancia": 47.5,
-      "severidade": 2.6,
-      "iminencia": 5.0,
+      "relevancia": 36.2,
+      "severidade": 2.5,
+      "iminencia": 3.3,
       "ultima_observacao": "Superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC projeta saldo recorde de US$ 84,4 bi em 2026 (+24%).",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W01",
-      "origem": "real",
-      "direcao": "esquentando",
-      "noticias_semana": 1
-    },
-    {
-      "id": "tema-combustiveis",
-      "tipo": "risco",
-      "titulo": "Combustíveis, petróleo e geopolítica",
-      "dimensao": "E",
-      "setores": [
-        "transversal",
-        "industria",
-        "agro",
-        "servicos"
-      ],
-      "status": "em_curso",
-      "relevancia": 42.5,
-      "severidade": 3.5,
-      "iminencia": 5.0,
-      "ultima_observacao": "Petroleiro e graneleiro atingidos em Ormuz em 20/12; Petrobras há 239 dias sem reajustar diesel e gasolina 9% a 10% acima da paridade (Abicom).",
-      "periodo_observacao": "2026-W52",
-      "data_identificacao": "2026-W15",
       "origem": "real",
       "direcao": "esquentando",
       "noticias_semana": 1
@@ -676,81 +831,35 @@
         "transversal"
       ],
       "status": "em_curso",
-      "relevancia": 42.5,
-      "severidade": 3.5,
-      "iminencia": 5.0,
+      "relevancia": 33.0,
+      "severidade": 3.3,
+      "iminencia": 3.3,
       "ultima_observacao": "Focus de 21/12 corta Selic de 2027 a 12,75%, mas IPCA 2027 sobe a 5,38%; BTG não vê corte em 2027.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W01",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 1
     },
     {
-      "id": "tema-fiscal",
-      "tipo": "risco",
-      "titulo": "Fiscal, eleição e instituições",
-      "dimensao": "P",
+      "id": "tema-ecommerce",
+      "tipo": "oportunidade",
+      "titulo": "E-commerce, marketplaces e importados",
+      "dimensao": "L",
       "setores": [
-        "transversal",
-        "agro"
+        "ecommerce",
+        "comercio"
       ],
       "status": "em_curso",
-      "relevancia": 32.5,
-      "severidade": 6.5,
-      "iminencia": 0.0,
-      "ultima_observacao": "Arrecadação recorde de R$ 253,9 bi em novembro, mas IFI (18/12) projeta dívida bruta de 109,7% do PIB em 2037 e PIB 2027 de 0,9%.",
-      "periodo_observacao": "2026-W51",
-      "data_identificacao": "2026-W14",
+      "relevancia": 27.0,
+      "severidade": 2.1,
+      "iminencia": 3.3,
+      "ultima_observacao": "UBS BB projeta R$ 16 bi em vendas de Shopee, Mercado Livre, TikTok Shop, Amazon e Shein em 2026; TikTok Shop +219% na Black Friday.",
+      "periodo_observacao": "2026-W52",
+      "data_identificacao": "2026-W22",
       "origem": "real",
-      "direcao": "esfriando",
-      "noticias_semana": 0
-    },
-    {
-      "id": "tema-consumo",
-      "tipo": "risco",
-      "titulo": "Consumo, renda e endividamento",
-      "dimensao": "E",
-      "setores": [
-        "comercio",
-        "ecommerce",
-        "servicos",
-        "construcao"
-      ],
-      "status": "materializado",
-      "relevancia": 30.0,
-      "severidade": 4.8,
-      "iminencia": 0.0,
-      "ultima_observacao": "Varejo cai 2,9% em novembro (Stone); em 20/12, 76,7% ainda não fecharam compras de Natal e 33,1% deixam para 21 a 23/12 (Reclame Aqui).",
-      "periodo_observacao": "2026-W51",
-      "data_identificacao": "2026-W03",
-      "origem": "real",
-      "direcao": "esfriando",
-      "noticias_semana": 0
-    },
-    {
-      "id": "tema-trabalho",
-      "tipo": "risco",
-      "titulo": "Emprego e trabalho",
-      "dimensao": "S",
-      "setores": [
-        "transversal",
-        "comercio",
-        "servicos",
-        "industria",
-        "construcao",
-        "agro"
-      ],
-      "status": "materializado",
-      "relevancia": 21.9,
-      "severidade": 3.5,
-      "iminencia": 0.0,
-      "ultima_observacao": "STF mantém, por 8 a 2 (15/12), jornada de 42 horas a partir de 16/12, com 40 horas em 15/12/2027; pedidos patronais rejeitados.",
-      "periodo_observacao": "2026-W51",
-      "data_identificacao": "2026-W05",
-      "origem": "real",
-      "direcao": "esfriando",
-      "noticias_semana": 0
+      "direcao": "esquentando",
+      "noticias_semana": 1
     }
   ]
 }

@@ -10905,6 +10905,67 @@
     "setores": [
      "transversal"
     ]
+   },
+   {
+    "titulo": "Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Petrobras estende até 30/6/2027 prazo para alinhar diesel e gasolina à paridade",
+    "palavra": "diesel",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Confiança do consumidor sobe 0,5 ponto a 84,0 em dezembro, mas fecha 2026 5,1 pontos abaixo",
+    "palavra": "ICC",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Trabuco escolhe Samuel Pessôa para a SPE e George Santoro como nº 2 da Fazenda",
+    "palavra": "Trabuco",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Exportações da agropecuária recuam 0,8% na parcial de dezembro, a US$ 3,59 bi",
+    "palavra": "agropecuária",
+    "tema": "agro",
+    "setores": [
+     "agro",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1",
+    "palavra": "aeroportos",
+    "tema": "atividade",
+    "setores": [
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Varejo chega ao Natal pressionado por marketplaces e recuperações judiciais",
+    "palavra": "marketplace",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
    }
   ]
  }

@@ -110,6 +110,127 @@
           "url": "https://www.seudinheiro.com/2026/economia/economia-brasileira-nao-vai-muito-longe-em-2027-veja-as-projecoes-para-pib-inflacao-selic-e-dolar-no-ano-que-vem-jcav/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12",
+      "texto": "Vale recua 1,45% com o minério e índice de bancos cai 1,06%; Dino leva ao plenário físico o acordo que adia CBS e IBS para 1º/3/2027.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/ibovespa-22-12-26-lils/"
+        },
+        {
+          "nome": "Gazeta Mercantil",
+          "url": "https://gazetamercantil.com/ibovespa-fechamento-22-dezembro-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria",
+        "agro"
+      ],
+      "titulo": "Petrobras estende até 30/6/2027 prazo para alinhar diesel e gasolina à paridade",
+      "texto": "Em 22/12, diesel estava R$ 2,28/litro abaixo da paridade de importação, com subsídio de R$ 2,12/litro; gasolina, R$ 0,49 abaixo. Estatal recebeu R$ 28 bi em subvenções em 2026.",
+      "palavra": "diesel",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/petrobras-ganha-6-meses-alinhar-preco-mercado-externo"
+        },
+        {
+          "nome": "NC News",
+          "url": "https://ncnews.com.br/2026/12/22/petrobras-prorroga-politica-precos/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "Confiança do consumidor sobe 0,5 ponto a 84,0 em dezembro, mas fecha 2026 5,1 pontos abaixo",
+      "texto": "Índice de Expectativas sobe 1,3 ponto a 88,2, maior desde julho; Situação Atual cai 0,8 ponto a 79,1, menor desde fevereiro de 2024 (FGV, 22/12).",
+      "palavra": "ICC",
+      "tema": "consumo",
+      "fontes": [
+        {
+          "nome": "BPMoney",
+          "url": "https://bpmoney.com.br/economia/confianca-do-consumidor-sobe-em-dezembro-com-melhora-das-expectativas-fgv/"
+        },
+        {
+          "nome": "FGV IBRE",
+          "url": "https://portalibre.fgv.br/noticias/confianca-do-consumidor-avancou-em-dezembro-revertendo-parte-da-queda-do-mes-anterior"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Trabuco escolhe Samuel Pessôa para a SPE e George Santoro como nº 2 da Fazenda",
+      "texto": "Felipe Salto iria para o Tesouro Nacional; nomes, noticiados em 22/12, ainda dependem de conversa com Lula, prevista para 23/12.",
+      "palavra": "Trabuco",
+      "fontes": [
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/trabuco-escolhe-samuel-pessoa-para-a-spe-e-santoro-para-n-2-da-pasta.html"
+        },
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/22/trabuco-define-equipe-fazenda-critico-pt"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro",
+        "industria"
+      ],
+      "titulo": "Exportações da agropecuária recuam 0,8% na parcial de dezembro, a US$ 3,59 bi",
+      "texto": "Até a 3ª semana, indústria extrativa sobe 46,8% (US$ 7,15 bi) e transformação 9,1% (US$ 11,96 bi); saldo do mês soma US$ 4,15 bi (Secex).",
+      "palavra": "agropecuária",
+      "fontes": [
+        {
+          "nome": "Agrimídia",
+          "url": "https://agrimidia.com.br/avicultura-industrial/2026/12/22/exportacoes-da-agropecuaria-recuam-08-na-parcial-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "servicos"
+      ],
+      "titulo": "Aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1",
+      "texto": "Projeção do Ministério do Turismo com concessionárias: Guarulhos lidera com 1,6 milhão, seguido por Brasília (1,5 milhão) e Belo Horizonte (480 mil).",
+      "palavra": "aeroportos",
+      "tema": "atividade",
+      "fontes": [
+        {
+          "nome": "Portal Turismo Total",
+          "url": "https://portalturismototal.com.br/index.php/2026/12/22/mais-de-85-milhoes-de-passageiros-devem-circular-pelos-aeroportos-brasileiros-entre-o-natal-e-o-ano-novo/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ],
+      "titulo": "Varejo chega ao Natal pressionado por marketplaces e recuperações judiciais",
+      "texto": "TikTok Shop cresce 219% na Black Friday e Magalu cai do 4º ao 6º lugar; 8.745 empresas em recuperação judicial em dezembro, 24% acima de 2025.",
+      "palavra": "marketplace",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/varejo-chega-natal-pressionado-gigantes-digitais-dividas"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -186,7 +307,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 22/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 23/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -206,9 +327,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,68",
+      "valor": "R$ 5,66",
       "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 21/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 22/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -298,24 +419,24 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "📉",
-          "txt": "Focus de 21/12: Selic 2027 cai a 12,75%, IPCA 2027 sobe a 5,38% e PIB 2027 a 0,60%."
-        },
-        {
-          "ico": "🚢",
-          "txt": "Balança tem superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC vê US$ 84,4 bi em 2026."
-        },
-        {
           "ico": "💵",
-          "txt": "Selic em 13,75%; Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12."
+          "txt": "Selic em 13,75%; Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12."
         },
         {
           "ico": "🛢️",
-          "txt": "Novo ataque em Ormuz (20/12); Petrobras há 239 dias sem reajustar o diesel."
+          "txt": "Petrobras estende a 30/6/2027 o prazo de paridade; diesel R$ 2,28/litro abaixo da importação em 22/12."
         },
         {
-          "ico": "🏦",
-          "txt": "Bancos projetam PIB de 0% a 0,6% em 2027; XP calcula ajuste fiscal de R$ 250 bi."
+          "ico": "🧾",
+          "txt": "Dino leva ao plenário físico o acordo que adia CBS e IBS para 1º/3/2027; adiamento segue válido."
+        },
+        {
+          "ico": "🛒",
+          "txt": "Confiança do consumidor sobe a 84,0 em dezembro, mas Situação Atual cai ao menor nível desde fev/2024."
+        },
+        {
+          "ico": "📉",
+          "txt": "Focus de 21/12: Selic 2027 a 12,75%, IPCA 2027 a 5,38% e PIB 2027 a 0,60%; IPCA-15 sai em 23/12."
         }
       ]
     },
@@ -458,19 +579,21 @@
     "combustiveis": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Petroleiro e graneleiro atingidos em Ormuz em 20/12; Petrobras há 239 dias sem reajustar diesel e gasolina 9% a 10% acima da paridade (Abicom).",
+      "texto": "Petrobras estende a 30/6/2027 prazo de paridade; diesel R$ 2,28/litro abaixo da importação em 22/12, com R$ 28 bi em subvenções no ano.",
       "fontes": [
         "TV Sim Brasil"
       ]
     },
     "atividade": {
-      "tipo": "risco",
-      "status": "em_curso",
-      "texto": "Focus corta PIB 2027 a 0,60% (10ª queda); bancos projetam de 0% a 0,6%, média de 0,3%.",
+      "tipo": "oportunidade",
+      "status": "monitorar",
+      "texto": "Aeroportos devem receber 8,5 milhões de passageiros de 19/12 a 5/1; extrativa exporta +46,8% na parcial de dezembro.",
       "fontes": [
         "Exame",
         "InfoMoney",
-        "Seu Dinheiro"
+        "Seu Dinheiro",
+        "Portal Turismo Total",
+        "Agrimídia"
       ]
     },
     "juros": {
@@ -485,10 +608,11 @@
     "cambio": {
       "tipo": "oportunidade",
       "status": "monitorar",
-      "texto": "Ibovespa sobe 1,41% a 167.388 pontos e dólar fecha a R$ 5,65 em 21/12; Focus eleva dólar de fim de 2026 a R$ 5,68.",
+      "texto": "Ibovespa cai 0,86% a 165.944 pontos e dólar fecha a R$ 5,65 em 22/12, com liquidez baixa de fim de ano.",
       "fontes": [
         "SpaceMoney",
-        "InfoMoney"
+        "InfoMoney",
+        "Money Times"
       ]
     },
     "exterior": {
@@ -506,13 +630,39 @@
       "fontes": [
         "Brasil 61"
       ]
+    },
+    "consumo": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "ICC sobe a 84,0 em dezembro, mas Situação Atual cai a 79,1, menor desde fev/2024; recuperações judiciais +24% no ano.",
+      "fontes": [
+        "BPMoney",
+        "TV Sim Brasil"
+      ]
+    },
+    "fiscal": {
+      "tipo": "risco",
+      "status": "monitorar",
+      "texto": "Trabuco monta equipe com Pessôa na SPE e Salto no Tesouro (22/12); Dino leva adiamento da CBS/IBS ao plenário físico.",
+      "fontes": [
+        "O Povo",
+        "Money Times"
+      ]
+    },
+    "ecommerce": {
+      "tipo": "oportunidade",
+      "status": "em_curso",
+      "texto": "UBS BB projeta R$ 16 bi em vendas de Shopee, Mercado Livre, TikTok Shop, Amazon e Shein em 2026; TikTok Shop +219% na Black Friday.",
+      "fontes": [
+        "TV Sim Brasil"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 22/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 23/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 21/12/2026",
+    "cambio": "R$ 5,66|Dólar PTAX venda · BCB · 22/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",
