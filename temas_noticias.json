@@ -10966,6 +10966,57 @@
      "ecommerce",
      "comercio"
     ]
+   },
+   {
+    "titulo": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto da meta",
+    "palavra": "IPCA-15",
+    "tema": "inflacao",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Ibovespa sobe 0,63% a 166.987 pontos e dólar recua a R$ 5,6476 em 23/12",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Trabuco anuncia equipe da Fazenda: Salto no Tesouro, Pessôa na SPE e Santoro como nº 2",
+    "palavra": "Trabuco",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "ICVA: faturamento do varejo sobe 58,6% no 12/12, maior alta entre as datas espelhadas de 2026",
+    "palavra": "ICVA",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Arábica acumula queda de 23,7% no preço médio de 2026 e robusta, de 33,9%, aponta Cepea",
+    "palavra": "café",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Shopee, Mercado Livre e TikTok Shop lideram ranking YouGov de marcas de varejo mais comentadas",
+    "palavra": "Shopee",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce"
+    ]
    }
   ]
  }

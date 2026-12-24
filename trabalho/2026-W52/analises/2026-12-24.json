@@ -1,0 +1,54 @@
+{"setores": {
+  "comercio": {
+    "prov": "Alimentos sobem 1,34% na prévia de dezembro: o Natal vai caber no orçamento das famílias?",
+    "quote": "O IPCA-15 subiu 0,67% em dezembro e chegou a 5,08% em 12 meses, acima do teto de 4,5% da meta (IBGE, 23/12).",
+    "edi": ["A prévia da inflação acelerou de 0,22% em novembro para 0,67% em dezembro, com alimentação e bebidas em alta de 1,34% (tomate +16,52%, carnes +2,47%). A Situação Atual da confiança do consumidor caiu a 79,1, menor nível desde fevereiro de 2024 (FGV, 22/12).",
+            "O ICVA da Cielo mostrou faturamento 58,6% maior no 12/12, com lojas físicas em +67,1%, mas o dado é nominal e a data caiu num sábado. Há 8.745 empresas em recuperação judicial em dezembro, 24% acima de 2025, e a pressão dos marketplaces segue sobre o varejo tradicional."],
+    "acoes": [{"ico": "🛒", "txt": "Supermercados: reforce ofertas de proteínas e hortifrúti alternativos com tomate a +16,52% na prévia."},
+              {"ico": "🎁", "txt": "Planeje liquidações de janeiro com a confiança na situação atual no menor nível desde fev/2024."},
+              {"ico": "💳", "txt": "Revise o crédito a clientes: recuperações judiciais sobem 24% no ano."}]
+  },
+  "industria": {
+    "prov": "Inflação de 5,08% e Selic de 13,75%: a equipe de Trabuco muda o custo de capital de 2027?",
+    "quote": "O IPCA-15 de dezembro acumulou 5,08% em 12 meses, a maior taxa desde setembro de 2025, com energia residencial em alta de 1,39%.",
+    "edi": ["A prévia da inflação acima do teto reduz o espaço para corte de juros; o Focus de 21/12 já projetava PIB de 0,60% em 2027. Trabuco anunciou em 23/12 Felipe Salto no Tesouro e Samuel Pessôa na Política Econômica, nomes associados ao ajuste fiscal, e o Ibovespa subiu 0,63%, a 166.987 pontos.",
+            "As exportações da indústria extrativa sobem 46,8% e as da transformação 9,1% na parcial de dezembro (Secex), enquanto o minério de ferro está na mínima de mais de quatro anos. O dólar recuou a R$ 5,6476 em 23/12."],
+    "acoes": [{"ico": "⚡", "txt": "Revise contratos de energia: a conta residencial subiu 1,39% na prévia de dezembro."},
+              {"ico": "🏦", "txt": "Planeje investimentos de 2027 com Selic de 13,75% e sem corte rápido à vista."},
+              {"ico": "🚢", "txt": "Exportadores de manufaturados: aproveite o dólar perto de R$ 5,65 para fechar contratos do 1º trimestre."}]
+  },
+  "servicos": {
+    "prov": "Passagens aéreas sobem 12,47% na prévia: a demanda de fim de ano aguenta o preço?",
+    "quote": "Os aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1, e as passagens subiram 12,47% no IPCA-15 de dezembro.",
+    "edi": ["O IPCA-15 de dezembro subiu 0,67%, com transportes em +0,78% puxados pelas passagens aéreas e habitação em +0,65%. A inflação em 12 meses chegou a 5,08%, acima do teto da meta.",
+            "A confiança do consumidor subiu a 84,0 em dezembro, com expectativas no maior nível desde julho (88,2), mas a avaliação da situação atual caiu a 79,1. O PMS de outubro recuou 0,3%, com alta de 1,2% no ano."],
+    "acoes": [{"ico": "✈️", "txt": "Turismo: ofereça pacotes para janeiro e fevereiro com a passagem aérea em alta de 12,47%."},
+              {"ico": "🍽️", "txt": "Bares e restaurantes: reveja cardápios com alimentos a +1,34% na prévia."},
+              {"ico": "📊", "txt": "Prestadores de serviço: inclua inflação de 5% nos reajustes de contratos de 2027."}]
+  },
+  "agro": {
+    "prov": "Café despenca em 2026 e a carne sobe no varejo: onde está a margem do produtor?",
+    "quote": "O preço médio do arábica caiu 23,7% e o do robusta 33,9% em 2026, até 21/12 (Cepea).",
+    "edi": ["A safra recorde de arábica e a colheita recorde de robusta no Vietnã derrubaram os preços do café, embora as exportações tenham tido recordes mensais em agosto e outubro. No varejo, as carnes subiram 2,47% no IPCA-15 de dezembro e alimentação e bebidas, 1,34%.",
+            "As exportações da agropecuária recuam 0,8% na parcial de dezembro, a US$ 3,59 bilhões (Secex). O boi gordo estava a R$ 394,60/@ em 21/12, com escalas cheias até o Natal, e a carcaça suína acumulava alta de 7,13% no mês."],
+    "acoes": [{"ico": "☕", "txt": "Cafeicultor: avalie travar parte da safra 2027/28 após queda de 23,7% no arábica."},
+              {"ico": "🐂", "txt": "Pecuarista: acompanhe o repasse ao varejo, com carnes a +2,47% na prévia de dezembro."},
+              {"ico": "💵", "txt": "Exportador: dólar a R$ 5,65 ainda favorece vendas antecipadas da safra 2026/27."}]
+  },
+  "construcao": {
+    "prov": "Inflação acima do teto adia o corte da Selic: o MCMV vira o principal motor de 2027?",
+    "quote": "A habitação subiu 0,65% no IPCA-15 de dezembro, com energia residencial em +1,39%, e o índice acumulou 5,08% em 12 meses.",
+    "edi": ["Com a prévia da inflação acima do teto de 4,5%, o espaço para corte da Selic de 13,75% fica menor, e o Focus de 21/12 projetava a taxa em 12,75% só no fim de 2027. O custo do metro quadrado (SINAPI) chegou a R$ 2.010 em novembro, com alta de 6,27% no ano.",
+            "A nova equipe da Fazenda, anunciada em 23/12 com Felipe Salto no Tesouro, tende a priorizar o ajuste fiscal, o que pode limitar novas verbas para obras públicas. O INCC subiu 0,19% em novembro e acumula 6,43% no ano."],
+    "acoes": [{"ico": "🏗️", "txt": "Priorize lançamentos no MCMV, menos sensível à Selic de 13,75%."},
+              {"ico": "📑", "txt": "Reajuste orçamentos de 2027 com custo do m² a +6,27% no ano."},
+              {"ico": "🏛️", "txt": "Obras públicas: acompanhe o orçamento de 2027 sob a nova equipe do Tesouro."}]
+  }
+},
+"panorama": {"acoes": [
+  {"ico": "🔥", "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5% (IBGE, 23/12)."},
+  {"ico": "🏛️", "txt": "Trabuco anuncia equipe: Salto no Tesouro, Pessôa na SPE, Santoro como nº 2 e Laura Carvalho em Reformas."},
+  {"ico": "💵", "txt": "Selic em 13,75%; Ibovespa sobe 0,63% a 166.987 pontos e dólar recua a R$ 5,6476 em 23/12."},
+  {"ico": "🛍️", "txt": "ICVA do 12/12 sobe 58,6%, maior alta entre as datas espelhadas de 2026 (Cielo)."},
+  {"ico": "🛢️", "txt": "Petrobras estende a 30/6/2027 o prazo de paridade; diesel R$ 2,28/litro abaixo da importação."}
+]}}
