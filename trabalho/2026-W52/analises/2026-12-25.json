@@ -1,0 +1,54 @@
+{"setores": {
+  "comercio": {
+    "prov": "Mínimo de R$ 1.743 chega em janeiro: o varejo recupera em 2027 o que o Natal de 0,4% não trouxe?",
+    "quote": "A CNC projeta R$ 103,7 bilhões em vendas de Natal, alta real de apenas 0,4%, com os itens mais procurados 7,1% mais caros.",
+    "edi": ["O Natal de 2026 fecha com projeção de crescimento real quase nulo e consumidor cauteloso: 71% buscam o menor preço e 61% trocariam de marca por promoção, com 82% das famílias endividadas e 29% com contas em atraso. O IPCA-15 de dezembro subiu 0,67%, com alimentos em +1,34%.",
+            "O decreto de 24/12 fixa o salário mínimo em R$ 1.743 a partir de 1º/1/2027, alta de 7,5% com ganho real de 2,5%, o que reforça a renda das classes C e D no início do ano. Em contrapartida, as recuperações judiciais seguem 24% acima de 2025."],
+    "acoes": [{"ico": "🏷️", "txt": "Planeje as liquidações de janeiro com foco em preço: 71% dos consumidores priorizam o menor valor."},
+              {"ico": "💰", "txt": "Ajuste sortimento e crediário ao mínimo de R$ 1.743, que passa a valer em 1º/1/2027."},
+              {"ico": "💳", "txt": "Revise limites de crédito: 29% das famílias têm contas em atraso."}]
+  },
+  "industria": {
+    "prov": "Mínimo sobe 7,5% e Selic segue em 13,75%: a folha de 2027 cabe na margem da indústria?",
+    "quote": "O decreto 13.219, publicado em 24/12, eleva o salário mínimo de R$ 1.621 para R$ 1.743 (+7,5%) a partir de 1º/1/2027.",
+    "edi": ["O reajuste do mínimo, com ganho real de 2,5%, eleva o piso de custos trabalhistas em 2027, num ambiente de Selic em 13,75% e IPCA-15 de 5,08% em 12 meses, acima do teto. O Focus de 21/12 projetava PIB de 0,60% em 2027.",
+            "A nova equipe de Trabuco, com Felipe Salto no Tesouro e Samuel Pessôa na SPE, foi bem recebida: o Ibovespa subiu 1,17% na semana encurtada, a 166.987 pontos. A PTAX subiu 0,37% a R$ 5,6779 em 24/12, e o minério de ferro segue na mínima de mais de quatro anos."],
+    "acoes": [{"ico": "👷", "txt": "Recalcule a folha de 2027 com o piso de R$ 1.743 e reajustes atrelados ao mínimo."},
+              {"ico": "🏦", "txt": "Planeje investimentos com Selic de 13,75% e próximo Copom só em 26–27/1/2027."},
+              {"ico": "🚢", "txt": "Exportadores: dólar perto de R$ 5,68 favorece contratos do 1º trimestre."}]
+  },
+  "servicos": {
+    "prov": "Mínimo de R$ 1.743 e passagens a +12,47%: o setor repassa custos sem perder demanda?",
+    "quote": "O salário mínimo sobe 7,5%, a R$ 1.743, em 1º/1/2027, com diária de R$ 58,10 e contribuição do MEI a R$ 87,15.",
+    "edi": ["Serviços intensivos em mão de obra, como alimentação fora de casa, limpeza e segurança, sentem primeiro o reajuste do mínimo, que soma INPC de 4,89% e ganho real de 2,5%. O IPCA-15 de dezembro já mostrou passagens aéreas em +12,47% e transportes em +0,78%.",
+            "A demanda de fim de ano segue firme: os aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1. A confiança do consumidor subiu a 84,0 em dezembro, mas a avaliação da situação atual caiu a 79,1."],
+    "acoes": [{"ico": "🧾", "txt": "Revise contratos de terceirização indexados ao mínimo antes de 1º/1/2027."},
+              {"ico": "🧑‍💼", "txt": "MEI: atualize o DAS para R$ 87,15 a partir de janeiro."},
+              {"ico": "✈️", "txt": "Turismo: venda pacotes de janeiro com a demanda de 8,5 milhões de passageiros no período."}]
+  },
+  "agro": {
+    "prov": "Mínimo mais alto e café em queda: a mão de obra da colheita de 2027 pesa mais na conta?",
+    "quote": "O preço médio do arábica caiu 23,7% e o do robusta 33,9% em 2026, até 21/12 (Cepea), enquanto o mínimo sobe 7,5% em janeiro.",
+    "edi": ["O salário mínimo de R$ 1.743 a partir de 1º/1/2027 eleva o custo da mão de obra rural, sobretudo em culturas intensivas como café e hortifrúti, num ano em que o café perdeu de 23,7% a 33,9% do preço médio.",
+            "Do lado da demanda, o reajuste reforça a renda para proteínas, que subiram 2,47% no IPCA-15 de dezembro. As exportações da agropecuária recuam 0,8% na parcial do mês, a US$ 3,59 bilhões, e o boi gordo segue perto de R$ 395/@."],
+    "acoes": [{"ico": "👨‍🌾", "txt": "Atualize o custo de produção de 2027 com o piso de R$ 1.743 para trabalhadores rurais."},
+              {"ico": "☕", "txt": "Cafeicultor: avalie travar parte da safra 2027/28 após queda de 23,7% no arábica."},
+              {"ico": "🐂", "txt": "Pecuarista: aproveite a renda maior no início de 2027 para negociar escalas com frigoríficos."}]
+  },
+  "construcao": {
+    "prov": "Mínimo de R$ 1.743 encarece a obra: dá para segurar o orçamento de 2027?",
+    "quote": "O salário mínimo sobe 7,5% em 1º/1/2027 e a Selic segue em 13,75%, com IPCA-15 de 5,08% em 12 meses.",
+    "edi": ["A mão de obra pesa nos custos da construção, e o reajuste do mínimo, com ganho real de 2,5%, tende a pressionar pisos e dissídios de 2027. O custo do metro quadrado (SINAPI) chegou a R$ 2.010 em novembro, com alta de 6,27% no ano.",
+            "Com a inflação acima do teto, o Focus de 21/12 projetava Selic de 12,75% só no fim de 2027. A renda maior das faixas do MCMV ajuda a demanda, mas a nova equipe do Tesouro, sob Felipe Salto, deve priorizar o ajuste fiscal."],
+    "acoes": [{"ico": "🏗️", "txt": "Reajuste orçamentos de 2027 incluindo o mínimo de R$ 1.743 nos custos de mão de obra."},
+              {"ico": "🏠", "txt": "Reavalie o enquadramento de compradores no MCMV com a renda corrigida pelo novo mínimo."},
+              {"ico": "🏛️", "txt": "Obras públicas: acompanhe o orçamento de 2027 sob a nova equipe do Tesouro."}]
+  }
+},
+"panorama": {"acoes": [
+  {"ico": "💰", "txt": "Decreto 13.219 (DOU, 24/12) fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5% com ganho real de 2,5%."},
+  {"ico": "🔥", "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5% (IBGE, 23/12)."},
+  {"ico": "💵", "txt": "Selic em 13,75%; B3 fechada em 24 e 25/12 e PTAX a R$ 5,6779 na véspera de Natal."},
+  {"ico": "🏛️", "txt": "Trabuco anuncia equipe: Salto no Tesouro, Pessôa na SPE e Santoro como nº 2; posse em janeiro."},
+  {"ico": "🎁", "txt": "CNC projeta Natal de R$ 103,7 bi, alta real de só 0,4%; e-commerce soma R$ 24,7 bi de 1º a 16/12 (Neotrust)."}
+]}}

@@ -1,5 +1,5 @@
 {
- "versao": 46,
+ "versao": 47,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -856,7 +856,9 @@
   "Ormuz": "combustiveis",
   "minério": "atividade",
   "ICC": "consumo",
-  "aeroportos": "atividade"
+  "aeroportos": "atividade",
+  "PTAX": "cambio",
+  "consoles": "ecommerce"
  },
  "leituras": [
   {
@@ -6264,7 +6266,13 @@
    "data": "2026-12-23",
    "semana": "2026-W52",
    "motivo": "palavras novas: ICC→consumo, aeroportos→atividade"
+  },
+  {
+   "versao": 47,
+   "data": "2026-12-25",
+   "semana": "2026-W52",
+   "motivo": "palavras novas: PTAX→cambio, consoles→ecommerce"
   }
  ],
- "atualizado_em": "2026-12-24T10:08:32.638026+00:00"
+ "atualizado_em": "2026-12-25T10:09:15.399143+00:00"
 }

@@ -64,5 +64,34 @@
         "tema materializou: inflacao"
       ]
     }
+  },
+  {
+    "data": "2026-12-25",
+    "em": "2026-12-25T10:09:25.088518+00:00",
+    "noticias_novas": 5,
+    "total_semana": 25,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,68",
+        "tema materializou: trabalho"
+      ],
+      "comercio": [
+        "tema materializou: trabalho",
+        "3 notícias novas no setor"
+      ],
+      "servicos": [
+        "tema materializou: trabalho"
+      ],
+      "industria": [
+        "tema materializou: trabalho"
+      ],
+      "construcao": [
+        "tema materializou: trabalho"
+      ],
+      "agro": [
+        "tema materializou: trabalho"
+      ]
+    }
   }
 ]

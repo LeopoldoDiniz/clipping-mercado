@@ -338,6 +338,93 @@
           "url": "https://mercadoeconsumo.com.br/23/12/2026/ecommerce/shopee-mercado-livre-e-tiktok-shop-lideram-ranking-de-marcas-de-varejo-mais-comentadas/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "Decreto 13.219 fixa salário mínimo de R$ 1.743 a partir de 1º/1/2027",
+      "texto": "Publicado no DOU em 24/12, o reajuste de R$ 122 (7,5%) soma INPC de 4,89% e ganho real de 2,5%; diária vai a R$ 58,10 e contribuição do MEI, a R$ 87,15.",
+      "palavra": "salário-mínimo",
+      "fontes": [
+        {
+          "nome": "Acre Jornal",
+          "url": "https://acrejornal.com/governo-lula-publica-decreto-com-novo-salario-minimo-de-r-1-743-para-2027/"
+        },
+        {
+          "nome": "Terra Brasil Notícias",
+          "url": "https://terrabrasilnoticias.com/2026/12/governo-lula-publica-decreto-com-novo-salario-minimo-para-2027/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "B3 fecha em 24 e 25/12; PTAX sobe 0,37% a R$ 5,6779 na véspera de Natal",
+      "texto": "Bolsa volta na segunda (28) após Ibovespa subir 1,17% na semana encurtada, a 166.987 pontos; BC publicou PTAX de 24/12 em horário diferenciado.",
+      "palavra": "PTAX",
+      "tema": "cambio",
+      "fontes": [
+        {
+          "nome": "Times Brasil",
+          "url": "https://timesbrasil.com.br/investimentos/bolsa/b3-fechada-natal-ibovespa-dolar-selic-dezembro-2026/"
+        },
+        {
+          "nome": "Piranot",
+          "url": "https://www.piranot.com.br/2026/12/24/noticias/economia/dolar-ptax-fecha-em-r-56779-nesta-quinta-feira-24-12-2026-veja-a/"
+        },
+        {
+          "nome": "Paraná Shop",
+          "url": "https://www.paranashop.com.br/post/bolsa-na-semana-24-12-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "ecommerce"
+      ],
+      "titulo": "Neotrust: vendas online de consoles sobem 74% e somam R$ 658 milhões de 1º a 16/12",
+      "texto": "E-commerce total movimentou R$ 24,7 bi no período (+14,8%), com 95,7 mi de pedidos e preço médio por produto 5,8% menor; projeção para dezembro é R$ 39,8 bi (+14,5%).",
+      "palavra": "consoles",
+      "tema": "ecommerce",
+      "fontes": [
+        {
+          "nome": "Central Xbox",
+          "url": "https://centralxbox.com.br/2026/12/24/natal-dos-gamers-vendas-de-consoles-crescem-74-e-movimentam-r-658-milhoes-no-brasil/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio",
+        "ecommerce"
+      ],
+      "titulo": "CNC projeta R$ 103,7 bilhões em vendas de Natal, alta real de apenas 0,4%",
+      "texto": "Itens mais procurados devem custar 7,1% mais; projeção de e-commerce no Natal é R$ 33,34 bi (+24,3%) e vagas temporárias caem em 1,5 mil ante 2025.",
+      "palavra": "Natal",
+      "fontes": [
+        {
+          "nome": "Tribuna do Agreste",
+          "url": "https://www.tribunadoagreste.com.br/geral/2026/12/24/1052573-varejo-projeta-r-1037-bilhoes-em-vendas-no-natal-de-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio"
+      ],
+      "titulo": "Com famílias endividadas, 71% dos consumidores buscam menor preço no fim de ano",
+      "texto": "Pesquisa citada em 24/12: 61% trocariam de marca por promoção e 44% preferem crédito; 82% das famílias estão endividadas e 29% têm contas em atraso.",
+      "palavra": "consumidor",
+      "fontes": [
+        {
+          "nome": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/24/12/2026/noticias-varejo/com-alto-endividamento-71-dos-consumidores-procuram-precos-mais-baixos-neste-fim-de-ano/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -414,7 +501,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 24/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 25/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -434,9 +521,9 @@
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,66",
-      "cor": "down",
-      "sub": "Dólar PTAX venda · BCB · 23/12/2026",
+      "valor": "R$ 5,68",
+      "cor": "up",
+      "sub": "Dólar PTAX venda · BCB · 24/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -526,131 +613,131 @@
     "panorama": {
       "acoes": [
         {
+          "ico": "💰",
+          "txt": "Decreto 13.219 (DOU, 24/12) fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5% com ganho real de 2,5%."
+        },
+        {
           "ico": "🔥",
           "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5% (IBGE, 23/12)."
         },
         {
-          "ico": "🏛️",
-          "txt": "Trabuco anuncia equipe: Salto no Tesouro, Pessôa na SPE, Santoro como nº 2 e Laura Carvalho em Reformas."
-        },
-        {
           "ico": "💵",
-          "txt": "Selic em 13,75%; Ibovespa sobe 0,63% a 166.987 pontos e dólar recua a R$ 5,6476 em 23/12."
+          "txt": "Selic em 13,75%; B3 fechada em 24 e 25/12 e PTAX a R$ 5,6779 na véspera de Natal."
         },
         {
-          "ico": "🛍️",
-          "txt": "ICVA do 12/12 sobe 58,6%, maior alta entre as datas espelhadas de 2026 (Cielo)."
+          "ico": "🏛️",
+          "txt": "Trabuco anuncia equipe: Salto no Tesouro, Pessôa na SPE e Santoro como nº 2; posse em janeiro."
         },
         {
-          "ico": "🛢️",
-          "txt": "Petrobras estende a 30/6/2027 o prazo de paridade; diesel R$ 2,28/litro abaixo da importação."
+          "ico": "🎁",
+          "txt": "CNC projeta Natal de R$ 103,7 bi, alta real de só 0,4%; e-commerce soma R$ 24,7 bi de 1º a 16/12 (Neotrust)."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "Inflação de 5,08% e Selic de 13,75%: a equipe de Trabuco muda o custo de capital de 2027?",
-        "quote": "O IPCA-15 de dezembro acumulou 5,08% em 12 meses, a maior taxa desde setembro de 2025, com energia residencial em alta de 1,39%.",
+        "prov": "Mínimo sobe 7,5% e Selic segue em 13,75%: a folha de 2027 cabe na margem da indústria?",
+        "quote": "O decreto 13.219, publicado em 24/12, eleva o salário mínimo de R$ 1.621 para R$ 1.743 (+7,5%) a partir de 1º/1/2027.",
         "edi": [
-          "A prévia da inflação acima do teto reduz o espaço para corte de juros; o Focus de 21/12 já projetava PIB de 0,60% em 2027. Trabuco anunciou em 23/12 Felipe Salto no Tesouro e Samuel Pessôa na Política Econômica, nomes associados ao ajuste fiscal, e o Ibovespa subiu 0,63%, a 166.987 pontos.",
-          "As exportações da indústria extrativa sobem 46,8% e as da transformação 9,1% na parcial de dezembro (Secex), enquanto o minério de ferro está na mínima de mais de quatro anos. O dólar recuou a R$ 5,6476 em 23/12."
+          "O reajuste do mínimo, com ganho real de 2,5%, eleva o piso de custos trabalhistas em 2027, num ambiente de Selic em 13,75% e IPCA-15 de 5,08% em 12 meses, acima do teto. O Focus de 21/12 projetava PIB de 0,60% em 2027.",
+          "A nova equipe de Trabuco, com Felipe Salto no Tesouro e Samuel Pessôa na SPE, foi bem recebida: o Ibovespa subiu 1,17% na semana encurtada, a 166.987 pontos. A PTAX subiu 0,37% a R$ 5,6779 em 24/12, e o minério de ferro segue na mínima de mais de quatro anos."
         ],
         "acoes": [
           {
-            "ico": "⚡",
-            "txt": "Revise contratos de energia: a conta residencial subiu 1,39% na prévia de dezembro."
+            "ico": "👷",
+            "txt": "Recalcule a folha de 2027 com o piso de R$ 1.743 e reajustes atrelados ao mínimo."
           },
           {
             "ico": "🏦",
-            "txt": "Planeje investimentos de 2027 com Selic de 13,75% e sem corte rápido à vista."
+            "txt": "Planeje investimentos com Selic de 13,75% e próximo Copom só em 26–27/1/2027."
           },
           {
             "ico": "🚢",
-            "txt": "Exportadores de manufaturados: aproveite o dólar perto de R$ 5,65 para fechar contratos do 1º trimestre."
+            "txt": "Exportadores: dólar perto de R$ 5,68 favorece contratos do 1º trimestre."
           }
         ]
       },
       "comercio": {
-        "prov": "Alimentos sobem 1,34% na prévia de dezembro: o Natal vai caber no orçamento das famílias?",
-        "quote": "O IPCA-15 subiu 0,67% em dezembro e chegou a 5,08% em 12 meses, acima do teto de 4,5% da meta (IBGE, 23/12).",
+        "prov": "Mínimo de R$ 1.743 chega em janeiro: o varejo recupera em 2027 o que o Natal de 0,4% não trouxe?",
+        "quote": "A CNC projeta R$ 103,7 bilhões em vendas de Natal, alta real de apenas 0,4%, com os itens mais procurados 7,1% mais caros.",
         "edi": [
-          "A prévia da inflação acelerou de 0,22% em novembro para 0,67% em dezembro, com alimentação e bebidas em alta de 1,34% (tomate +16,52%, carnes +2,47%). A Situação Atual da confiança do consumidor caiu a 79,1, menor nível desde fevereiro de 2024 (FGV, 22/12).",
-          "O ICVA da Cielo mostrou faturamento 58,6% maior no 12/12, com lojas físicas em +67,1%, mas o dado é nominal e a data caiu num sábado. Há 8.745 empresas em recuperação judicial em dezembro, 24% acima de 2025, e a pressão dos marketplaces segue sobre o varejo tradicional."
+          "O Natal de 2026 fecha com projeção de crescimento real quase nulo e consumidor cauteloso: 71% buscam o menor preço e 61% trocariam de marca por promoção, com 82% das famílias endividadas e 29% com contas em atraso. O IPCA-15 de dezembro subiu 0,67%, com alimentos em +1,34%.",
+          "O decreto de 24/12 fixa o salário mínimo em R$ 1.743 a partir de 1º/1/2027, alta de 7,5% com ganho real de 2,5%, o que reforça a renda das classes C e D no início do ano. Em contrapartida, as recuperações judiciais seguem 24% acima de 2025."
         ],
         "acoes": [
           {
-            "ico": "🛒",
-            "txt": "Supermercados: reforce ofertas de proteínas e hortifrúti alternativos com tomate a +16,52% na prévia."
+            "ico": "🏷️",
+            "txt": "Planeje as liquidações de janeiro com foco em preço: 71% dos consumidores priorizam o menor valor."
           },
           {
-            "ico": "🎁",
-            "txt": "Planeje liquidações de janeiro com a confiança na situação atual no menor nível desde fev/2024."
+            "ico": "💰",
+            "txt": "Ajuste sortimento e crediário ao mínimo de R$ 1.743, que passa a valer em 1º/1/2027."
           },
           {
             "ico": "💳",
-            "txt": "Revise o crédito a clientes: recuperações judiciais sobem 24% no ano."
+            "txt": "Revise limites de crédito: 29% das famílias têm contas em atraso."
           }
         ]
       },
       "servicos": {
-        "prov": "Passagens aéreas sobem 12,47% na prévia: a demanda de fim de ano aguenta o preço?",
-        "quote": "Os aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1, e as passagens subiram 12,47% no IPCA-15 de dezembro.",
+        "prov": "Mínimo de R$ 1.743 e passagens a +12,47%: o setor repassa custos sem perder demanda?",
+        "quote": "O salário mínimo sobe 7,5%, a R$ 1.743, em 1º/1/2027, com diária de R$ 58,10 e contribuição do MEI a R$ 87,15.",
         "edi": [
-          "O IPCA-15 de dezembro subiu 0,67%, com transportes em +0,78% puxados pelas passagens aéreas e habitação em +0,65%. A inflação em 12 meses chegou a 5,08%, acima do teto da meta.",
-          "A confiança do consumidor subiu a 84,0 em dezembro, com expectativas no maior nível desde julho (88,2), mas a avaliação da situação atual caiu a 79,1. O PMS de outubro recuou 0,3%, com alta de 1,2% no ano."
+          "Serviços intensivos em mão de obra, como alimentação fora de casa, limpeza e segurança, sentem primeiro o reajuste do mínimo, que soma INPC de 4,89% e ganho real de 2,5%. O IPCA-15 de dezembro já mostrou passagens aéreas em +12,47% e transportes em +0,78%.",
+          "A demanda de fim de ano segue firme: os aeroportos devem receber mais de 8,5 milhões de passageiros entre 19/12 e 5/1. A confiança do consumidor subiu a 84,0 em dezembro, mas a avaliação da situação atual caiu a 79,1."
         ],
         "acoes": [
           {
+            "ico": "🧾",
+            "txt": "Revise contratos de terceirização indexados ao mínimo antes de 1º/1/2027."
+          },
+          {
+            "ico": "🧑‍💼",
+            "txt": "MEI: atualize o DAS para R$ 87,15 a partir de janeiro."
+          },
+          {
             "ico": "✈️",
-            "txt": "Turismo: ofereça pacotes para janeiro e fevereiro com a passagem aérea em alta de 12,47%."
-          },
-          {
-            "ico": "🍽️",
-            "txt": "Bares e restaurantes: reveja cardápios com alimentos a +1,34% na prévia."
-          },
-          {
-            "ico": "📊",
-            "txt": "Prestadores de serviço: inclua inflação de 5% nos reajustes de contratos de 2027."
+            "txt": "Turismo: venda pacotes de janeiro com a demanda de 8,5 milhões de passageiros no período."
           }
         ]
       },
       "agro": {
-        "prov": "Café despenca em 2026 e a carne sobe no varejo: onde está a margem do produtor?",
-        "quote": "O preço médio do arábica caiu 23,7% e o do robusta 33,9% em 2026, até 21/12 (Cepea).",
+        "prov": "Mínimo mais alto e café em queda: a mão de obra da colheita de 2027 pesa mais na conta?",
+        "quote": "O preço médio do arábica caiu 23,7% e o do robusta 33,9% em 2026, até 21/12 (Cepea), enquanto o mínimo sobe 7,5% em janeiro.",
         "edi": [
-          "A safra recorde de arábica e a colheita recorde de robusta no Vietnã derrubaram os preços do café, embora as exportações tenham tido recordes mensais em agosto e outubro. No varejo, as carnes subiram 2,47% no IPCA-15 de dezembro e alimentação e bebidas, 1,34%.",
-          "As exportações da agropecuária recuam 0,8% na parcial de dezembro, a US$ 3,59 bilhões (Secex). O boi gordo estava a R$ 394,60/@ em 21/12, com escalas cheias até o Natal, e a carcaça suína acumulava alta de 7,13% no mês."
+          "O salário mínimo de R$ 1.743 a partir de 1º/1/2027 eleva o custo da mão de obra rural, sobretudo em culturas intensivas como café e hortifrúti, num ano em que o café perdeu de 23,7% a 33,9% do preço médio.",
+          "Do lado da demanda, o reajuste reforça a renda para proteínas, que subiram 2,47% no IPCA-15 de dezembro. As exportações da agropecuária recuam 0,8% na parcial do mês, a US$ 3,59 bilhões, e o boi gordo segue perto de R$ 395/@."
         ],
         "acoes": [
+          {
+            "ico": "👨‍🌾",
+            "txt": "Atualize o custo de produção de 2027 com o piso de R$ 1.743 para trabalhadores rurais."
+          },
           {
             "ico": "☕",
             "txt": "Cafeicultor: avalie travar parte da safra 2027/28 após queda de 23,7% no arábica."
           },
           {
             "ico": "🐂",
-            "txt": "Pecuarista: acompanhe o repasse ao varejo, com carnes a +2,47% na prévia de dezembro."
-          },
-          {
-            "ico": "💵",
-            "txt": "Exportador: dólar a R$ 5,65 ainda favorece vendas antecipadas da safra 2026/27."
+            "txt": "Pecuarista: aproveite a renda maior no início de 2027 para negociar escalas com frigoríficos."
           }
         ]
       },
       "construcao": {
-        "prov": "Inflação acima do teto adia o corte da Selic: o MCMV vira o principal motor de 2027?",
-        "quote": "A habitação subiu 0,65% no IPCA-15 de dezembro, com energia residencial em +1,39%, e o índice acumulou 5,08% em 12 meses.",
+        "prov": "Mínimo de R$ 1.743 encarece a obra: dá para segurar o orçamento de 2027?",
+        "quote": "O salário mínimo sobe 7,5% em 1º/1/2027 e a Selic segue em 13,75%, com IPCA-15 de 5,08% em 12 meses.",
         "edi": [
-          "Com a prévia da inflação acima do teto de 4,5%, o espaço para corte da Selic de 13,75% fica menor, e o Focus de 21/12 projetava a taxa em 12,75% só no fim de 2027. O custo do metro quadrado (SINAPI) chegou a R$ 2.010 em novembro, com alta de 6,27% no ano.",
-          "A nova equipe da Fazenda, anunciada em 23/12 com Felipe Salto no Tesouro, tende a priorizar o ajuste fiscal, o que pode limitar novas verbas para obras públicas. O INCC subiu 0,19% em novembro e acumula 6,43% no ano."
+          "A mão de obra pesa nos custos da construção, e o reajuste do mínimo, com ganho real de 2,5%, tende a pressionar pisos e dissídios de 2027. O custo do metro quadrado (SINAPI) chegou a R$ 2.010 em novembro, com alta de 6,27% no ano.",
+          "Com a inflação acima do teto, o Focus de 21/12 projetava Selic de 12,75% só no fim de 2027. A renda maior das faixas do MCMV ajuda a demanda, mas a nova equipe do Tesouro, sob Felipe Salto, deve priorizar o ajuste fiscal."
         ],
         "acoes": [
           {
             "ico": "🏗️",
-            "txt": "Priorize lançamentos no MCMV, menos sensível à Selic de 13,75%."
+            "txt": "Reajuste orçamentos de 2027 incluindo o mínimo de R$ 1.743 nos custos de mão de obra."
           },
           {
-            "ico": "📑",
-            "txt": "Reajuste orçamentos de 2027 com custo do m² a +6,27% no ano."
+            "ico": "🏠",
+            "txt": "Reavalie o enquadramento de compradores no MCMV com a renda corrigida pelo novo mínimo."
           },
           {
             "ico": "🏛️",
@@ -713,14 +800,15 @@
       ]
     },
     "cambio": {
-      "tipo": "oportunidade",
+      "tipo": "risco",
       "status": "monitorar",
-      "texto": "Ibovespa sobe 0,63% a 166.987 pontos e dólar recua a R$ 5,6476 em 23/12, após anúncio da equipe econômica.",
+      "texto": "PTAX sobe 0,37% a R$ 5,6779 em 24/12, com B3 fechada até 28/12 após Ibovespa +1,17% na semana.",
       "fontes": [
         "SpaceMoney",
         "InfoMoney",
         "Money Times",
-        "Canal Rural"
+        "Canal Rural",
+        "Piranot"
       ]
     },
     "exterior": {
@@ -741,14 +829,15 @@
       ]
     },
     "consumo": {
-      "tipo": "oportunidade",
+      "tipo": "risco",
       "status": "em_curso",
-      "texto": "ICVA do 12/12 sobe 58,6% (físico +67,1%), mas IPCA-15 de alimentos a 1,34% pressiona o orçamento no Natal.",
+      "texto": "CNC vê Natal com alta real de só 0,4% (R$ 103,7 bi); 71% dos consumidores buscam menor preço e 29% das famílias têm contas atrasadas.",
       "fontes": [
         "BPMoney",
         "TV Sim Brasil",
         "Mercado & Consumo",
-        "InfoMoney"
+        "InfoMoney",
+        "Tribuna do Agreste"
       ]
     },
     "fiscal": {
@@ -764,10 +853,11 @@
     "ecommerce": {
       "tipo": "oportunidade",
       "status": "em_curso",
-      "texto": "Shopee (63%), Mercado Livre (49%) e TikTok Shop (31%) lideram menções de varejo no período de Natal (YouGov); ICVA online do 12/12 +24,1%.",
+      "texto": "Neotrust: e-commerce soma R$ 24,7 bi de 1º a 16/12 (+14,8%), consoles +74%; projeção de R$ 39,8 bi em dezembro.",
       "fontes": [
         "TV Sim Brasil",
-        "Mercado & Consumo"
+        "Mercado & Consumo",
+        "Central Xbox"
       ]
     },
     "inflacao": {
@@ -777,13 +867,21 @@
       "fontes": [
         "InfoMoney"
       ]
+    },
+    "trabalho": {
+      "tipo": "oportunidade",
+      "status": "materializado",
+      "texto": "Decreto de 24/12 fixa mínimo de R$ 1.743 em 2027 (+7,5%, ganho real de 2,5%), reforçando a renda das famílias.",
+      "fontes": [
+        "Acre Jornal"
+      ]
     }
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 24/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 25/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,66|Dólar PTAX venda · BCB · 23/12/2026",
+    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 24/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
     "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",

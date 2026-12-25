@@ -11017,6 +11017,49 @@
     "setores": [
      "ecommerce"
     ]
+   },
+   {
+    "titulo": "Decreto 13.219 fixa salário mínimo de R$ 1.743 a partir de 1º/1/2027",
+    "palavra": "salário-mínimo",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "B3 fecha em 24 e 25/12; PTAX sobe 0,37% a R$ 5,6779 na véspera de Natal",
+    "palavra": "PTAX",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Neotrust: vendas online de consoles sobem 74% e somam R$ 658 milhões de 1º a 16/12",
+    "palavra": "consoles",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "CNC projeta R$ 103,7 bilhões em vendas de Natal, alta real de apenas 0,4%",
+    "palavra": "Natal",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Com famílias endividadas, 71% dos consumidores buscam menor preço no fim de ano",
+    "palavra": "consumidor",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
    }
   ]
  }
