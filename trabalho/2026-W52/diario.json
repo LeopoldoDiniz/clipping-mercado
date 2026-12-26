@@ -93,5 +93,22 @@
         "tema materializou: trabalho"
       ]
     }
+  },
+  {
+    "data": "2026-12-26",
+    "em": "2026-12-26T10:08:52.377059+00:00",
+    "noticias_novas": 2,
+    "total_semana": 27,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a."
+      ],
+      "ecommerce": [
+        "tema materializou: ecommerce"
+      ],
+      "comercio": [
+        "tema materializou: ecommerce"
+      ]
+    }
   }
 ]

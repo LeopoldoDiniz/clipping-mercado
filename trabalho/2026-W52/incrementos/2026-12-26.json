@@ -1,0 +1,17 @@
+{
+  "clipping": [
+    {"setores": ["ecommerce"], "titulo": "Semana do Natal movimenta R$ 8,96 bilhões no e-commerce, alta de 23,5%",
+     "texto": "Confi/Neotrust: vendas online de 17 a 23/12 somam R$ 8,96 bi (+23,5%), 64,5 milhões de produtos; de 1º a 23/12 o acumulado chega a R$ 33,39 bi (+15,9%).",
+     "palavra": "e-commerce",
+     "fontes": [{"nome": "Forbes Brasil", "url": "https://forbes.com.br/forbes-money/2026/12/semana-do-natal-movimenta-r-896-bilhoes-no-e-commerce-brasileiro-alta-de-235/"}]},
+    {"setores": ["transversal", "industria"], "titulo": "Guarda Revolucionária do Irã ameaça paralisar petróleo e gás do Oriente Médio por até três anos",
+     "texto": "Em mensagem de Natal (25/12), Irã ameaça parar até 25 milhões de barris/dia se voltar a ser atacado; Brent fechou a US$ 93 em 22/12.",
+     "palavra": "Irã", "tema": "combustiveis",
+     "fontes": [{"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/25/ira-ameaca-parar-petroleo-gas-oriente-medio-3-anos"}]}
+  ],
+  "leituras_temas": {
+    "ecommerce": {"tipo": "oportunidade", "status": "materializado", "texto": "Confi/Neotrust: semana do Natal (17 a 23/12) fatura R$ 8,96 bi (+23,5%); dezembro acumula R$ 33,39 bi até 23/12 (+15,9%).", "fontes": ["Forbes Brasil"]},
+    "combustiveis": {"tipo": "risco", "status": "em_curso", "texto": "Irã ameaça em 25/12 parar 25 mi barris/dia por até 3 anos se atacado; Brent a US$ 93 em 22/12 e diesel sem reajuste.", "fontes": ["TV Sim Brasil"]}
+  },
+  "novos_temas": []
+}

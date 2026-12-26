@@ -1,0 +1,36 @@
+{"setores": {
+  "ecommerce": {
+    "prov": "A semana do Natal cresceu 23,5% no online: como manter o ritmo nas trocas e no réveillon?",
+    "quote": "Segundo a Confi/Neotrust, o e-commerce faturou R$ 8,96 bilhões de 17 a 23/12, alta de 23,5% sobre a mesma semana de 2025.",
+    "edi": [
+      "A reta final do Natal confirmou o online como canal de crescimento: foram 64,5 milhões de produtos vendidos na semana de 17 a 23/12 (+23,2%), com tíquete médio estável em R$ 138,91 por item. De 1º a 23/12, o setor soma R$ 33,39 bilhões, alta de 15,9%, depois de consoles avançarem 74% na primeira quinzena.",
+      "O crescimento veio de volume, não de preço, num ambiente de Selic em 13,75% e consumidor endividado. A partir de 26/12, entram as trocas e devoluções: nas compras online, o direito de arrependimento é de sete dias a partir do recebimento."
+    ],
+    "acoes": [
+      {"ico": "🔄", "txt": "Simplifique trocas e devoluções do Natal: o arrependimento online vale por sete dias após a entrega."},
+      {"ico": "📦", "txt": "Reponha estoque dos itens que giraram na semana do Natal para as ofertas de réveillon e janeiro."},
+      {"ico": "🎯", "txt": "Use a base de compradores de dezembro para campanhas de recompra com frete grátis."}
+    ]
+  },
+  "comercio": {
+    "prov": "O online cresceu 23,5% na semana do Natal: a loja física recupera parte disso nas trocas?",
+    "quote": "O e-commerce faturou R$ 8,96 bilhões de 17 a 23/12 (+23,5%, Confi/Neotrust), enquanto a CNC projeta alta real de só 0,4% no Natal do varejo total.",
+    "edi": [
+      "O contraste do Natal de 2026 está entre canais: o online acumula R$ 33,39 bilhões em dezembro até 23/12 (+15,9%), enquanto a CNC projeta R$ 103,7 bilhões para o varejo como um todo, com ganho real de 0,4%. Com 82% das famílias endividadas e 71% dos consumidores buscando o menor preço, a disputa por fatia se acirra.",
+      "O decreto de 24/12 fixa o salário mínimo em R$ 1.743 a partir de 1º/1/2027 (+7,5%). A partir de 26/12, a troca de presentes em loja física depende da política de cada estabelecimento, uma chance de converter visitas em nova venda."
+    ],
+    "acoes": [
+      {"ico": "🔄", "txt": "Transforme a troca de presentes em venda adicional, com vitrine de novidades perto do caixa."},
+      {"ico": "🛒", "txt": "Integre retirada e troca de compras online na loja para captar o fluxo do digital."},
+      {"ico": "💰", "txt": "Ajuste sortimento e crediário ao mínimo de R$ 1.743, que passa a valer em 1º/1/2027."}
+    ]
+  }
+ },
+ "panorama": {"acoes": [
+   {"ico": "💵", "txt": "Selic em 13,75% a.a. (BCB, 26/12); B3 volta a operar em 28/12 após PTAX de R$ 5,6779 em 24/12."},
+   {"ico": "🛒", "txt": "E-commerce fatura R$ 8,96 bi na semana do Natal (+23,5%) e R$ 33,39 bi em dezembro até 23/12 (Neotrust)."},
+   {"ico": "🛢️", "txt": "Irã ameaça em 25/12 parar petróleo e gás do Oriente Médio por até 3 anos; Brent a US$ 93 em 22/12."},
+   {"ico": "💰", "txt": "Decreto 13.219 fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5% com ganho real de 2,5%."},
+   {"ico": "🔥", "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5%."}
+ ]}
+}

@@ -1,26 +1,14 @@
 {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "setores": {
     "panorama": [
-      "indicador SELIC atualizado: 13,75% a.a.",
-      "indicador Câmbio (US$) atualizado: R$ 5,68",
-      "tema materializou: trabalho"
+      "indicador SELIC atualizado: 13,75% a.a."
+    ],
+    "ecommerce": [
+      "tema materializou: ecommerce"
     ],
     "comercio": [
-      "tema materializou: trabalho",
-      "3 notícias novas no setor"
-    ],
-    "servicos": [
-      "tema materializou: trabalho"
-    ],
-    "industria": [
-      "tema materializou: trabalho"
-    ],
-    "construcao": [
-      "tema materializou: trabalho"
-    ],
-    "agro": [
-      "tema materializou: trabalho"
+      "tema materializou: ecommerce"
     ]
   }
 }

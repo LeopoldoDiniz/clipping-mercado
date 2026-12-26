@@ -425,6 +425,36 @@
           "url": "https://mercadoeconsumo.com.br/24/12/2026/noticias-varejo/com-alto-endividamento-71-dos-consumidores-procuram-precos-mais-baixos-neste-fim-de-ano/"
         }
       ]
+    },
+    {
+      "setores": [
+        "ecommerce"
+      ],
+      "titulo": "Semana do Natal movimenta R$ 8,96 bilhões no e-commerce, alta de 23,5%",
+      "texto": "Confi/Neotrust: vendas online de 17 a 23/12 somam R$ 8,96 bi (+23,5%), 64,5 milhões de produtos; de 1º a 23/12 o acumulado chega a R$ 33,39 bi (+15,9%).",
+      "palavra": "e-commerce",
+      "fontes": [
+        {
+          "nome": "Forbes Brasil",
+          "url": "https://forbes.com.br/forbes-money/2026/12/semana-do-natal-movimenta-r-896-bilhoes-no-e-commerce-brasileiro-alta-de-235/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Guarda Revolucionária do Irã ameaça paralisar petróleo e gás do Oriente Médio por até três anos",
+      "texto": "Em mensagem de Natal (25/12), Irã ameaça parar até 25 milhões de barris/dia se voltar a ser atacado; Brent fechou a US$ 93 em 22/12.",
+      "palavra": "Irã",
+      "tema": "combustiveis",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/25/ira-ameaca-parar-petroleo-gas-oriente-medio-3-anos"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -501,7 +531,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 25/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 26/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -613,24 +643,24 @@
     "panorama": {
       "acoes": [
         {
+          "ico": "💵",
+          "txt": "Selic em 13,75% a.a. (BCB, 26/12); B3 volta a operar em 28/12 após PTAX de R$ 5,6779 em 24/12."
+        },
+        {
+          "ico": "🛒",
+          "txt": "E-commerce fatura R$ 8,96 bi na semana do Natal (+23,5%) e R$ 33,39 bi em dezembro até 23/12 (Neotrust)."
+        },
+        {
+          "ico": "🛢️",
+          "txt": "Irã ameaça em 25/12 parar petróleo e gás do Oriente Médio por até 3 anos; Brent a US$ 93 em 22/12."
+        },
+        {
           "ico": "💰",
-          "txt": "Decreto 13.219 (DOU, 24/12) fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5% com ganho real de 2,5%."
+          "txt": "Decreto 13.219 fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5% com ganho real de 2,5%."
         },
         {
           "ico": "🔥",
-          "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5% (IBGE, 23/12)."
-        },
-        {
-          "ico": "💵",
-          "txt": "Selic em 13,75%; B3 fechada em 24 e 25/12 e PTAX a R$ 5,6779 na véspera de Natal."
-        },
-        {
-          "ico": "🏛️",
-          "txt": "Trabuco anuncia equipe: Salto no Tesouro, Pessôa na SPE e Santoro como nº 2; posse em janeiro."
-        },
-        {
-          "ico": "🎁",
-          "txt": "CNC projeta Natal de R$ 103,7 bi, alta real de só 0,4%; e-commerce soma R$ 24,7 bi de 1º a 16/12 (Neotrust)."
+          "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5%."
         }
       ]
     },
@@ -658,24 +688,24 @@
         ]
       },
       "comercio": {
-        "prov": "Mínimo de R$ 1.743 chega em janeiro: o varejo recupera em 2027 o que o Natal de 0,4% não trouxe?",
-        "quote": "A CNC projeta R$ 103,7 bilhões em vendas de Natal, alta real de apenas 0,4%, com os itens mais procurados 7,1% mais caros.",
+        "prov": "O online cresceu 23,5% na semana do Natal: a loja física recupera parte disso nas trocas?",
+        "quote": "O e-commerce faturou R$ 8,96 bilhões de 17 a 23/12 (+23,5%, Confi/Neotrust), enquanto a CNC projeta alta real de só 0,4% no Natal do varejo total.",
         "edi": [
-          "O Natal de 2026 fecha com projeção de crescimento real quase nulo e consumidor cauteloso: 71% buscam o menor preço e 61% trocariam de marca por promoção, com 82% das famílias endividadas e 29% com contas em atraso. O IPCA-15 de dezembro subiu 0,67%, com alimentos em +1,34%.",
-          "O decreto de 24/12 fixa o salário mínimo em R$ 1.743 a partir de 1º/1/2027, alta de 7,5% com ganho real de 2,5%, o que reforça a renda das classes C e D no início do ano. Em contrapartida, as recuperações judiciais seguem 24% acima de 2025."
+          "O contraste do Natal de 2026 está entre canais: o online acumula R$ 33,39 bilhões em dezembro até 23/12 (+15,9%), enquanto a CNC projeta R$ 103,7 bilhões para o varejo como um todo, com ganho real de 0,4%. Com 82% das famílias endividadas e 71% dos consumidores buscando o menor preço, a disputa por fatia se acirra.",
+          "O decreto de 24/12 fixa o salário mínimo em R$ 1.743 a partir de 1º/1/2027 (+7,5%). A partir de 26/12, a troca de presentes em loja física depende da política de cada estabelecimento, uma chance de converter visitas em nova venda."
         ],
         "acoes": [
           {
-            "ico": "🏷️",
-            "txt": "Planeje as liquidações de janeiro com foco em preço: 71% dos consumidores priorizam o menor valor."
+            "ico": "🔄",
+            "txt": "Transforme a troca de presentes em venda adicional, com vitrine de novidades perto do caixa."
+          },
+          {
+            "ico": "🛒",
+            "txt": "Integre retirada e troca de compras online na loja para captar o fluxo do digital."
           },
           {
             "ico": "💰",
             "txt": "Ajuste sortimento e crediário ao mínimo de R$ 1.743, que passa a valer em 1º/1/2027."
-          },
-          {
-            "ico": "💳",
-            "txt": "Revise limites de crédito: 29% das famílias têm contas em atraso."
           }
         ]
       },
@@ -746,24 +776,24 @@
         ]
       },
       "ecommerce": {
-        "prov": "O online lidera os canais de Natal: seu frete e seu estoque aguentam a última semana?",
-        "quote": "Sites, apps e marketplaces são o canal preferido de 64,4% de quem vai presentear no Natal, segundo pesquisa do Reclame Aqui divulgada em 20/12.",
+        "prov": "A semana do Natal cresceu 23,5% no online: como manter o ritmo nas trocas e no réveillon?",
+        "quote": "Segundo a Confi/Neotrust, o e-commerce faturou R$ 8,96 bilhões de 17 a 23/12, alta de 23,5% sobre a mesma semana de 2025.",
         "edi": [
-          "A pesquisa do Reclame Aqui mostra o online à frente das lojas físicas (25,6%) e das vendas por redes sociais (26,7%), mas com a decisão adiada: 76,7% ainda não fecharam as compras e 33,1% devem comprar entre 21 e 23/12, perto do limite de entrega antes do Natal. A Abiacom projeta R$ 33,34 bilhões no e-commerce entre a Black Friday e o Natal, com tíquete médio menor.",
-          "O varejo total caiu 2,9% em novembro (Stone). A Câmara pautou para 21/12 o marco legal da IA, que obriga a IA generativa a remunerar autores; o texto volta ao Senado se for aprovado."
+          "A reta final do Natal confirmou o online como canal de crescimento: foram 64,5 milhões de produtos vendidos na semana de 17 a 23/12 (+23,2%), com tíquete médio estável em R$ 138,91 por item. De 1º a 23/12, o setor soma R$ 33,39 bilhões, alta de 15,9%, depois de consoles avançarem 74% na primeira quinzena.",
+          "O crescimento veio de volume, não de preço, num ambiente de Selic em 13,75% e consumidor endividado. A partir de 26/12, entram as trocas e devoluções: nas compras online, o direito de arrependimento é de sete dias a partir do recebimento."
         ],
         "acoes": [
           {
-            "ico": "🚚",
-            "txt": "Divulgue com clareza o último dia de compra com entrega antes do Natal."
-          },
-          {
-            "ico": "🎁",
-            "txt": "Destaque retirada em loja e vale-presente digital para quem comprar depois de 23/12."
+            "ico": "🔄",
+            "txt": "Simplifique trocas e devoluções do Natal: o arrependimento online vale por sete dias após a entrega."
           },
           {
             "ico": "📦",
-            "txt": "Priorize estoque em roupas, calçados e beleza, as categorias mais citadas."
+            "txt": "Reponha estoque dos itens que giraram na semana do Natal para as ofertas de réveillon e janeiro."
+          },
+          {
+            "ico": "🎯",
+            "txt": "Use a base de compradores de dezembro para campanhas de recompra com frete grátis."
           }
         ]
       }
@@ -773,7 +803,7 @@
     "combustiveis": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Petrobras estende a 30/6/2027 prazo de paridade; diesel R$ 2,28/litro abaixo da importação em 22/12, com R$ 28 bi em subvenções no ano.",
+      "texto": "Irã ameaça em 25/12 parar 25 mi barris/dia por até 3 anos se atacado; Brent a US$ 93 em 22/12 e diesel sem reajuste.",
       "fontes": [
         "TV Sim Brasil"
       ]
@@ -852,12 +882,13 @@
     },
     "ecommerce": {
       "tipo": "oportunidade",
-      "status": "em_curso",
-      "texto": "Neotrust: e-commerce soma R$ 24,7 bi de 1º a 16/12 (+14,8%), consoles +74%; projeção de R$ 39,8 bi em dezembro.",
+      "status": "materializado",
+      "texto": "Confi/Neotrust: semana do Natal (17 a 23/12) fatura R$ 8,96 bi (+23,5%); dezembro acumula R$ 33,39 bi até 23/12 (+15,9%).",
       "fontes": [
         "TV Sim Brasil",
         "Mercado & Consumo",
-        "Central Xbox"
+        "Central Xbox",
+        "Forbes Brasil"
       ]
     },
     "inflacao": {
@@ -879,7 +910,7 @@
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 25/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 26/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
     "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 24/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",

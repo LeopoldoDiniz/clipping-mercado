@@ -1,5 +1,5 @@
 {
- "versao": 47,
+ "versao": 48,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -858,7 +858,8 @@
   "ICC": "consumo",
   "aeroportos": "atividade",
   "PTAX": "cambio",
-  "consoles": "ecommerce"
+  "consoles": "ecommerce",
+  "Irã": "combustiveis"
  },
  "leituras": [
   {
@@ -6272,7 +6273,13 @@
    "data": "2026-12-25",
    "semana": "2026-W52",
    "motivo": "palavras novas: PTAX→cambio, consoles→ecommerce"
+  },
+  {
+   "versao": 48,
+   "data": "2026-12-26",
+   "semana": "2026-W52",
+   "motivo": "palavras novas: Irã→combustiveis"
   }
  ],
- "atualizado_em": "2026-12-25T10:09:15.399143+00:00"
+ "atualizado_em": "2026-12-26T10:08:43.637557+00:00"
 }
