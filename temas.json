@@ -1,5 +1,5 @@
 {
- "versao": 48,
+ "versao": 49,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -859,7 +859,8 @@
   "aeroportos": "atividade",
   "PTAX": "cambio",
   "consoles": "ecommerce",
-  "Irã": "combustiveis"
+  "Irã": "combustiveis",
+  "MEI": "fiscal"
  },
  "leituras": [
   {
@@ -6279,7 +6280,13 @@
    "data": "2026-12-26",
    "semana": "2026-W52",
    "motivo": "palavras novas: Irã→combustiveis"
+  },
+  {
+   "versao": 49,
+   "data": "2026-12-27",
+   "semana": "2026-W52",
+   "motivo": "palavras novas: MEI→fiscal"
   }
  ],
- "atualizado_em": "2026-12-26T10:08:43.637557+00:00"
+ "atualizado_em": "2026-12-27T10:09:08.613651+00:00"
 }

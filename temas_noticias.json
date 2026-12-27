@@ -11077,6 +11077,33 @@
      "transversal",
      "industria"
     ]
+   },
+   {
+    "titulo": "Brasil fica em 10º entre as maiores economias no 3º trimestre, US$ 12 bi atrás da Itália",
+    "palavra": "PIB",
+    "tema": "atividade",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Perdão de dívidas previdenciárias de MEIs começa em 1º/1/2027 e alcança 4 milhões",
+    "palavra": "MEI",
+    "tema": "fiscal",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Falta de chuva obriga replantio de soja no Piauí; Conab prevê colheita de 4,31 mi t (-2,1%)",
+    "palavra": "soja",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }

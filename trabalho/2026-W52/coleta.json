@@ -455,6 +455,52 @@
           "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/25/ira-ameaca-parar-petroleo-gas-oriente-medio-3-anos"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Brasil fica em 10º entre as maiores economias no 3º trimestre, US$ 12 bi atrás da Itália",
+      "texto": "PIB do 3º trimestre soma US$ 1,977 trilhão, ante US$ 1,989 tri da Itália; com queda de 0,4% no trimestre e dólar mais alto, FMI vê a Itália à frente em 2026.",
+      "palavra": "PIB",
+      "fontes": [
+        {
+          "nome": "DGABC",
+          "url": "https://www.dgabc.com.br/Noticia/4376367/brasil-fica-perto-da-nona-posicao-entre-maiores-economias-do-mundo-no-3-trimestre"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "Perdão de dívidas previdenciárias de MEIs começa em 1º/1/2027 e alcança 4 milhões",
+      "texto": "PGFN: remissão automática de débitos vencidos até 13/10/2026 começa em 1º/1/2027 para cerca de 4 milhões de MEIs, que precisam pagar o DAS de janeiro a junho em dia.",
+      "palavra": "MEI",
+      "tema": "fiscal",
+      "fontes": [
+        {
+          "nome": "Jornal do Brasil",
+          "url": "https://www.jb.com.br/economia/2026/12/1061968-meis-terao-perdao-automatico-de-dividas-previdenciarias-em-2027.html"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Falta de chuva obriga replantio de soja no Piauí; Conab prevê colheita de 4,31 mi t (-2,1%)",
+      "texto": "Conab: Piauí semeou 95% da soja até 18/12; safra 2026/27 estimada em 4,31 milhões de toneladas (-2,1%), com produtividade de 3.733 kg/ha (-5,9%) e área +4%.",
+      "palavra": "soja",
+      "fontes": [
+        {
+          "nome": "Lupa1",
+          "url": "https://lupa1.com.br/noticias/agro-piaui/falta-de-chuva-atrasa-lavouras-de-soja-e-obriga-replantio-em-parte-do-piaui-86148.html"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -531,7 +577,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 26/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 27/12/2026",
       "fonte": "BCB/SGS"
     },
     {
@@ -644,7 +690,15 @@
       "acoes": [
         {
           "ico": "💵",
-          "txt": "Selic em 13,75% a.a. (BCB, 26/12); B3 volta a operar em 28/12 após PTAX de R$ 5,6779 em 24/12."
+          "txt": "Selic em 13,75% a.a. (BCB, 27/12); B3 volta a operar em 28/12 após PTAX de R$ 5,6779 em 24/12."
+        },
+        {
+          "ico": "📉",
+          "txt": "Com PIB -0,4% no 3º trimestre, Brasil fica em 10º no ranking global (US$ 1,977 tri), US$ 12 bi atrás da Itália."
+        },
+        {
+          "ico": "🧾",
+          "txt": "Remissão de dívidas previdenciárias de cerca de 4 milhões de MEIs começa em 1º/1/2027, com DAS em dia até junho."
         },
         {
           "ico": "🛒",
@@ -653,14 +707,6 @@
         {
           "ico": "🛢️",
           "txt": "Irã ameaça em 25/12 parar petróleo e gás do Oriente Médio por até 3 anos; Brent a US$ 93 em 22/12."
-        },
-        {
-          "ico": "💰",
-          "txt": "Decreto 13.219 fixa salário mínimo de R$ 1.743 em 2027, alta de 7,5% com ganho real de 2,5%."
-        },
-        {
-          "ico": "🔥",
-          "txt": "IPCA-15 sobe 0,67% em dezembro e acumula 5,08% em 12 meses, acima do teto de 4,5%."
         }
       ]
     },
@@ -809,15 +855,16 @@
       ]
     },
     "atividade": {
-      "tipo": "oportunidade",
-      "status": "monitorar",
-      "texto": "Aeroportos devem receber 8,5 milhões de passageiros de 19/12 a 5/1; extrativa exporta +46,8% na parcial de dezembro.",
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Com PIB -0,4% no 3º tri, Brasil fica em 10º (US$ 1,977 tri), atrás da Itália; Focus vê só 0,60% em 2027.",
       "fontes": [
         "Exame",
         "InfoMoney",
         "Seu Dinheiro",
         "Portal Turismo Total",
-        "Agrimídia"
+        "Agrimídia",
+        "DGABC"
       ]
     },
     "juros": {
@@ -852,10 +899,11 @@
     "agro": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Cepea: arábica cai 23,7% e robusta 33,9% no preço médio de 2026, com safras recordes.",
+      "texto": "Conab: soja do Piauí cai 2,1% a 4,31 mi t com seca e replantio; arábica perdeu 23,7% no preço médio de 2026 (Cepea).",
       "fontes": [
         "Brasil 61",
-        "VG Notícias"
+        "VG Notícias",
+        "Lupa1"
       ]
     },
     "consumo": {
@@ -873,11 +921,12 @@
     "fiscal": {
       "tipo": "risco",
       "status": "monitorar",
-      "texto": "Trabuco confirma em 23/12 Salto no Tesouro, Pessôa na SPE e Santoro como secretário-executivo; posse em janeiro de 2027.",
+      "texto": "Equipe de Trabuco assume em janeiro; remissão de dívidas de 4 milhões de MEIs começa em 1º/1/2027.",
       "fontes": [
         "O Povo",
         "Money Times",
-        "DGABC"
+        "DGABC",
+        "Jornal do Brasil"
       ]
     },
     "ecommerce": {
@@ -910,7 +959,7 @@
   },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 26/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 27/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
     "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 24/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",

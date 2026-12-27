@@ -1,0 +1,22 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "industria"], "titulo": "Brasil fica em 10º entre as maiores economias no 3º trimestre, US$ 12 bi atrás da Itália",
+     "texto": "PIB do 3º trimestre soma US$ 1,977 trilhão, ante US$ 1,989 tri da Itália; com queda de 0,4% no trimestre e dólar mais alto, FMI vê a Itália à frente em 2026.",
+     "palavra": "PIB",
+     "fontes": [{"nome": "DGABC", "url": "https://www.dgabc.com.br/Noticia/4376367/brasil-fica-perto-da-nona-posicao-entre-maiores-economias-do-mundo-no-3-trimestre"}]},
+    {"setores": ["transversal", "comercio", "servicos"], "titulo": "Perdão de dívidas previdenciárias de MEIs começa em 1º/1/2027 e alcança 4 milhões",
+     "texto": "PGFN: remissão automática de débitos vencidos até 13/10/2026 começa em 1º/1/2027 para cerca de 4 milhões de MEIs, que precisam pagar o DAS de janeiro a junho em dia.",
+     "palavra": "MEI", "tema": "fiscal",
+     "fontes": [{"nome": "Jornal do Brasil", "url": "https://www.jb.com.br/economia/2026/12/1061968-meis-terao-perdao-automatico-de-dividas-previdenciarias-em-2027.html"}]},
+    {"setores": ["agro"], "titulo": "Falta de chuva obriga replantio de soja no Piauí; Conab prevê colheita de 4,31 mi t (-2,1%)",
+     "texto": "Conab: Piauí semeou 95% da soja até 18/12; safra 2026/27 estimada em 4,31 milhões de toneladas (-2,1%), com produtividade de 3.733 kg/ha (-5,9%) e área +4%.",
+     "palavra": "soja",
+     "fontes": [{"nome": "Lupa1", "url": "https://lupa1.com.br/noticias/agro-piaui/falta-de-chuva-atrasa-lavouras-de-soja-e-obriga-replantio-em-parte-do-piaui-86148.html"}]}
+  ],
+  "leituras_temas": {
+    "atividade": {"tipo": "risco", "status": "em_curso", "texto": "Com PIB -0,4% no 3º tri, Brasil fica em 10º (US$ 1,977 tri), atrás da Itália; Focus vê só 0,60% em 2027.", "fontes": ["DGABC"]},
+    "fiscal": {"tipo": "risco", "status": "monitorar", "texto": "Equipe de Trabuco assume em janeiro; remissão de dívidas de 4 milhões de MEIs começa em 1º/1/2027.", "fontes": ["DGABC", "Jornal do Brasil"]},
+    "agro": {"tipo": "risco", "status": "em_curso", "texto": "Conab: soja do Piauí cai 2,1% a 4,31 mi t com seca e replantio; arábica perdeu 23,7% no preço médio de 2026 (Cepea).", "fontes": ["Lupa1"]}
+  },
+  "novos_temas": []
+}
