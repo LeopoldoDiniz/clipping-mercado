@@ -1,0 +1,17 @@
+{
+  "clipping": [
+    {"setores": ["agro"], "titulo": "Feijão sobe 3,81% a R$ 354 a saca em Paracatu e Unaí e lidera o agro mineiro em 27/12",
+     "texto": "BBM: feijão a R$ 354,00/saca (+3,81%); soja a R$ 149,50 (-0,52%) e milho a R$ 62,00 (+0,20%) no Triângulo; café a R$ 1.835 (+0,13%); boi gordo a R$ 389/@ (FAEMG).",
+     "palavra": "feijão",
+     "fontes": [{"nome": "O Tempo", "url": "https://www.otempo.com.br/agro/2026/12/27/cotacoes-do-agro-em-minas-27-12-2026"}]},
+    {"setores": ["transversal"], "titulo": "Trump chama o Fed de maior inimigo dos EUA; mercado vê 85% de chance de nova alta em janeiro",
+     "texto": "Em 27/12, Trump atacou o Fed, que elevou os juros a 4,00%-4,25% em 9/12; ferramenta da CME aponta 85% de chance de alta de 0,25 ponto em janeiro, a 4,25%-4,50%.",
+     "palavra": "Fed", "tema": "juros",
+     "fontes": [{"nome": "InfoMoney", "url": "https://www.infomoney.com.br/mercados/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/"}]}
+  ],
+  "leituras_temas": {
+    "juros": {"tipo": "risco", "status": "em_curso", "texto": "Focus de 21/12 vê Selic de 12,75% em 2027; nos EUA, CME dá 85% de chance de o Fed subir juros a 4,25%-4,50% em janeiro.", "fontes": ["InfoMoney", "Seu Dinheiro"]},
+    "agro": {"tipo": "risco", "status": "em_curso", "texto": "Conab vê soja do Piauí -2,1% com replantio; em MG, soja recua 0,52% a R$ 149,50 e feijão sobe 3,81% em 27/12.", "fontes": ["Lupa1", "O Tempo"]}
+  },
+  "novos_temas": []
+}

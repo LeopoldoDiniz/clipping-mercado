@@ -1,14 +1,13 @@
 {
   "periodo": "2026-W52",
   "label": "Semana 52 · Dezembro 2026",
-  "status": "em_andamento",
-  "gerado_em": "2026-12-27T10:09:48.406959",
+  "status": "fechada",
+  "gerado_em": "2026-12-28T10:11:16.183424",
   "editorial": {
-    "texto": "A semana do Natal será curta e decidida pela inflação. O IPCA-15, prévia da inflação oficial, sai na quarta-feira, 23 de dezembro, com consenso de alta de 0,67% no mês e 5,07% em 12 meses, acima do teto da meta de 4,5%. Se o número vier nessa linha, o cenário mais provável é de Selic, o juro básico, parada em 13,75% até bem dentro de 2027. A projeção anterior de juro alto se confirmou: a ata do Copom elevou a inflação esperada para 2027 a 5,1%, e o Banco Central cortou o crescimento de 2027 para 0,7%. Já o câmbio aliviou, ao contrário do previsto: o dólar caiu 1,59% na semana, a R$ 5,659. O Congresso entra em recesso no mesmo dia 23, e a Câmara vota nesta segunda o marco legal da inteligência artificial, que obriga a IA generativa a remunerar autores e volta ao Senado se aprovado. A CBS e o IBS, novos tributos da reforma, devem começar em 1º de março, e não em 1º de janeiro, se o STF aceitar o adiamento proposto pela Fazenda. Em janeiro, a agenda concentra IPP em 6, produção industrial em 7, IPCA em 12 e varejo em 15.\n\nPor setor: na indústria, com o emprego em 46,6 pontos na sondagem da CNI, a tendência é de produção fraca até o 1º trimestre; adie expansões. No comércio e nos serviços, o varejo caiu 2,9% em novembro (Stone) e 76,7% dos consumidores ainda não fecharam o Natal; concentre estoque e equipe entre 21 e 23 de dezembro, já com a jornada de 42 horas. No agro, a Conab reduziu a safra para 365,3 milhões de toneladas e o Mapa projeta faturamento 3% maior em 2027; escalone vendas. Na construção, o INCC-10 desacelerou a 0,24%, mas a demanda é fraca; priorize o MCMV. No e-commerce, o online lidera com 64,4% das intenções de compra; garanta prazos de entrega.\n\nNa semana, o STF manteve a jornada de 42 horas, o Congresso aprovou o Orçamento de 2027 de R$ 7,5 trilhões, a arrecadação bateu R$ 253,9 bilhões em novembro e o Ibovespa fechou a 165.061 pontos.",
-    "gerado_em": "2026-12-21T10:11:05.130679",
-    "n_temas_considerados": 15,
-    "modelo": "claude",
-    "abertura_de": "Semana 51 · Dezembro 2026"
+    "texto": "A virada do ano deve manter o cenário de juro alto e crescimento fraco. A projeção da semana passada se confirmou: o IPCA-15, prévia da inflação oficial, subiu 0,67% em dezembro e chegou a 5,08% em 12 meses, acima do teto de 4,5%. Com isso, o cenário mais provável é de Selic, o juro básico, parada em 13,75% na reunião do Copom de 26 e 27 de janeiro. A pressão externa reforça essa leitura: o Fed, banco central americano, subiu os juros a 4,00%-4,25% em 9 de dezembro, e o mercado vê 85% de chance de nova alta em janeiro, o que tende a sustentar o dólar perto de R$ 5,68. A semana é curta, com IGP-M e PNAD na terça, dia 29, Caged na quarta, dia 30, e B3 fechada em 31 de dezembro e 1º de janeiro. Em 1º de janeiro, entram em vigor o mínimo de R$ 1.743 e a remissão de dívidas de cerca de 4 milhões de MEIs. O principal risco é o petróleo: o Irã ameaça parar a produção do Oriente Médio, e o Brent passou de US$ 93 em 22 de dezembro. Em janeiro, a agenda traz IPP em 6, produção industrial em 7, IPCA em 12 e varejo em 15.\n\nPor setor: na indústria, com a produção em queda de 0,2% em outubro e o minério na mínima de quatro anos, a tendência é de atividade fraca no 1º trimestre; adie expansões. No comércio e nos serviços, a CNC prevê Natal com alta real de só 0,4%, e o mínimo maior deve elevar a folha; planeje liquidações com margem. No agro, a seca obrigou replantio de soja no Piauí, com safra 2,1% menor (Conab); se o clima seguir irregular, escalone as vendas. Na construção, sem notícias novas, a demanda deve seguir apoiada no MCMV. No e-commerce, o ritmo forte do Natal tende a continuar nas trocas e liquidações; reforce a logística reversa.\n\nNa semana, o e-commerce faturou R$ 8,96 bilhões entre 17 e 23 de dezembro (+23,5%, Neotrust), o Ibovespa subiu 1,17%, a 166.987 pontos, e o Brasil caiu para 10º no ranking global do PIB.",
+    "gerado_em": "2026-12-28T10:10:50.679238",
+    "n_temas_considerados": 14,
+    "modelo": "claude"
   },
   "clipping": [
     {
@@ -474,6 +473,32 @@
           "url": "https://lupa1.com.br/noticias/agro-piaui/falta-de-chuva-atrasa-lavouras-de-soja-e-obriga-replantio-em-parte-do-piaui-86148.html"
         }
       ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Feijão sobe 3,81% a R$ 354 a saca em Paracatu e Unaí e lidera o agro mineiro em 27/12",
+      "texto": "BBM: feijão a R$ 354,00/saca (+3,81%); soja a R$ 149,50 (-0,52%) e milho a R$ 62,00 (+0,20%) no Triângulo; café a R$ 1.835 (+0,13%); boi gordo a R$ 389/@ (FAEMG).",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/agro/2026/12/27/cotacoes-do-agro-em-minas-27-12-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Trump chama o Fed de maior inimigo dos EUA; mercado vê 85% de chance de nova alta em janeiro",
+      "texto": "Em 27/12, Trump atacou o Fed, que elevou os juros a 4,00%-4,25% em 9/12; ferramenta da CME aponta 85% de chance de alta de 0,25 ponto em janeiro, a 4,25%-4,50%.",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -608,19 +633,6 @@
     }
   ],
   "kpis_setoriais": [
-    {
-      "setor": "servicos",
-      "setorLabel": "Serviços",
-      "label": "Serviços (PMS)",
-      "valor": "-0,3%",
-      "cor": "down",
-      "sub": "Volume · var. m/m (aj.saz.) · acum. ano +1,2% · IBGE/PMS out/26",
-      "ref": "out/26",
-      "pt": -0.3,
-      "acum": 1.2,
-      "flow": true,
-      "unit": "%"
-    },
     {
       "setor": "construcao",
       "setorLabel": "Construção",
@@ -791,24 +803,24 @@
     },
     "setores": {
       "industria": {
-        "prov": "Mínimo sobe 7,5% e Selic segue em 13,75%: a folha de 2027 cabe na margem da indústria?",
-        "quote": "O decreto 13.219, publicado em 24/12, eleva o salário mínimo de R$ 1.621 para R$ 1.743 (+7,5%) a partir de 1º/1/2027.",
+        "prov": "PIM recua 0,2% em outubro e minério está na mínima de quatro anos: a indústria entra em 2027 sem tração?",
+        "quote": "A produção industrial caiu 0,2% em outubro ante setembro (IBGE), e o dado de novembro sai em 7/1/2027.",
         "edi": [
-          "O reajuste do mínimo, com ganho real de 2,5%, eleva o piso de custos trabalhistas em 2027, num ambiente de Selic em 13,75% e IPCA-15 de 5,08% em 12 meses, acima do teto. O Focus de 21/12 projetava PIB de 0,60% em 2027.",
-          "A nova equipe de Trabuco, com Felipe Salto no Tesouro e Samuel Pessôa na SPE, foi bem recebida: o Ibovespa subiu 1,17% na semana encurtada, a 166.987 pontos. A PTAX subiu 0,37% a R$ 5,6779 em 24/12, e o minério de ferro segue na mínima de mais de quatro anos."
+          "A produção física recuou 0,2% em outubro, enquanto os preços ao produtor (IPP) subiram 0,98% no mês e acumulam 6,06% no ano. Com o PIB do 3º trimestre em -0,4%, o Brasil caiu para 10º no ranking global, e o Focus de 21/12 projeta só 0,60% de crescimento em 2027.",
+          "O custo do capital segue alto: Selic em 13,75%, e nos EUA o Fed elevou os juros a 4,00%-4,25% em 9/12, com 85% de chance de nova alta em janeiro (CME). O minério de ferro está na mínima de mais de quatro anos em Dalian, e o mínimo de R$ 1.743 a partir de 1º/1/2027 pressiona a folha."
         ],
         "acoes": [
           {
-            "ico": "👷",
-            "txt": "Recalcule a folha de 2027 com o piso de R$ 1.743 e reajustes atrelados ao mínimo."
+            "ico": "🏭",
+            "txt": "Acompanhe a PIM de novembro em 7/1/2027 antes de fechar o plano de produção do 1º trimestre."
+          },
+          {
+            "ico": "💲",
+            "txt": "Com IPP acumulando 6,06% no ano, reveja repasses e contratos de insumos indexados."
           },
           {
             "ico": "🏦",
-            "txt": "Planeje investimentos com Selic de 13,75% e próximo Copom só em 26–27/1/2027."
-          },
-          {
-            "ico": "🚢",
-            "txt": "Exportadores: dólar perto de R$ 5,68 favorece contratos do 1º trimestre."
+            "txt": "Fed pode subir juros em janeiro: proteja dívidas em dólar e prazos de captação."
           }
         ]
       },
@@ -938,12 +950,12 @@
       "relevancia": 100.0,
       "severidade": 10.0,
       "iminencia": 10.0,
-      "ultima_observacao": "Conab: soja do Piauí cai 2,1% a 4,31 mi t com seca e replantio; arábica perdeu 23,7% no preço médio de 2026 (Cepea).",
+      "ultima_observacao": "Conab vê soja do Piauí -2,1% com replantio; em MG, soja recua 0,52% a R$ 149,50 e feijão sobe 3,81% em 27/12.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W01",
       "origem": "real",
       "direcao": "estável",
-      "noticias_semana": 4
+      "noticias_semana": 5
     },
     {
       "id": "tema-cambio",
@@ -954,9 +966,9 @@
         "transversal"
       ],
       "status": "monitorar",
-      "relevancia": 88.5,
-      "severidade": 7.7,
-      "iminencia": 10.0,
+      "relevancia": 77.0,
+      "severidade": 7.4,
+      "iminencia": 8.0,
       "ultima_observacao": "PTAX sobe 0,37% a R$ 5,6779 em 24/12, com B3 fechada até 28/12 após Ibovespa +1,17% na semana.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W01",
@@ -977,9 +989,9 @@
         "construcao"
       ],
       "status": "em_curso",
-      "relevancia": 82.5,
-      "severidade": 6.5,
-      "iminencia": 10.0,
+      "relevancia": 71.5,
+      "severidade": 6.3,
+      "iminencia": 8.0,
       "ultima_observacao": "Com PIB -0,4% no 3º tri, Brasil fica em 10º (US$ 1,977 tri), atrás da Itália; Focus vê só 0,60% em 2027.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W02",
@@ -997,9 +1009,9 @@
         "comercio"
       ],
       "status": "materializado",
-      "relevancia": 81.9,
-      "severidade": 3.1,
-      "iminencia": 10.0,
+      "relevancia": 68.8,
+      "severidade": 3.0,
+      "iminencia": 8.0,
       "ultima_observacao": "Confi/Neotrust: semana do Natal (17 a 23/12) fatura R$ 8,96 bi (+23,5%); dezembro acumula R$ 33,39 bi até 23/12 (+15,9%).",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W22",
@@ -1019,9 +1031,9 @@
         "construcao"
       ],
       "status": "em_curso",
-      "relevancia": 79.0,
-      "severidade": 5.8,
-      "iminencia": 10.0,
+      "relevancia": 68.0,
+      "severidade": 5.6,
+      "iminencia": 8.0,
       "ultima_observacao": "CNC vê Natal com alta real de só 0,4% (R$ 103,7 bi); 71% dos consumidores buscam menor preço e 29% das famílias têm contas atrasadas.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W03",
@@ -1041,9 +1053,9 @@
         "agro"
       ],
       "status": "monitorar",
-      "relevancia": 72.0,
-      "severidade": 6.9,
-      "iminencia": 7.5,
+      "relevancia": 63.5,
+      "severidade": 6.7,
+      "iminencia": 6.0,
       "ultima_observacao": "Equipe de Trabuco assume em janeiro; remissão de dívidas de 4 milhões de MEIs começa em 1º/1/2027.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W14",
@@ -1063,15 +1075,34 @@
         "servicos"
       ],
       "status": "em_curso",
-      "relevancia": 56.5,
-      "severidade": 3.8,
-      "iminencia": 7.5,
+      "relevancia": 48.5,
+      "severidade": 3.7,
+      "iminencia": 6.0,
       "ultima_observacao": "Irã ameaça em 25/12 parar 25 mi barris/dia por até 3 anos se atacado; Brent a US$ 93 em 22/12 e diesel sem reajuste.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W15",
       "origem": "real",
       "direcao": "esquentando",
       "noticias_semana": 3
+    },
+    {
+      "id": "tema-juros",
+      "tipo": "risco",
+      "titulo": "Juros e política monetária",
+      "dimensao": "E",
+      "setores": [
+        "transversal"
+      ],
+      "status": "em_curso",
+      "relevancia": 36.5,
+      "severidade": 3.3,
+      "iminencia": 4.0,
+      "ultima_observacao": "Focus de 21/12 vê Selic de 12,75% em 2027; nos EUA, CME dá 85% de chance de o Fed subir juros a 4,25%-4,50% em janeiro.",
+      "periodo_observacao": "2026-W52",
+      "data_identificacao": "2026-W01",
+      "origem": "real",
+      "direcao": "estável",
+      "noticias_semana": 2
     },
     {
       "id": "tema-trabalho",
@@ -1087,35 +1118,14 @@
         "agro"
       ],
       "status": "materializado",
-      "relevancia": 37.5,
-      "severidade": 3.5,
-      "iminencia": 2.5,
+      "relevancia": 33.1,
+      "severidade": 3.3,
+      "iminencia": 2.0,
       "ultima_observacao": "Decreto de 24/12 fixa mínimo de R$ 1.743 em 2027 (+7,5%, ganho real de 2,5%), reforçando a renda das famílias.",
       "periodo_observacao": "2026-W52",
       "data_identificacao": "2026-W05",
       "origem": "real",
       "direcao": "esfriando",
-      "noticias_semana": 1
-    },
-    {
-      "id": "tema-exterior",
-      "tipo": "oportunidade",
-      "titulo": "Comércio exterior e tarifas",
-      "dimensao": "E",
-      "setores": [
-        "transversal",
-        "agro",
-        "industria"
-      ],
-      "status": "materializado",
-      "relevancia": 30.0,
-      "severidade": 2.3,
-      "iminencia": 2.5,
-      "ultima_observacao": "Superávit de US$ 1,872 bi na 3ª semana de dezembro; MDIC projeta saldo recorde de US$ 84,4 bi em 2026 (+24%).",
-      "periodo_observacao": "2026-W52",
-      "data_identificacao": "2026-W01",
-      "origem": "real",
-      "direcao": "estável",
       "noticias_semana": 1
     }
   ]

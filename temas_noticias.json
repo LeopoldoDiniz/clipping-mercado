@@ -11104,7 +11104,24 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Feijão sobe 3,81% a R$ 354 a saca em Paracatu e Unaí e lidera o agro mineiro em 27/12",
+    "palavra": "feijão",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Trump chama o Fed de maior inimigo dos EUA; mercado vê 85% de chance de nova alta em janeiro",
+    "palavra": "Fed",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
    }
-  ]
+  ],
+  "2026-W53": []
  }
 }

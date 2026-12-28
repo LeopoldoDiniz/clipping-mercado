@@ -501,6 +501,35 @@
           "url": "https://lupa1.com.br/noticias/agro-piaui/falta-de-chuva-atrasa-lavouras-de-soja-e-obriga-replantio-em-parte-do-piaui-86148.html"
         }
       ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Feijão sobe 3,81% a R$ 354 a saca em Paracatu e Unaí e lidera o agro mineiro em 27/12",
+      "texto": "BBM: feijão a R$ 354,00/saca (+3,81%); soja a R$ 149,50 (-0,52%) e milho a R$ 62,00 (+0,20%) no Triângulo; café a R$ 1.835 (+0,13%); boi gordo a R$ 389/@ (FAEMG).",
+      "palavra": "feijão",
+      "fontes": [
+        {
+          "nome": "O Tempo",
+          "url": "https://www.otempo.com.br/agro/2026/12/27/cotacoes-do-agro-em-minas-27-12-2026"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Trump chama o Fed de maior inimigo dos EUA; mercado vê 85% de chance de nova alta em janeiro",
+      "texto": "Em 27/12, Trump atacou o Fed, que elevou os juros a 4,00%-4,25% em 9/12; ferramenta da CME aponta 85% de chance de alta de 0,25 ponto em janeiro, a 4,25%-4,50%.",
+      "palavra": "Fed",
+      "tema": "juros",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -604,10 +633,10 @@
     },
     {
       "label": "Desemprego",
-      "valor": "5,1%",
-      "cor": "up",
-      "sub": "PNAD Contínua · IBGE · ago-set-out 2026",
-      "fonte": "IBGE"
+      "valor": "—",
+      "cor": "neutro",
+      "sub": "Fonte oficial indisponível nesta coleta",
+      "fonte": null
     },
     {
       "label": "Varejo (PMC)",
@@ -621,9 +650,9 @@
       "label": "PIM (Indústria)",
       "valor": "-0,2%",
       "cor": "up",
-      "sub": "Produção física m/m · acum. ano 0,1% · IBGE out/26",
+      "sub": "Produção física m/m · IBGE out/26",
       "fonte": "IBGE",
-      "acum_ano": 0.1
+      "acum_ano": null
     },
     {
       "label": "IPP",
@@ -712,24 +741,24 @@
     },
     "setores": {
       "industria": {
-        "prov": "Mínimo sobe 7,5% e Selic segue em 13,75%: a folha de 2027 cabe na margem da indústria?",
-        "quote": "O decreto 13.219, publicado em 24/12, eleva o salário mínimo de R$ 1.621 para R$ 1.743 (+7,5%) a partir de 1º/1/2027.",
+        "prov": "PIM recua 0,2% em outubro e minério está na mínima de quatro anos: a indústria entra em 2027 sem tração?",
+        "quote": "A produção industrial caiu 0,2% em outubro ante setembro (IBGE), e o dado de novembro sai em 7/1/2027.",
         "edi": [
-          "O reajuste do mínimo, com ganho real de 2,5%, eleva o piso de custos trabalhistas em 2027, num ambiente de Selic em 13,75% e IPCA-15 de 5,08% em 12 meses, acima do teto. O Focus de 21/12 projetava PIB de 0,60% em 2027.",
-          "A nova equipe de Trabuco, com Felipe Salto no Tesouro e Samuel Pessôa na SPE, foi bem recebida: o Ibovespa subiu 1,17% na semana encurtada, a 166.987 pontos. A PTAX subiu 0,37% a R$ 5,6779 em 24/12, e o minério de ferro segue na mínima de mais de quatro anos."
+          "A produção física recuou 0,2% em outubro, enquanto os preços ao produtor (IPP) subiram 0,98% no mês e acumulam 6,06% no ano. Com o PIB do 3º trimestre em -0,4%, o Brasil caiu para 10º no ranking global, e o Focus de 21/12 projeta só 0,60% de crescimento em 2027.",
+          "O custo do capital segue alto: Selic em 13,75%, e nos EUA o Fed elevou os juros a 4,00%-4,25% em 9/12, com 85% de chance de nova alta em janeiro (CME). O minério de ferro está na mínima de mais de quatro anos em Dalian, e o mínimo de R$ 1.743 a partir de 1º/1/2027 pressiona a folha."
         ],
         "acoes": [
           {
-            "ico": "👷",
-            "txt": "Recalcule a folha de 2027 com o piso de R$ 1.743 e reajustes atrelados ao mínimo."
+            "ico": "🏭",
+            "txt": "Acompanhe a PIM de novembro em 7/1/2027 antes de fechar o plano de produção do 1º trimestre."
+          },
+          {
+            "ico": "💲",
+            "txt": "Com IPP acumulando 6,06% no ano, reveja repasses e contratos de insumos indexados."
           },
           {
             "ico": "🏦",
-            "txt": "Planeje investimentos com Selic de 13,75% e próximo Copom só em 26–27/1/2027."
-          },
-          {
-            "ico": "🚢",
-            "txt": "Exportadores: dólar perto de R$ 5,68 favorece contratos do 1º trimestre."
+            "txt": "Fed pode subir juros em janeiro: proteja dívidas em dólar e prazos de captação."
           }
         ]
       },
@@ -870,7 +899,7 @@
     "juros": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Focus de 21/12 corta Selic de 2027 a 12,75%, mas IPCA 2027 sobe a 5,38%; BTG não vê corte em 2027.",
+      "texto": "Focus de 21/12 vê Selic de 12,75% em 2027; nos EUA, CME dá 85% de chance de o Fed subir juros a 4,25%-4,50% em janeiro.",
       "fontes": [
         "InfoMoney",
         "Seu Dinheiro"
@@ -899,11 +928,12 @@
     "agro": {
       "tipo": "risco",
       "status": "em_curso",
-      "texto": "Conab: soja do Piauí cai 2,1% a 4,31 mi t com seca e replantio; arábica perdeu 23,7% no preço médio de 2026 (Cepea).",
+      "texto": "Conab vê soja do Piauí -2,1% com replantio; em MG, soja recua 0,52% a R$ 149,50 e feijão sobe 3,81% em 27/12.",
       "fontes": [
         "Brasil 61",
         "VG Notícias",
-        "Lupa1"
+        "Lupa1",
+        "O Tempo"
       ]
     },
     "consumo": {
@@ -964,7 +994,7 @@
     "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 24/12/2026",
     "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
     "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
-    "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26",
+    "pim": "-0,2%|Produção física m/m · IBGE out/26",
     "ipp": "0,98%|Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26"
   }
 }

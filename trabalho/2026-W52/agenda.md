@@ -1,0 +1,14 @@
+- 28/12 (seg): Boletim Focus (BCB), último de 2026. IPCA 2026 projetado em 5,20% e Selic 2027 em 12,75% na edição de 21/12.
+- 29/12 (ter): IGP-M de dezembro (FGV) (InfoMoney/BPMoney).
+- 29/12 (ter): PNAD Contínua do trimestre set-out-nov (IBGE). desemprego em 5,1% no trimestre até outubro.
+- 30/12 (qua): Caged de novembro (MTE) (InfoMoney/BPMoney). último pregão do ano na B3.
+- 31/12 e 01/01/2027 (qui e sex): B3 fechada no Ano-Novo (Agora São Paulo).
+- 01/01/2027 (sex): salário mínimo de R$ 1.743 entra em vigor (Decreto 13.219) e começa a remissão de dívidas previdenciárias de cerca de 4 milhões de MEIs (PGFN).
+- 06/01/2027 (qua): IPP de novembro (IBGE). outubro subiu 0,98%.
+- 07/01/2027 (qui): Produção industrial (PIM) de novembro (IBGE). outubro caiu 0,2%.
+- 08/01/2027 (sex): INCC-M de dezembro (FGV).
+- 12/01/2027 (ter): IPCA e SINAPI de dezembro (IBGE). IPCA-15 de dezembro foi 0,67% e 5,08% em 12 meses.
+- 13/01/2027 (qua): Pesquisa Mensal de Serviços de novembro (IBGE).
+- 14/01/2027 (qui): Levantamento Sistemático da Produção Agrícola de dezembro (IBGE).
+- 15/01/2027 (sex): Pesquisa Mensal do Comércio de novembro (IBGE). outubro subiu 0,1%.
+- 26 e 27/01/2027 (ter e qua): reunião do Copom (BCB). Selic em 13,75%.

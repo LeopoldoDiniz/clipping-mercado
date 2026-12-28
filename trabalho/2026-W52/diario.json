@@ -121,5 +121,16 @@
         "indicador SELIC atualizado: 13,75% a.a."
       ]
     }
+  },
+  {
+    "data": "2026-12-28",
+    "em": "2026-12-28T10:09:20.916619+00:00",
+    "noticias_novas": 2,
+    "total_semana": 32,
+    "gatilhos": {
+      "industria": [
+        "indicador PIM (Indústria) atualizado: -0,2%"
+      ]
+    }
   }
 ]
