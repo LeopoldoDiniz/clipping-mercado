@@ -1,5 +1,137 @@
 {
-  "clipping": [],
+  "clipping": [
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Último Focus de 2026 eleva IPCA do ano a 5,21% e corta PIB a 1,67%",
+      "texto": "Focus de 28/12: IPCA de 2026 sobe de 5,20% para 5,21% e o de 2028 a 4,10%; 2027 fica em 5,38%; Selic de 2027 mantida em 12,75%; PIB de 2026 cai de 1,69% para 1,67%.",
+      "palavra": "Focus",
+      "fontes": [
+        {
+          "nome": "ISTOÉ Dinheiro",
+          "url": "https://istoedinheiro.com.br/boletim-focus-ipca-pib-selic-dolar-28-12-2026"
+        },
+        {
+          "nome": "XP",
+          "url": "https://conteudos.xpi.com.br/economia/boletim-focus-expectativas-para-o-ipca-de-2028-sobem-mais-uma-vez-28-12-2026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal"
+      ],
+      "titulo": "Ibovespa fica estável em 166.997 pontos e dólar vai a R$ 5,6796 após ataque dos EUA a Cuba",
+      "texto": "Em 28/12, Ibovespa sobe 0,01% a 166.996,88 pontos, com giro de R$ 12,6 bi; dólar à vista fecha a R$ 5,6796. Índice acumula queda de 6,36% em dezembro.",
+      "palavra": "Ibovespa",
+      "fontes": [
+        {
+          "nome": "Exame",
+          "url": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/"
+        },
+        {
+          "nome": "Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-28-12-26-davs/"
+        },
+        {
+          "nome": "DGABC",
+          "url": "https://www.dgabc.com.br/Noticia/4376748/fechamento-do-mercado-financeiro"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "EUA atacam instalação militar e estaleiro em Havana; petróleo fecha em queda",
+      "texto": "Trump anunciou em 28/12 ataque de precisão a alvos militares no porto de Havana e ameaçou ação mais severa se Cuba reagir; Brent recuou 0,26% e WTI 1,29% no dia.",
+      "palavra": "Cuba",
+      "tema": "combustiveis",
+      "fontes": [
+        {
+          "nome": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba"
+        },
+        {
+          "nome": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/precos-petroleo-hoje-28-dezembro-2026/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "industria"
+      ],
+      "titulo": "Confiança da indústria cai 0,3 ponto a 91,1 em dezembro e fecha 2026 em pessimismo",
+      "texto": "FGV, 28/12: ICI recua de 91,4 para 91,1 pontos; situação atual cai 1,4 ponto a 92,6; estoques a 110 pontos indicam excesso; Nuci sobe 1,1 p.p. a 83,3%.",
+      "palavra": "ICI",
+      "fontes": [
+        {
+          "nome": "O Povo",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/12/28/indice-de-confianca-da-industria-cai-em-dezembro-para-911-pontos-diz-fgv.html"
+        },
+        {
+          "nome": "Brasil 247",
+          "url": "https://www.brasil247.com/industria/confianca-da-industria-cai-03-ponto-em-dezembro-e-retoma-queda-aponta-fgv/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "ecommerce",
+        "comercio"
+      ],
+      "titulo": "Chinesa JD negocia fatia minoritária no Magalu e ação dispara 12,39%",
+      "texto": "Segundo o Valor, em 28/12, a JD.com negocia participação minoritária no Magazine Luiza, sem venda de controle pela família Trajano; MGLU3 fechou a R$ 10,07 (+12,39%).",
+      "palavra": "Magalu",
+      "fontes": [
+        {
+          "nome": "Agenda do Poder",
+          "url": "https://agendadopoder.com.br/magazine-luiza-sobe-1239-na-bolsa-com-noticia-de-possivel-acordo-com-chinesa-jd-com/"
+        },
+        {
+          "nome": "Jornal de Brasília",
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/magazine-luiza-dispara-12-com-noticia-sobre-possivel-investimento-de-empresa-chinesa/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "ecommerce"
+      ],
+      "titulo": "Confi projeta R$ 39,8 bi no e-commerce em dezembro, alta de 14,5%",
+      "texto": "Confi/Neotrust, 28/12: dezembro deve somar R$ 39,8 bi (+14,5%) e 288,2 mi de itens (+22%); de 1º a 16/12, pedidos subiram 34,2% e valor médio por produto caiu 5,8%, a R$ 141,39.",
+      "palavra": "Neotrust",
+      "tema": "ecommerce",
+      "fontes": [
+        {
+          "nome": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/28/12/2026/ecommerce/vendas-do-e-commerce-devem-crescer-145-em-dezembro-e-atingir-r-398-bilhoes/"
+        },
+        {
+          "nome": "Monitor Mercantil",
+          "url": "https://monitormercantil.com.br/e-commerce-deve-faturar-r-398-bi-em-dezembro-alta-de-145-ante-2025/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "comercio"
+      ],
+      "titulo": "Assaí amplia retail media e eleva em 96% as marcas anunciantes em suas telas",
+      "texto": "Em 28/12, o Assaí informou alta de 96% no número de marcas anunciantes em suas telas digitais, presentes em 242 lojas de 23 estados.",
+      "palavra": "retail-media",
+      "tema": "digital",
+      "fontes": [
+        {
+          "nome": "Mercado & Consumo",
+          "url": "https://mercadoeconsumo.com.br/28/12/2026/retail-media/assai-avanca-no-retail-media-e-cresce-96-em-marcas-anunciantes-em-suas-telas"
+        }
+      ]
+    }
+  ],
   "pestel": [
     {
       "dim": "P",
@@ -74,52 +206,53 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 28/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 29/12/2026",
       "fonte": "BCB/SGS"
     },
     {
       "label": "IPCA",
       "valor": "0,36%",
       "cor": "down",
-      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,20%",
+      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,21%",
       "fonte": "IBGE",
       "acum_ano": 4.47,
       "ipca_12m": 4.82,
       "meta_inflacao": 3.0,
       "meta_desde": "2026-01-01",
       "meta_fonte": "BCB/SGS 13521",
-      "projecao": 5.2,
-      "projecao_em": "2026-12-18",
+      "projecao": 5.21,
+      "projecao_em": "2026-12-24",
       "projecao_fonte": "Focus/BCB"
     },
     {
       "label": "Câmbio (US$)",
-      "valor": "R$ 5,68",
+      "valor": "R$ 5,67",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 24/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 28/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
       "label": "Desemprego",
-      "valor": "—",
-      "cor": "neutro",
-      "sub": "Fonte oficial indisponível nesta coleta",
-      "fonte": null
+      "valor": "5,1%",
+      "cor": "up",
+      "sub": "PNAD Contínua · IBGE · ago-set-out 2026",
+      "fonte": "IBGE"
     },
     {
       "label": "Varejo (PMC)",
       "valor": "0,1%",
       "cor": "neutral",
-      "sub": "Vol. de vendas m/m (aj. sazonal) · IBGE out/26",
+      "sub": "Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
       "fonte": "IBGE",
-      "acum_ano": null
+      "acum_ano": 1.7
     },
     {
       "label": "PIM (Indústria)",
-      "valor": "—",
-      "cor": "neutro",
-      "sub": "Fonte oficial indisponível nesta coleta",
-      "fonte": null
+      "valor": "-0,2%",
+      "cor": "up",
+      "sub": "Produção física m/m · acum. ano 0,1% · IBGE out/26",
+      "fonte": "IBGE",
+      "acum_ano": 0.1
     },
     {
       "label": "IPP",
@@ -185,24 +318,20 @@
     "panorama": {
       "acoes": [
         {
+          "ico": "📌",
+          "txt": "Focus de 28/12 elevou o IPCA de 2026 a 5,21% e cortou o PIB a 1,67%: revise o orçamento de 2027 com inflação acima do teto."
+        },
+        {
           "ico": "💵",
-          "txt": "Selic em 13,75% a.a. (BCB, 27/12); B3 volta a operar em 28/12 após PTAX de R$ 5,6779 em 24/12."
+          "txt": "Dólar a R$ 5,68 após o ataque dos EUA a Cuba: mantenha hedge de importações do 1º trimestre."
         },
         {
-          "ico": "📉",
-          "txt": "Com PIB -0,4% no 3º trimestre, Brasil fica em 10º no ranking global (US$ 1,977 tri), US$ 12 bi atrás da Itália."
+          "ico": "🏦",
+          "txt": "Selic em 13,75% e Focus vendo 12,75% no fim de 2027: priorize redução de dívida cara antes de novos investimentos."
         },
         {
-          "ico": "🧾",
-          "txt": "Remissão de dívidas previdenciárias de cerca de 4 milhões de MEIs começa em 1º/1/2027, com DAS em dia até junho."
-        },
-        {
-          "ico": "🛒",
-          "txt": "E-commerce fatura R$ 8,96 bi na semana do Natal (+23,5%) e R$ 33,39 bi em dezembro até 23/12 (Neotrust)."
-        },
-        {
-          "ico": "🛢️",
-          "txt": "Irã ameaça em 25/12 parar petróleo e gás do Oriente Médio por até 3 anos; Brent a US$ 93 em 22/12."
+          "ico": "👷",
+          "txt": "Caged de novembro sai em 30/12 e o mínimo de R$ 1.743 vale a partir de 1º/1/2027: feche o plano de folha."
         }
       ]
     },
@@ -230,24 +359,24 @@
         ]
       },
       "comercio": {
-        "prov": "O online cresceu 23,5% na semana do Natal: a loja física recupera parte disso nas trocas?",
-        "quote": "O e-commerce faturou R$ 8,96 bilhões de 17 a 23/12 (+23,5%, Confi/Neotrust), enquanto a CNC projeta alta real de só 0,4% no Natal do varejo total.",
+        "prov": "Natal fraco e consumidor endividado: o varejo físico perde espaço para o digital na virada do ano?",
+        "quote": "O volume do varejo subiu só 0,1% em outubro (IBGE) e acumula 1,7% no ano, enquanto o e-commerce deve crescer 14,5% em dezembro (Confi).",
         "edi": [
-          "O contraste do Natal de 2026 está entre canais: o online acumula R$ 33,39 bilhões em dezembro até 23/12 (+15,9%), enquanto a CNC projeta R$ 103,7 bilhões para o varejo como um todo, com ganho real de 0,4%. Com 82% das famílias endividadas e 71% dos consumidores buscando o menor preço, a disputa por fatia se acirra.",
-          "O decreto de 24/12 fixa o salário mínimo em R$ 1.743 a partir de 1º/1/2027 (+7,5%). A partir de 26/12, a troca de presentes em loja física depende da política de cada estabelecimento, uma chance de converter visitas em nova venda."
+          "O varejo restrito avançou 0,1% em outubro ante setembro e acumula 1,7% em 2026, segundo a PMC do IBGE. No canal online, a Confi/Neotrust projeta R$ 39,8 bilhões em dezembro (+14,5%), puxados por volume: pedidos subiram 34,2% de 1º a 16/12, mas o valor médio por produto caiu 5,8%.",
+          "Em 28/12, a ação do Magazine Luiza subiu 12,39% após o Valor noticiar que a chinesa JD.com negocia fatia minoritária na varejista. No atacarejo, o Assaí elevou em 96% o número de marcas anunciantes em suas telas, em 242 lojas. Com Selic em 13,75% e Focus vendo IPCA de 5,21% em 2026, o crédito ao consumo segue caro."
         ],
         "acoes": [
           {
-            "ico": "🔄",
-            "txt": "Transforme a troca de presentes em venda adicional, com vitrine de novidades perto do caixa."
-          },
-          {
             "ico": "🛒",
-            "txt": "Integre retirada e troca de compras online na loja para captar o fluxo do digital."
+            "txt": "Planeje a liquidação de janeiro com foco em giro de estoque, já que o tíquete médio está em queda."
           },
           {
-            "ico": "💰",
-            "txt": "Ajuste sortimento e crediário ao mínimo de R$ 1.743, que passa a valer em 1º/1/2027."
+            "ico": "📺",
+            "txt": "Avalie vender espaço de mídia nas lojas e no app: o retail media do Assaí atraiu 96% mais marcas."
+          },
+          {
+            "ico": "📊",
+            "txt": "Acompanhe a PMC de novembro do IBGE para medir o efeito da Black Friday no físico."
           }
         ]
       },
@@ -341,13 +470,63 @@
       }
     }
   },
-  "leituras_temas": {},
+  "leituras_temas": {
+    "inflacao": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Focus de 28/12 eleva IPCA de 2026 a 5,21%, 0,71 p.p. acima do teto, e o de 2028 a 4,10%; 2027 segue em 5,38%.",
+      "fontes": [
+        "ISTOÉ Dinheiro",
+        "XP"
+      ]
+    },
+    "atividade": {
+      "tipo": "risco",
+      "status": "em_curso",
+      "texto": "Focus de 28/12 corta PIB de 2026 a 1,67%; confiança da indústria FGV cai a 91,1 em dezembro, com estoques a 110 pontos.",
+      "fontes": [
+        "ISTOÉ Dinheiro",
+        "O Povo",
+        "Brasil 247"
+      ]
+    },
+    "cambio": {
+      "tipo": "risco",
+      "status": "monitorar",
+      "texto": "Dólar fecha a R$ 5,6796 e Ibovespa estável em 166.997 pontos em 28/12, após ataque dos EUA a Cuba; bolsa cai 6,36% no mês.",
+      "fontes": [
+        "Exame",
+        "Money Times",
+        "DGABC"
+      ]
+    },
+    "combustiveis": {
+      "tipo": "risco",
+      "status": "monitorar",
+      "texto": "EUA atacam alvos militares em Havana em 28/12, mas Brent cai 0,26% e WTI 1,29%: Cuba não é grande fornecedor.",
+      "fontes": [
+        "Agência Brasil",
+        "CNN Brasil"
+      ]
+    },
+    "ecommerce": {
+      "tipo": "oportunidade",
+      "status": "em_curso",
+      "texto": "Confi projeta R$ 39,8 bi em dezembro (+14,5%); JD.com negocia fatia no Magalu, cuja ação sobe 12,39% em 28/12.",
+      "fontes": [
+        "Mercado & Consumo",
+        "Agenda do Poder"
+      ]
+    }
+  },
   "novos_temas": [],
   "_kpis_vistos": {
-    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 28/12/2026",
+    "selic": "13,75% a.a.|Taxa básica de juros · BCB/SGS · 29/12/2026",
     "ipca": "0,36%|Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeç",
-    "cambio": "R$ 5,68|Dólar PTAX venda · BCB · 24/12/2026",
-    "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · IBGE out/26",
-    "ipp": "0,98%|Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26"
+    "cambio": "R$ 5,67|Dólar PTAX venda · BCB · 28/12/2026",
+    "varejo": "0,1%|Vol. de vendas m/m (aj. sazonal) · acum. ano 1,7% · IBGE out/26",
+    "ipp": "0,98%|Preços ao produtor m/m · acum. ano 6,06% · IBGE out/26",
+    "desemprego": "5,1%|PNAD Contínua · IBGE · ago-set-out 2026",
+    "pim": "-0,2%|Produção física m/m · acum. ano 0,1% · IBGE out/26"
   }
 }

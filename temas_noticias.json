@@ -11122,6 +11122,65 @@
     ]
    }
   ],
-  "2026-W53": []
+  "2026-W53": [
+   {
+    "titulo": "Último Focus de 2026 eleva IPCA do ano a 5,21% e corta PIB a 1,67%",
+    "palavra": "Focus",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa fica estável em 166.997 pontos e dólar vai a R$ 5,6796 após ataque dos EUA a Cuba",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "EUA atacam instalação militar e estaleiro em Havana; petróleo fecha em queda",
+    "palavra": "Cuba",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Confiança da indústria cai 0,3 ponto a 91,1 em dezembro e fecha 2026 em pessimismo",
+    "palavra": "ICI",
+    "tema": "atividade",
+    "setores": [
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Chinesa JD negocia fatia minoritária no Magalu e ação dispara 12,39%",
+    "palavra": "Magalu",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Confi projeta R$ 39,8 bi no e-commerce em dezembro, alta de 14,5%",
+    "palavra": "Neotrust",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Assaí amplia retail media e eleva em 96% as marcas anunciantes em suas telas",
+    "palavra": "retail-media",
+    "tema": "digital",
+    "setores": [
+     "comercio"
+    ]
+   }
+  ]
  }
 }

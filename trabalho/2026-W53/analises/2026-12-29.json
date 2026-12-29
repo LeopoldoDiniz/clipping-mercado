@@ -1,0 +1,18 @@
+{"setores": {"comercio": {
+  "prov": "Natal fraco e consumidor endividado: o varejo físico perde espaço para o digital na virada do ano?",
+  "quote": "O volume do varejo subiu só 0,1% em outubro (IBGE) e acumula 1,7% no ano, enquanto o e-commerce deve crescer 14,5% em dezembro (Confi).",
+  "edi": [
+    "O varejo restrito avançou 0,1% em outubro ante setembro e acumula 1,7% em 2026, segundo a PMC do IBGE. No canal online, a Confi/Neotrust projeta R$ 39,8 bilhões em dezembro (+14,5%), puxados por volume: pedidos subiram 34,2% de 1º a 16/12, mas o valor médio por produto caiu 5,8%.",
+    "Em 28/12, a ação do Magazine Luiza subiu 12,39% após o Valor noticiar que a chinesa JD.com negocia fatia minoritária na varejista. No atacarejo, o Assaí elevou em 96% o número de marcas anunciantes em suas telas, em 242 lojas. Com Selic em 13,75% e Focus vendo IPCA de 5,21% em 2026, o crédito ao consumo segue caro."
+  ],
+  "acoes": [
+    {"ico": "🛒", "txt": "Planeje a liquidação de janeiro com foco em giro de estoque, já que o tíquete médio está em queda."},
+    {"ico": "📺", "txt": "Avalie vender espaço de mídia nas lojas e no app: o retail media do Assaí atraiu 96% mais marcas."},
+    {"ico": "📊", "txt": "Acompanhe a PMC de novembro do IBGE para medir o efeito da Black Friday no físico."}
+  ]}},
+ "panorama": {"acoes": [
+    {"ico": "📌", "txt": "Focus de 28/12 elevou o IPCA de 2026 a 5,21% e cortou o PIB a 1,67%: revise o orçamento de 2027 com inflação acima do teto."},
+    {"ico": "💵", "txt": "Dólar a R$ 5,68 após o ataque dos EUA a Cuba: mantenha hedge de importações do 1º trimestre."},
+    {"ico": "🏦", "txt": "Selic em 13,75% e Focus vendo 12,75% no fim de 2027: priorize redução de dívida cara antes de novos investimentos."},
+    {"ico": "👷", "txt": "Caged de novembro sai em 30/12 e o mínimo de R$ 1.743 vale a partir de 1º/1/2027: feche o plano de folha."}
+ ]}}

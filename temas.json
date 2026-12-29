@@ -1,5 +1,5 @@
 {
- "versao": 50,
+ "versao": 51,
  "criado_em": "2026-11-10",
  "uso": "interno — substitui os sinais (data/sinais.json fica congelado como histórico); não aparece no portal; não etiqueta nem filtra notícias",
  "regras": [
@@ -861,7 +861,10 @@
   "consoles": "ecommerce",
   "Irã": "combustiveis",
   "MEI": "fiscal",
-  "Fed": "juros"
+  "Fed": "juros",
+  "Cuba": "combustiveis",
+  "Neotrust": "ecommerce",
+  "retail-media": "digital"
  },
  "leituras": [
   {
@@ -6437,7 +6440,13 @@
    "data": "2026-12-28",
    "semana": "2026-W52",
    "motivo": "palavras novas: Fed→juros"
+  },
+  {
+   "versao": 51,
+   "data": "2026-12-29",
+   "semana": "2026-W53",
+   "motivo": "palavras novas: Cuba→combustiveis, Neotrust→ecommerce, retail-media→digital"
   }
  ],
- "atualizado_em": "2026-12-28T10:11:18.867762+00:00"
+ "atualizado_em": "2026-12-29T10:08:55.002374+00:00"
 }
