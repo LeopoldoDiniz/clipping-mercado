@@ -20,5 +20,29 @@
         "indicador Varejo (PMC) atualizado: 0,1%"
       ]
     }
+  },
+  {
+    "data": "2026-12-30",
+    "em": "2026-12-30T10:09:34.491467+00:00",
+    "noticias_novas": 9,
+    "total_semana": 16,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,68",
+        "indicador Desemprego atualizado: 5,0%",
+        "tema materializou: trabalho"
+      ],
+      "servicos": [
+        "tema materializou: trabalho"
+      ],
+      "industria": [
+        "tema materializou: trabalho"
+      ],
+      "comercio": [
+        "tema materializou: trabalho",
+        "3 notícias novas no setor"
+      ]
+    }
   }
 ]

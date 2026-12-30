@@ -1,12 +1,21 @@
 {
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "setores": {
     "panorama": [
       "indicador SELIC atualizado: 13,75% a.a.",
-      "indicador Câmbio (US$) atualizado: R$ 5,67"
+      "indicador Câmbio (US$) atualizado: R$ 5,68",
+      "indicador Desemprego atualizado: 5,0%",
+      "tema materializou: trabalho"
+    ],
+    "servicos": [
+      "tema materializou: trabalho"
+    ],
+    "industria": [
+      "tema materializou: trabalho"
     ],
     "comercio": [
-      "indicador Varejo (PMC) atualizado: 0,1%"
+      "tema materializou: trabalho",
+      "3 notícias novas no setor"
     ]
   }
 }

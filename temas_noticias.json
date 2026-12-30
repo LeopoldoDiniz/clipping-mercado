@@ -11180,6 +11180,83 @@
     "setores": [
      "comercio"
     ]
+   },
+   {
+    "titulo": "Desemprego cai a 5,0% no trimestre até novembro, menor nível da série do IBGE",
+    "palavra": "desemprego",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "IGP-M sobe 0,43% em dezembro e fecha 2026 com alta de 6,73%",
+    "palavra": "IGP-M",
+    "tema": "inflacao",
+    "setores": [
+     "transversal",
+     "construcao"
+    ]
+   },
+   {
+    "titulo": "Déficit do Governo Central cai 55% em novembro, a R$ 9,1 bi",
+    "palavra": "primário",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ibovespa sobe 0,74% a 168.225 pontos e dólar fecha a R$ 5,6778 no penúltimo pregão de 2026",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Magalu nega tratativas com a JD.com e ação despenca 19,76%",
+    "palavra": "Magalu",
+    "tema": "ecommerce",
+    "setores": [
+     "ecommerce",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "ICVA: varejo cai 3,2% reais em novembro, 18ª queda seguida; online sobe 11,2%",
+    "palavra": "ICVA",
+    "tema": "consumo",
+    "setores": [
+     "comercio",
+     "ecommerce"
+    ]
+   },
+   {
+    "titulo": "Fiserv: vendas de Natal somam R$ 51,5 bi, alta de 6%, com Pix +27%",
+    "palavra": "Natal",
+    "tema": "consumo",
+    "setores": [
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Arroba do boi gordo inicia última semana de 2026 com altas de até R$ 15",
+    "palavra": "arroba",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "BB confirma Rossano Maranhão na presidência no lugar de Tarciana Medeiros",
+    "palavra": "BB",
+    "tema": "agro",
+    "setores": [
+     "transversal",
+     "agro"
+    ]
    }
   ]
  }
