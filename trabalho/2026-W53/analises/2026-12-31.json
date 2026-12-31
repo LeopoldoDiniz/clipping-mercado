@@ -1,0 +1,22 @@
+{
+  "setores": {
+    "agro": {
+      "prov": "Soja recorde lá fora e Caged negativo no campo: o agro entra em 2027 vendendo mais e empregando menos?",
+      "quote": "A Anec elevou a 3,04 milhões de toneladas a soja de dezembro e projeta exportação recorde de 113,91 milhões de toneladas em 2026, 4,8% acima de 2025.",
+      "edi": ["Os embarques sustentam o fim de ano: além da soja, a Anec prevê 8,30 milhões de toneladas de milho em dezembro. No mercado interno, o Cepea registrou arábica a R$ 1.705,66 por saca em 30/12 (+3,03% no mês), robusta a R$ 835,83 (-4,58%) e milho a R$ 65,88 (-3,07% em dezembro). O boi gordo fechou 29/12 a R$ 397,35/@ em SP, com a ocupação dos confinamentos caindo de 74% para 58%.", "O emprego, porém, piorou: o Caged de novembro mostrou corte de 19.323 vagas na agropecuária. O Brent disparou mais de 5% na manhã de 31/12, a cerca de US$ 88,8, o que pressiona diesel e fretes, e o dólar fechou 2026 a R$ 5,73 (+4,39% no ano), favorecendo a receita exportadora."],
+      "acoes": [
+        {"ico": "🚢", "txt": "Com dólar a R$ 5,73 e exportação recorde, avalie travar câmbio de parte da soja 2026/27."},
+        {"ico": "⛽", "txt": "Brent subiu mais de 5% em 31/12: antecipe compra de diesel para a colheita, se houver caixa."},
+        {"ico": "🐂", "txt": "Confinamentos a 58% indicam oferta menor de boi: negocie escalas de janeiro com prazo curto."}
+      ]
+    }
+  },
+  "panorama": {
+    "acoes": [
+      {"ico": "👷", "txt": "Caged fechou 12.751 vagas em novembro (30/12), apesar do desemprego de 5,0%: contrate com cautela no início de 2027."},
+      {"ico": "💵", "txt": "Dólar encerrou 2026 a R$ 5,73 (+4,39%) e o Fed sinaliza mais altas: mantenha hedge de importações."},
+      {"ico": "⛽", "txt": "Brent subiu mais de 5% em 31/12 com tensão EUA–Irã: revise custos de frete e energia de janeiro."},
+      {"ico": "🏦", "txt": "Selic em 13,75% e dívida federal a R$ 9,67 tri com custo de 12,87%: priorize reduzir dívida cara."}
+    ]
+  }
+}

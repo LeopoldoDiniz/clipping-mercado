@@ -11257,6 +11257,75 @@
      "transversal",
      "agro"
     ]
+   },
+   {
+    "titulo": "Caged: Brasil fecha 12.751 vagas formais em novembro, pior novembro desde 2020",
+    "palavra": "Caged",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "construcao",
+     "industria",
+     "agro",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Ibovespa fecha 2026 com alta de 4,33% e dólar sobe 4,39% no ano, a R$ 5,73",
+    "palavra": "Ibovespa",
+    "tema": "cambio",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Ata do Fed mostra apoio unânime à alta de dezembro e quase todos veem mais aumentos",
+    "palavra": "Fed",
+    "tema": "juros",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Dívida pública federal sobe 1,82% em novembro e chega a R$ 9,67 trilhões",
+    "palavra": "dívida",
+    "tema": "fiscal",
+    "setores": [
+     "transversal"
+    ]
+   },
+   {
+    "titulo": "Petróleo dispara mais de 5% com Trump avaliando novos ataques ao Irã",
+    "palavra": "petróleo",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Anec eleva embarques de soja de dezembro a 3,04 mi t; ano deve ter recorde de 113,9 mi t",
+    "palavra": "soja",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Café arábica fecha a R$ 1.705,66 e acumula alta de 3,03% em dezembro",
+    "palavra": "café",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Boi gordo sobe a R$ 397,35 em SP nos últimos dias do ano, mas cai 0,19% em dezembro",
+    "palavra": "arroba",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
    }
   ]
  }
