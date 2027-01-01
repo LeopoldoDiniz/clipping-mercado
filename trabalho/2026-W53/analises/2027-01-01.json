@@ -1,0 +1,42 @@
+{
+  "setores": {
+    "industria": {
+      "prov": "Brent a US$ 90 e folha mais cara em janeiro: a indústria começa 2027 espremida nos custos?",
+      "quote": "O Brent fechou 2026 a US$ 90,33 o barril, com alta de 7,13% em 31/12 e de 48,4% no ano.",
+      "edi": ["A tensão entre EUA e Irã levou o petróleo ao maior salto do ano no último pregão: Brent a US$ 90,33 e WTI a US$ 80,87 (+5,9%). Para a indústria, isso chega via energia, frete e insumos petroquímicos, num momento em que o Caged de novembro já mostrou corte de 36.691 vagas no setor e o ICI da FGV caiu a 91,1 pontos em dezembro.", "O governo prorrogou a desoneração da gasolina até 31/1, mas com desconto menor, de R$ 0,79 por litro (era R$ 0,89). O mínimo de R$ 1.743 vale desde 1º/1, o IGP-M fechou 2026 em 6,73% e a Selic segue em 13,75%, com dólar Ptax a R$ 5,68."],
+      "acoes": [
+        {"ico": "⛽", "txt": "Brent subiu 48,4% em 2026: revise já os custos de energia e frete nos preços de janeiro."},
+        {"ico": "📑", "txt": "Inclua cláusula de repasse de combustível nos contratos de logística renovados em 2027."},
+        {"ico": "📦", "txt": "Com ICI em 91,1 e estoques altos, ajuste a produção de janeiro ao giro real de pedidos."}
+      ]
+    },
+    "comercio": {
+      "prov": "Desconto menor na gasolina e petróleo em alta: o frete vai pesar na margem do varejo em janeiro?",
+      "quote": "Decreto de 31/12 reduz o desconto federal sobre a gasolina A de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro.",
+      "edi": ["A prorrogação da desoneração até 31/1 evita um salto maior na bomba, mas o benefício cai R$ 0,10 por litro, e o Brent fechou 2026 a US$ 90,33 (+7,13% em 31/12). Em fevereiro, o ICMS da gasolina sobe de R$ 1,57 para R$ 1,64 por litro, o que pressiona fretes e o orçamento do consumidor.", "Do lado da demanda, o mínimo de R$ 1.743 entrou em vigor em 1º/1, mas o ICVA caiu 3,2% reais em novembro, 18ª queda seguida, enquanto o comércio abriu 55.969 vagas no Caged. O IGP-M de 6,73% corrige aluguéis e a Selic de 13,75% mantém o crédito caro."],
+      "acoes": [
+        {"ico": "🚚", "txt": "Renegocie tabelas de frete antes de fevereiro, quando o ICMS da gasolina sobe a R$ 1,64/litro."},
+        {"ico": "📱", "txt": "Ofereça desconto no Pix para reduzir custo de cartão num janeiro de margem apertada."},
+        {"ico": "🏬", "txt": "Renegocie aluguéis reajustados pelo IGP-M de 6,73%, propondo IPCA como indexador."}
+      ]
+    },
+    "agro": {
+      "prov": "Arroba recorde e soja exportada em máximo histórico: o agro fecha 2026 como o setor vencedor?",
+      "quote": "O Cepea fechou 2026 com o boi gordo a R$ 400,90 por arroba, alta de 25,6% e a maior média real da série iniciada em 1994.",
+      "edi": ["A pecuária foi o destaque do ano: a arroba saiu de R$ 319,20 no fim de 2025 para R$ 400,90, e a ocupação dos confinamentos caiu de 74% para 58% em dezembro, sinal de oferta mais curta no início de 2027. O milho foi a exceção, fechando a R$ 65,90 por saca, queda de 5,2% no ano. A Anec projeta exportação recorde de 113,91 milhões de toneladas de soja em 2026.", "No custo, o Brent terminou 2026 a US$ 90,33, após subir 7,13% em 31/12, o que pressiona o diesel da colheita; a desoneração federal da gasolina foi prorrogada até 31/1 com desconto menor. O dólar Ptax fechou o ano a R$ 5,68, e o Caged de novembro mostrou corte de 19.323 vagas na agropecuária."],
+      "acoes": [
+        {"ico": "🐂", "txt": "Arroba a R$ 400,90 e confinamento a 58%: negocie escalas de janeiro com prazo curto e preço firme."},
+        {"ico": "⛽", "txt": "Brent a US$ 90,33: antecipe a compra de diesel da colheita da soja, se houver caixa."},
+        {"ico": "🌽", "txt": "Milho caiu 5,2% no ano: avalie armazenar e vender na entressafra em vez de no pico da colheita."}
+      ]
+    }
+  },
+  "panorama": {
+    "acoes": [
+      {"ico": "⛽", "txt": "Brent fechou 2026 a US$ 90,33 (+48,4% no ano) com tensão EUA–Irã: revise custos de energia e frete."},
+      {"ico": "🧾", "txt": "Desconto federal na gasolina cai a R$ 0,79/litro até 31/1 e o ICMS sobe em fevereiro: planeje o repasse."},
+      {"ico": "👷", "txt": "Mínimo de R$ 1.743 vale desde 1º/1 e o Caged fechou 12.751 vagas em novembro: contrate com cautela."},
+      {"ico": "🏦", "txt": "Selic em 13,75% e dólar Ptax a R$ 5,68: priorize reduzir dívida cara e mantenha hedge de importações."}
+    ]
+  }
+}

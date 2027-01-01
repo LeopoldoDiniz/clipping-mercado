@@ -11326,6 +11326,40 @@
     "setores": [
      "agro"
     ]
+   },
+   {
+    "titulo": "Governo prorroga desoneração da gasolina até 31/1, com desconto menor de R$ 0,79 por litro",
+    "palavra": "gasolina",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "comercio"
+    ]
+   },
+   {
+    "titulo": "Brent fecha 2026 a US$ 90,33, com alta de 7,13% no dia e de 48,4% no ano",
+    "palavra": "petróleo",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Boi gordo fecha 2026 a R$ 400,90 por arroba, alta de 25,6% e maior média real da série",
+    "palavra": "arroba",
+    "tema": "agro",
+    "setores": [
+     "agro"
+    ]
+   },
+   {
+    "titulo": "Construtoras planejam lançar mais de 3,1 mil imóveis no Espírito Santo em 2027",
+    "palavra": "lançamentos",
+    "tema": "construcao",
+    "setores": [
+     "construcao"
+    ]
    }
   ]
  }

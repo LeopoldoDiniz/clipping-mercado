@@ -60,5 +60,30 @@
         "4 notícias novas no setor"
       ]
     }
+  },
+  {
+    "data": "2027-01-01",
+    "em": "2027-01-01T10:08:31.566217+00:00",
+    "noticias_novas": 4,
+    "total_semana": 28,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "indicador Câmbio (US$) atualizado: R$ 5,68",
+        "tema materializou: combustiveis",
+        "tema materializou: agro"
+      ],
+      "industria": [
+        "tema materializou: combustiveis",
+        "tema materializou: agro"
+      ],
+      "comercio": [
+        "tema materializou: combustiveis"
+      ],
+      "agro": [
+        "tema materializou: combustiveis",
+        "tema materializou: agro"
+      ]
+    }
   }
 ]

@@ -1,0 +1,27 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "comercio"], "titulo": "Governo prorroga desoneração da gasolina até 31/1, com desconto menor de R$ 0,79 por litro",
+     "texto": "Decreto no DOU de 31/12: desconto na gasolina A cai de R$ 0,89 para R$ 0,79/litro a partir de 1º/1; etanol segue com PIS/Cofins zerados; custo estimado de R$ 1,78 bi em janeiro.",
+     "palavra": "gasolina",
+     "fontes": [{"nome": "Cardinot", "url": "https://cardinot.com.br/noticias/economia/desoneracao-gasolina-prorrogada-31-janeiro/"},
+                {"nome": "Agência iNFRA", "url": "https://agenciainfra.com/blog/governo-prorroga-desoneracao-da-gasolina-por-um-mes-com-beneficio-menor/"}]},
+    {"setores": ["transversal", "industria"], "titulo": "Brent fecha 2026 a US$ 90,33, com alta de 7,13% no dia e de 48,4% no ano",
+     "texto": "Em 31/12, temor de nova ofensiva dos EUA contra o Irã levou o Brent a US$ 90,33 (+7,13%) e o WTI a US$ 80,87 (+5,9%); no ano, Brent acumula +48,4%.",
+     "palavra": "petróleo",
+     "fontes": [{"nome": "Gazeta do Povo", "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"}]},
+    {"setores": ["agro"], "titulo": "Boi gordo fecha 2026 a R$ 400,90 por arroba, alta de 25,6% e maior média real da série",
+     "texto": "Cepea/Esalq: arroba termina 2026 a R$ 400,90, ante R$ 319,20 no fim de 2025 (+25,6%), maior média real desde 1994; milho fecha a R$ 65,90/saca, queda de 5,2% no ano.",
+     "palavra": "arroba",
+     "fontes": [{"nome": "TV Sim Brasil", "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/31/por-que-boi-gordo-bateu-recorde-2026-milho-nao"}]},
+    {"setores": ["construcao"], "titulo": "Construtoras planejam lançar mais de 3,1 mil imóveis no Espírito Santo em 2027",
+     "texto": "Levantamento de A Gazeta (31/12) com 22 empresas: ao menos 30 empreendimentos e mais de 3,1 mil unidades em 2027; Grande Vitória tinha 21.311 unidades em obras em junho (Sinduscon-ES).",
+     "palavra": "lançamentos",
+     "fontes": [{"nome": "A Gazeta", "url": "https://agazeta.com.br/imoveis/inovacao/construtoras-planejam-lancar-mais-de-3-1-mil-imoveis-no-es-em-1226"}]}
+  ],
+  "leituras_temas": {
+    "combustiveis": {"tipo": "risco", "status": "materializado", "texto": "Brent fecha 2026 a US$ 90,33 (+7,13% em 31/12; +48,4% no ano) com tensão EUA–Irã; desconto federal na gasolina cai a R$ 0,79/litro em janeiro.", "fontes": ["Gazeta do Povo", "Cardinot"]},
+    "agro": {"tipo": "oportunidade", "status": "materializado", "texto": "Arroba fecha 2026 a R$ 400,90 (+25,6%), maior média real da série Cepea; Anec vê soja exportada recorde de 113,91 mi t.", "fontes": ["TV Sim Brasil", "SpaceMoney"]},
+    "construcao": {"tipo": "oportunidade", "status": "monitorar", "texto": "Construtoras do ES planejam mais de 3,1 mil unidades em 2027 (A Gazeta, 31/12), apesar do corte de 41.933 vagas na construção no Caged de novembro.", "fontes": ["A Gazeta", "Tribuna do Sertão"]}
+  },
+  "novos_temas": []
+}

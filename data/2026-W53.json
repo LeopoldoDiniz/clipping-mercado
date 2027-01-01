@@ -2,7 +2,7 @@
   "periodo": "2026-W53",
   "label": "Semana 53 · Dezembro 2026",
   "status": "em_andamento",
-  "gerado_em": "2026-12-31T10:09:54.188396",
+  "gerado_em": "2027-01-01T10:09:12.357926",
   "editorial": {
     "texto": "A virada do ano deve manter o cenário de juro alto e crescimento fraco. A projeção da semana passada se confirmou: o IPCA-15, prévia da inflação oficial, subiu 0,67% em dezembro e chegou a 5,08% em 12 meses, acima do teto de 4,5%. Com isso, o cenário mais provável é de Selic, o juro básico, parada em 13,75% na reunião do Copom de 26 e 27 de janeiro. A pressão externa reforça essa leitura: o Fed, banco central americano, subiu os juros a 4,00%-4,25% em 9 de dezembro, e o mercado vê 85% de chance de nova alta em janeiro, o que tende a sustentar o dólar perto de R$ 5,68. A semana é curta, com IGP-M e PNAD na terça, dia 29, Caged na quarta, dia 30, e B3 fechada em 31 de dezembro e 1º de janeiro. Em 1º de janeiro, entram em vigor o mínimo de R$ 1.743 e a remissão de dívidas de cerca de 4 milhões de MEIs. O principal risco é o petróleo: o Irã ameaça parar a produção do Oriente Médio, e o Brent passou de US$ 93 em 22 de dezembro. Em janeiro, a agenda traz IPP em 6, produção industrial em 7, IPCA em 12 e varejo em 15.\n\nPor setor: na indústria, com a produção em queda de 0,2% em outubro e o minério na mínima de quatro anos, a tendência é de atividade fraca no 1º trimestre; adie expansões. No comércio e nos serviços, a CNC prevê Natal com alta real de só 0,4%, e o mínimo maior deve elevar a folha; planeje liquidações com margem. No agro, a seca obrigou replantio de soja no Piauí, com safra 2,1% menor (Conab); se o clima seguir irregular, escalone as vendas. Na construção, sem notícias novas, a demanda deve seguir apoiada no MCMV. No e-commerce, o ritmo forte do Natal tende a continuar nas trocas e liquidações; reforce a logística reversa.\n\nNa semana, o e-commerce faturou R$ 8,96 bilhões entre 17 e 23 de dezembro (+23,5%, Neotrust), o Ibovespa subiu 1,17%, a 166.987 pontos, e o Brasil caiu para 10º no ranking global do PIB.",
     "gerado_em": "2026-12-28T10:10:50.679238",
@@ -442,6 +442,64 @@
           "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-avanca-em-sp-nos-ultimos-dias-do-ano-aponta-cepea/"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio"
+      ],
+      "titulo": "Governo prorroga desoneração da gasolina até 31/1, com desconto menor de R$ 0,79 por litro",
+      "texto": "Decreto no DOU de 31/12: desconto na gasolina A cai de R$ 0,89 para R$ 0,79/litro a partir de 1º/1; etanol segue com PIS/Cofins zerados; custo estimado de R$ 1,78 bi em janeiro.",
+      "fontes": [
+        {
+          "nome": "Cardinot",
+          "url": "https://cardinot.com.br/noticias/economia/desoneracao-gasolina-prorrogada-31-janeiro/"
+        },
+        {
+          "nome": "Agência iNFRA",
+          "url": "https://agenciainfra.com/blog/governo-prorroga-desoneracao-da-gasolina-por-um-mes-com-beneficio-menor/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Brent fecha 2026 a US$ 90,33, com alta de 7,13% no dia e de 48,4% no ano",
+      "texto": "Em 31/12, temor de nova ofensiva dos EUA contra o Irã levou o Brent a US$ 90,33 (+7,13%) e o WTI a US$ 80,87 (+5,9%); no ano, Brent acumula +48,4%.",
+      "fontes": [
+        {
+          "nome": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/economia/ameaca-de-nova-ofensiva-contra-o-ira-faz-petroleo-disparar-e-fechar-2026-com-brent-a-us-9033/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "agro"
+      ],
+      "titulo": "Boi gordo fecha 2026 a R$ 400,90 por arroba, alta de 25,6% e maior média real da série",
+      "texto": "Cepea/Esalq: arroba termina 2026 a R$ 400,90, ante R$ 319,20 no fim de 2025 (+25,6%), maior média real desde 1994; milho fecha a R$ 65,90/saca, queda de 5,2% no ano.",
+      "fontes": [
+        {
+          "nome": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/12/31/por-que-boi-gordo-bateu-recorde-2026-milho-nao"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "construcao"
+      ],
+      "titulo": "Construtoras planejam lançar mais de 3,1 mil imóveis no Espírito Santo em 2027",
+      "texto": "Levantamento de A Gazeta (31/12) com 22 empresas: ao menos 30 empreendimentos e mais de 3,1 mil unidades em 2027; Grande Vitória tinha 21.311 unidades em obras em junho (Sinduscon-ES).",
+      "fontes": [
+        {
+          "nome": "A Gazeta",
+          "url": "https://agazeta.com.br/imoveis/inovacao/construtoras-planejam-lancar-mais-de-3-1-mil-imoveis-no-es-em-1226"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -518,21 +576,21 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 31/12/2026",
+      "sub": "Taxa básica de juros · BCB/SGS · 01/01/2027",
       "fonte": "BCB/SGS"
     },
     {
       "label": "IPCA",
       "valor": "0,36%",
       "cor": "down",
-      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2026: 5,21%",
+      "sub": "Mês · acum. ano 4,47% · 12m 4,82% · meta 3,0% (teto 4,5%) · IBGE nov/26 · Projeção Focus 2027: 5,38%",
       "fonte": "IBGE",
       "acum_ano": 4.47,
       "ipca_12m": 4.82,
       "meta_inflacao": 3.0,
       "meta_desde": "2026-01-01",
       "meta_fonte": "BCB/SGS 13521",
-      "projecao": 5.21,
+      "projecao": 5.38,
       "projecao_em": "2026-12-24",
       "projecao_fonte": "Focus/BCB"
     },
@@ -540,7 +598,7 @@
       "label": "Câmbio (US$)",
       "valor": "R$ 5,68",
       "cor": "up",
-      "sub": "Dólar PTAX venda · BCB · 30/12/2026",
+      "sub": "Dólar PTAX venda · BCB · 31/12/2026",
       "fonte": "BCB/PTAX"
     },
     {
@@ -736,65 +794,65 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "👷",
-          "txt": "Caged fechou 12.751 vagas em novembro (30/12), apesar do desemprego de 5,0%: contrate com cautela no início de 2027."
-        },
-        {
-          "ico": "💵",
-          "txt": "Dólar encerrou 2026 a R$ 5,73 (+4,39%) e o Fed sinaliza mais altas: mantenha hedge de importações."
-        },
-        {
           "ico": "⛽",
-          "txt": "Brent subiu mais de 5% em 31/12 com tensão EUA–Irã: revise custos de frete e energia de janeiro."
+          "txt": "Brent fechou 2026 a US$ 90,33 (+48,4% no ano) com tensão EUA–Irã: revise custos de energia e frete."
+        },
+        {
+          "ico": "🧾",
+          "txt": "Desconto federal na gasolina cai a R$ 0,79/litro até 31/1 e o ICMS sobe em fevereiro: planeje o repasse."
+        },
+        {
+          "ico": "👷",
+          "txt": "Mínimo de R$ 1.743 vale desde 1º/1 e o Caged fechou 12.751 vagas em novembro: contrate com cautela."
         },
         {
           "ico": "🏦",
-          "txt": "Selic em 13,75% e dívida federal a R$ 9,67 tri com custo de 12,87%: priorize reduzir dívida cara."
+          "txt": "Selic em 13,75% e dólar Ptax a R$ 5,68: priorize reduzir dívida cara e mantenha hedge de importações."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "Desemprego na mínima de 5,0% e confiança em 91,1: a indústria terá de disputar mão de obra sem demanda firme?",
-        "quote": "A desocupação caiu a 5,0% no trimestre até novembro, a menor da série do IBGE, enquanto o ICI da FGV recuou a 91,1 pontos em dezembro.",
+        "prov": "Brent a US$ 90 e folha mais cara em janeiro: a indústria começa 2027 espremida nos custos?",
+        "quote": "O Brent fechou 2026 a US$ 90,33 o barril, com alta de 7,13% em 31/12 e de 48,4% no ano.",
         "edi": [
-          "A Pnad de 29/12 mostrou 103,8 milhões de ocupados, recorde, e renda média real de R$ 3.843 (+2,8% no ano). Para a indústria, o mercado de trabalho apertado se soma ao mínimo de R$ 1.743 em 1º/1/2027 e à jornada de 42 horas, elevando o custo da folha. A confiança industrial da FGV caiu 0,3 ponto, a 91,1, com estoques a 110 pontos, sinal de excesso.",
-          "Nos custos, o IGP-M fechou 2026 em 6,73%, com 0,43% em dezembro, e a produção física recuou 0,2% em outubro. O Brent caiu 0,92% em 29/12, a US$ 87,18, e o dólar ficou em R$ 5,6778, com Selic em 13,75%."
+          "A tensão entre EUA e Irã levou o petróleo ao maior salto do ano no último pregão: Brent a US$ 90,33 e WTI a US$ 80,87 (+5,9%). Para a indústria, isso chega via energia, frete e insumos petroquímicos, num momento em que o Caged de novembro já mostrou corte de 36.691 vagas no setor e o ICI da FGV caiu a 91,1 pontos em dezembro.",
+          "O governo prorrogou a desoneração da gasolina até 31/1, mas com desconto menor, de R$ 0,79 por litro (era R$ 0,89). O mínimo de R$ 1.743 vale desde 1º/1, o IGP-M fechou 2026 em 6,73% e a Selic segue em 13,75%, com dólar Ptax a R$ 5,68."
         ],
         "acoes": [
           {
-            "ico": "👷",
-            "txt": "Com desemprego a 5,0%, priorize retenção de operadores qualificados antes de abrir novas vagas."
-          },
-          {
-            "ico": "📦",
-            "txt": "Estoques a 110 pontos no ICI: ajuste a produção de janeiro ao giro real de pedidos."
+            "ico": "⛽",
+            "txt": "Brent subiu 48,4% em 2026: revise já os custos de energia e frete nos preços de janeiro."
           },
           {
             "ico": "📑",
-            "txt": "Contratos atrelados ao IGP-M sobem 6,73%: negocie troca de indexador nos reajustes de 2027."
+            "txt": "Inclua cláusula de repasse de combustível nos contratos de logística renovados em 2027."
+          },
+          {
+            "ico": "📦",
+            "txt": "Com ICI em 91,1 e estoques altos, ajuste a produção de janeiro ao giro real de pedidos."
           }
         ]
       },
       "comercio": {
-        "prov": "Renda recorde, mas varejo em queda real: o consumidor está deslocando o gasto para o online e o Pix?",
-        "quote": "O ICVA da Cielo caiu 3,2% reais em novembro, 18ª queda seguida, enquanto o e-commerce subiu 11,2% nominais e as lojas físicas recuaram 1,4%.",
+        "prov": "Desconto menor na gasolina e petróleo em alta: o frete vai pesar na margem do varejo em janeiro?",
+        "quote": "Decreto de 31/12 reduz o desconto federal sobre a gasolina A de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro.",
         "edi": [
-          "A massa de renda real chegou a R$ 394 bilhões no trimestre até novembro (+3,5% no ano), com desemprego de 5,0%, mas isso não se converteu em vendas: o ICVA recuou 3,2% reais em novembro. No Natal, o Fiserv Index apontou R$ 51,5 bilhões (+6% nominal) e 453,6 milhões de transações, com o Pix a 22% do total (+27%).",
-          "Em 29/12, o Magazine Luiza negou tratativas com a JD.com e a ação caiu 19,76%, a R$ 8,08, devolvendo a alta da véspera. O IGP-M de 6,73% em 2026 corrige aluguéis de lojas em 2027, e a Selic de 13,75% mantém o crédito ao consumo caro."
+          "A prorrogação da desoneração até 31/1 evita um salto maior na bomba, mas o benefício cai R$ 0,10 por litro, e o Brent fechou 2026 a US$ 90,33 (+7,13% em 31/12). Em fevereiro, o ICMS da gasolina sobe de R$ 1,57 para R$ 1,64 por litro, o que pressiona fretes e o orçamento do consumidor.",
+          "Do lado da demanda, o mínimo de R$ 1.743 entrou em vigor em 1º/1, mas o ICVA caiu 3,2% reais em novembro, 18ª queda seguida, enquanto o comércio abriu 55.969 vagas no Caged. O IGP-M de 6,73% corrige aluguéis e a Selic de 13,75% mantém o crédito caro."
         ],
         "acoes": [
           {
+            "ico": "🚚",
+            "txt": "Renegocie tabelas de frete antes de fevereiro, quando o ICMS da gasolina sobe a R$ 1,64/litro."
+          },
+          {
             "ico": "📱",
-            "txt": "Pix já é 22% das transações de Natal: ofereça desconto à vista no Pix e reduza custo de cartão."
+            "txt": "Ofereça desconto no Pix para reduzir custo de cartão num janeiro de margem apertada."
           },
           {
             "ico": "🏬",
-            "txt": "Renegocie aluguéis de lojas reajustados pelo IGP-M de 6,73%, propondo IPCA como indexador."
-          },
-          {
-            "ico": "🛒",
-            "txt": "Com o físico caindo 1,4% e o online subindo 11,2%, reforce retirada em loja e vendas pelo app."
+            "txt": "Renegocie aluguéis reajustados pelo IGP-M de 6,73%, propondo IPCA como indexador."
           }
         ]
       },
@@ -821,24 +879,24 @@
         ]
       },
       "agro": {
-        "prov": "Soja recorde lá fora e Caged negativo no campo: o agro entra em 2027 vendendo mais e empregando menos?",
-        "quote": "A Anec elevou a 3,04 milhões de toneladas a soja de dezembro e projeta exportação recorde de 113,91 milhões de toneladas em 2026, 4,8% acima de 2025.",
+        "prov": "Arroba recorde e soja exportada em máximo histórico: o agro fecha 2026 como o setor vencedor?",
+        "quote": "O Cepea fechou 2026 com o boi gordo a R$ 400,90 por arroba, alta de 25,6% e a maior média real da série iniciada em 1994.",
         "edi": [
-          "Os embarques sustentam o fim de ano: além da soja, a Anec prevê 8,30 milhões de toneladas de milho em dezembro. No mercado interno, o Cepea registrou arábica a R$ 1.705,66 por saca em 30/12 (+3,03% no mês), robusta a R$ 835,83 (-4,58%) e milho a R$ 65,88 (-3,07% em dezembro). O boi gordo fechou 29/12 a R$ 397,35/@ em SP, com a ocupação dos confinamentos caindo de 74% para 58%.",
-          "O emprego, porém, piorou: o Caged de novembro mostrou corte de 19.323 vagas na agropecuária. O Brent disparou mais de 5% na manhã de 31/12, a cerca de US$ 88,8, o que pressiona diesel e fretes, e o dólar fechou 2026 a R$ 5,73 (+4,39% no ano), favorecendo a receita exportadora."
+          "A pecuária foi o destaque do ano: a arroba saiu de R$ 319,20 no fim de 2025 para R$ 400,90, e a ocupação dos confinamentos caiu de 74% para 58% em dezembro, sinal de oferta mais curta no início de 2027. O milho foi a exceção, fechando a R$ 65,90 por saca, queda de 5,2% no ano. A Anec projeta exportação recorde de 113,91 milhões de toneladas de soja em 2026.",
+          "No custo, o Brent terminou 2026 a US$ 90,33, após subir 7,13% em 31/12, o que pressiona o diesel da colheita; a desoneração federal da gasolina foi prorrogada até 31/1 com desconto menor. O dólar Ptax fechou o ano a R$ 5,68, e o Caged de novembro mostrou corte de 19.323 vagas na agropecuária."
         ],
         "acoes": [
           {
-            "ico": "🚢",
-            "txt": "Com dólar a R$ 5,73 e exportação recorde, avalie travar câmbio de parte da soja 2026/27."
+            "ico": "🐂",
+            "txt": "Arroba a R$ 400,90 e confinamento a 58%: negocie escalas de janeiro com prazo curto e preço firme."
           },
           {
             "ico": "⛽",
-            "txt": "Brent subiu mais de 5% em 31/12: antecipe compra de diesel para a colheita, se houver caixa."
+            "txt": "Brent a US$ 90,33: antecipe a compra de diesel da colheita da soja, se houver caixa."
           },
           {
-            "ico": "🐂",
-            "txt": "Confinamentos a 58% indicam oferta menor de boi: negocie escalas de janeiro com prazo curto."
+            "ico": "🌽",
+            "txt": "Milho caiu 5,2% no ano: avalie armazenar e vender na entressafra em vez de no pico da colheita."
           }
         ]
       },
@@ -899,16 +957,16 @@
         "transversal",
         "industria"
       ],
-      "status": "em_curso",
+      "status": "materializado",
       "relevancia": 100.0,
       "severidade": 10.0,
       "iminencia": 10.0,
-      "ultima_observacao": "Anec (30/12) vê exportação recorde de 113,91 mi t de soja em 2026 (+4,8%); arábica sobe 3,03% em dezembro.",
+      "ultima_observacao": "Arroba fecha 2026 a R$ 400,90 (+25,6%), maior média real da série Cepea; Anec vê soja exportada recorde de 113,91 mi t.",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W01",
       "origem": "real",
       "direcao": "esquentando",
-      "noticias_semana": 5
+      "noticias_semana": 6
     },
     {
       "id": "tema-cambio",
@@ -919,15 +977,37 @@
         "transversal"
       ],
       "status": "materializado",
-      "relevancia": 91.2,
-      "severidade": 8.6,
-      "iminencia": 6.0,
+      "relevancia": 82.5,
+      "severidade": 8.2,
+      "iminencia": 5.0,
       "ultima_observacao": "Dólar fecha 2026 a R$ 5,73 (+4,39% no ano) e Ibovespa cai 5,74% em dezembro, embora suba 4,33% no ano (30/12).",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W01",
       "origem": "real",
       "direcao": "estável",
       "noticias_semana": 3
+    },
+    {
+      "id": "tema-combustiveis",
+      "tipo": "risco",
+      "titulo": "Combustíveis, petróleo e geopolítica",
+      "dimensao": "E",
+      "setores": [
+        "transversal",
+        "industria",
+        "comercio",
+        "agro"
+      ],
+      "status": "materializado",
+      "relevancia": 70.0,
+      "severidade": 4.5,
+      "iminencia": 6.7,
+      "ultima_observacao": "Brent fecha 2026 a US$ 90,33 (+7,13% em 31/12; +48,4% no ano) com tensão EUA–Irã; desconto federal na gasolina cai a R$ 0,79/litro em janeiro.",
+      "periodo_observacao": "2026-W53",
+      "data_identificacao": "2026-W15",
+      "origem": "real",
+      "direcao": "esquentando",
+      "noticias_semana": 4
     },
     {
       "id": "tema-fiscal",
@@ -941,9 +1021,9 @@
         "servicos"
       ],
       "status": "em_curso",
-      "relevancia": 55.5,
-      "severidade": 7.1,
-      "iminencia": 4.0,
+      "relevancia": 50.5,
+      "severidade": 6.8,
+      "iminencia": 3.3,
       "ultima_observacao": "Dívida pública federal sobe 1,82% em novembro, a R$ 9,67 tri (30/12); custo médio em 12 meses vai a 12,87% ao ano.",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W14",
@@ -952,24 +1032,26 @@
       "noticias_semana": 2
     },
     {
-      "id": "tema-ecommerce",
-      "tipo": "oportunidade",
-      "titulo": "E-commerce, marketplaces e importados",
-      "dimensao": "L",
+      "id": "tema-consumo",
+      "tipo": "risco",
+      "titulo": "Consumo, renda e endividamento",
+      "dimensao": "E",
       "setores": [
+        "comercio",
         "ecommerce",
-        "comercio"
+        "construcao",
+        "servicos"
       ],
       "status": "em_curso",
-      "relevancia": 49.0,
-      "severidade": 3.8,
-      "iminencia": 6.0,
-      "ultima_observacao": "Online sobe 11,2% nominais em novembro (ICVA) enquanto lojas caem 1,4%; Magalu nega JD.com e ação cai 19,76% em 29/12.",
+      "relevancia": 44.0,
+      "severidade": 5.5,
+      "iminencia": 3.3,
+      "ultima_observacao": "ICVA de novembro cai 3,2% reais, 18ª queda seguida; no Natal, Fiserv vê vendas de R$ 51,5 bi (+6% nominal).",
       "periodo_observacao": "2026-W53",
-      "data_identificacao": "2026-W22",
+      "data_identificacao": "2026-W03",
       "origem": "real",
-      "direcao": "esquentando",
-      "noticias_semana": 3
+      "direcao": "estável",
+      "noticias_semana": 2
     },
     {
       "id": "tema-trabalho",
@@ -985,37 +1067,35 @@
         "agro"
       ],
       "status": "materializado",
-      "relevancia": 48.8,
-      "severidade": 3.8,
-      "iminencia": 4.0,
+      "relevancia": 43.1,
+      "severidade": 3.6,
+      "iminencia": 3.3,
       "ultima_observacao": "Caged de novembro (30/12) fecha 12.751 vagas, pior novembro desde 2020, com cortes em construção, indústria e agro; Pnad mostra desemprego de 5,0%.",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W05",
       "origem": "real",
-      "direcao": "esquentando",
+      "direcao": "estável",
       "noticias_semana": 2
     },
     {
-      "id": "tema-consumo",
-      "tipo": "risco",
-      "titulo": "Consumo, renda e endividamento",
-      "dimensao": "E",
+      "id": "tema-ecommerce",
+      "tipo": "oportunidade",
+      "titulo": "E-commerce, marketplaces e importados",
+      "dimensao": "L",
       "setores": [
-        "comercio",
         "ecommerce",
-        "construcao",
-        "servicos"
+        "comercio"
       ],
       "status": "em_curso",
-      "relevancia": 48.5,
-      "severidade": 5.7,
-      "iminencia": 4.0,
-      "ultima_observacao": "ICVA de novembro cai 3,2% reais, 18ª queda seguida; no Natal, Fiserv vê vendas de R$ 51,5 bi (+6% nominal).",
+      "relevancia": 43.0,
+      "severidade": 3.6,
+      "iminencia": 5.0,
+      "ultima_observacao": "Online sobe 11,2% nominais em novembro (ICVA) enquanto lojas caem 1,4%; Magalu nega JD.com e ação cai 19,76% em 29/12.",
       "periodo_observacao": "2026-W53",
-      "data_identificacao": "2026-W03",
+      "data_identificacao": "2026-W22",
       "origem": "real",
-      "direcao": "estável",
-      "noticias_semana": 2
+      "direcao": "esquentando",
+      "noticias_semana": 3
     },
     {
       "id": "tema-juros",
@@ -1026,35 +1106,14 @@
         "transversal"
       ],
       "status": "em_curso",
-      "relevancia": 44.0,
-      "severidade": 4.8,
-      "iminencia": 4.0,
+      "relevancia": 39.0,
+      "severidade": 4.5,
+      "iminencia": 3.3,
       "ultima_observacao": "Ata do Fed (30/12): alta unânime a 4%–4,25% e quase todos veem novas altas; pressão externa sobre os juros e o câmbio.",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W01",
       "origem": "real",
       "direcao": "estável",
-      "noticias_semana": 2
-    },
-    {
-      "id": "tema-combustiveis",
-      "tipo": "risco",
-      "titulo": "Combustíveis, petróleo e geopolítica",
-      "dimensao": "E",
-      "setores": [
-        "transversal",
-        "industria",
-        "agro"
-      ],
-      "status": "em_curso",
-      "relevancia": 39.0,
-      "severidade": 3.8,
-      "iminencia": 4.0,
-      "ultima_observacao": "Brent dispara mais de 5% em 31/12, a cerca de US$ 88,8, com Trump avaliando novos ataques ao Irã.",
-      "periodo_observacao": "2026-W53",
-      "data_identificacao": "2026-W15",
-      "origem": "real",
-      "direcao": "esquentando",
       "noticias_semana": 2
     },
     {
@@ -1069,9 +1128,9 @@
         "agro"
       ],
       "status": "em_curso",
-      "relevancia": 31.5,
-      "severidade": 4.3,
-      "iminencia": 2.0,
+      "relevancia": 29.0,
+      "severidade": 4.1,
+      "iminencia": 1.7,
       "ultima_observacao": "Focus de 28/12 corta PIB de 2026 a 1,67%; confiança da indústria FGV cai a 91,1 em dezembro, com estoques a 110 pontos.",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W02",
