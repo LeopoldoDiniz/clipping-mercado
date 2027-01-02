@@ -1,22 +1,29 @@
 {
-  "data": "2027-01-01",
+  "data": "2027-01-02",
   "setores": {
     "panorama": [
       "indicador SELIC atualizado: 13,75% a.a.",
-      "indicador Câmbio (US$) atualizado: R$ 5,68",
-      "tema materializou: combustiveis",
-      "tema materializou: agro"
+      "tema materializou: trabalho",
+      "tema materializou: fiscal"
     ],
-    "industria": [
-      "tema materializou: combustiveis",
-      "tema materializou: agro"
+    "servicos": [
+      "tema materializou: trabalho",
+      "tema materializou: fiscal"
     ],
     "comercio": [
-      "tema materializou: combustiveis"
+      "tema materializou: trabalho",
+      "tema materializou: fiscal"
+    ],
+    "industria": [
+      "tema materializou: trabalho"
+    ],
+    "construcao": [
+      "tema materializou: trabalho",
+      "tema materializou: fiscal"
     ],
     "agro": [
-      "tema materializou: combustiveis",
-      "tema materializou: agro"
+      "tema materializou: trabalho",
+      "tema materializou: fiscal"
     ]
   }
 }

@@ -1,0 +1,29 @@
+{
+  "clipping": [
+    {"setores": ["transversal", "comercio", "servicos"], "titulo": "Salário mínimo de R$ 1.743 entra em vigor em 1º de janeiro, alta de 7,53%",
+     "texto": "Decreto nº 13.219 fixa o piso de 2027 em R$ 1.743 (+R$ 122 sobre R$ 1.621, alta de 7,53%), diária de R$ 58,10 e hora de R$ 8,30; vale desde 1º/1.",
+     "palavra": "salário-mínimo",
+     "fontes": [{"nome": "Mix Vale", "url": "https://www.mixvale.com.br/2027/01/01/governo-fixa-salario-minimo-de-r-1-743-em-2027-por-decreto/"},
+                {"nome": "BNT Online", "url": "https://bntonline.com.br/salario-minimo-2027-sobe-para-1743-partir-de-sexta/"}]},
+    {"setores": ["transversal", "construcao", "agro"], "titulo": "Ajuste fiscal entra em vigor: IR de 5% em novas LCI/LCA e corte de 20% em incentivos",
+     "texto": "Desde 1º/1, novas LCI, LCA, CRI, CRA e LIG pagam 5% de IR; grandes empresas perdem 20% dos incentivos federais de IR (fora Simples e ZFM); teto Lei Kandir cai a R$ 2 bi.",
+     "palavra": "ajuste-fiscal",
+     "fontes": [{"nome": "Revista Fórum", "url": "https://revistaforum.com.br/economia/ajuste-fiscal-1-de-janeiro/"}]},
+    {"setores": ["transversal", "industria"], "titulo": "EUA e Israel retomam ataques ao Irã e Trump descarta acordo, sem prazo para ofensiva",
+     "texto": "Bombardeios retomados em 1º/1 em Teerã, Mashhad, Isfahan e Bandar Abbas; Trump disse ao NYT que não busca acordo; Brent parado em US$ 90,33 até reabertura no domingo (3).",
+     "palavra": "Irã",
+     "fontes": [{"nome": "InfoMoney", "url": "https://www.infomoney.com.br/mundo/trump-descarta-acordo-com-o-ira-e-diz-que-ofensiva-nao-tem-prazo-para-acabar/"},
+                {"nome": "InfoMoney", "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/"}]},
+    {"setores": ["transversal", "industria"], "titulo": "Guarda Revolucionária proíbe atracação de petroleiros no Golfo Pérsico e de Omã",
+     "texto": "A partir das 17h (local) de 2/1, terminais que receberem petroleiros podem ser destruídos; fluxo em Ormuz era de 11,8 mi barris/dia em novembro, ante cerca de 20 mi antes da guerra (AIE).",
+     "palavra": "petroleiros", "tema": "combustiveis",
+     "fontes": [{"nome": "Brasil em Folhas", "url": "https://brasilemfolhas.com.br/2027/01/ira-proibe-atracacao-de-petroleiros-no-golfo-persico-e-de-oma/"},
+                {"nome": "InfoMoney", "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/"}]}
+  ],
+  "leituras_temas": {
+    "combustiveis": {"tipo": "risco", "status": "em_curso", "texto": "EUA e Israel retomam ataques ao Irã (1º/1) e Irã proíbe petroleiros em terminais do Golfo a partir de 2/1; Brent em US$ 90,33 (+48,4% em 2026).", "fontes": ["InfoMoney", "Brasil em Folhas"]},
+    "trabalho": {"tipo": "oportunidade", "status": "materializado", "texto": "Salário mínimo de R$ 1.743 (+7,53%) vale desde 1º/1, com desemprego em 5,0%, mínima da série, apesar do Caged negativo de novembro.", "fontes": ["Mix Vale", "IBGE"]},
+    "fiscal": {"tipo": "risco", "status": "materializado", "texto": "Ajuste fiscal vigora desde 1º/1: IR de 5% em novas LCI/LCA/CRI/CRA e corte de 20% em incentivos de IR de grandes empresas.", "fontes": ["Revista Fórum"]}
+  },
+  "novos_temas": []
+}

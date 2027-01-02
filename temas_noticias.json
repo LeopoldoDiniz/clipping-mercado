@@ -11360,6 +11360,44 @@
     "setores": [
      "construcao"
     ]
+   },
+   {
+    "titulo": "Salário mínimo de R$ 1.743 entra em vigor em 1º de janeiro, alta de 7,53%",
+    "palavra": "salário-mínimo",
+    "tema": "trabalho",
+    "setores": [
+     "transversal",
+     "comercio",
+     "servicos"
+    ]
+   },
+   {
+    "titulo": "Ajuste fiscal entra em vigor: IR de 5% em novas LCI/LCA e corte de 20% em incentivos",
+    "palavra": "ajuste-fiscal",
+    "tema": "fiscal",
+    "setores": [
+     "transversal",
+     "construcao",
+     "agro"
+    ]
+   },
+   {
+    "titulo": "EUA e Israel retomam ataques ao Irã e Trump descarta acordo, sem prazo para ofensiva",
+    "palavra": "Irã",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
+   },
+   {
+    "titulo": "Guarda Revolucionária proíbe atracação de petroleiros no Golfo Pérsico e de Omã",
+    "palavra": "petroleiros",
+    "tema": "combustiveis",
+    "setores": [
+     "transversal",
+     "industria"
+    ]
    }
   ]
  }

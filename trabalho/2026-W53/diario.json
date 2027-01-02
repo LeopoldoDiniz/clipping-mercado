@@ -85,5 +85,37 @@
         "tema materializou: agro"
       ]
     }
+  },
+  {
+    "data": "2027-01-02",
+    "em": "2027-01-02T10:08:31.240725+00:00",
+    "noticias_novas": 4,
+    "total_semana": 32,
+    "gatilhos": {
+      "panorama": [
+        "indicador SELIC atualizado: 13,75% a.a.",
+        "tema materializou: trabalho",
+        "tema materializou: fiscal"
+      ],
+      "servicos": [
+        "tema materializou: trabalho",
+        "tema materializou: fiscal"
+      ],
+      "comercio": [
+        "tema materializou: trabalho",
+        "tema materializou: fiscal"
+      ],
+      "industria": [
+        "tema materializou: trabalho"
+      ],
+      "construcao": [
+        "tema materializou: trabalho",
+        "tema materializou: fiscal"
+      ],
+      "agro": [
+        "tema materializou: trabalho",
+        "tema materializou: fiscal"
+      ]
+    }
   }
 ]

@@ -2,7 +2,7 @@
   "periodo": "2026-W53",
   "label": "Semana 53 · Dezembro 2026",
   "status": "em_andamento",
-  "gerado_em": "2027-01-01T10:09:12.357926",
+  "gerado_em": "2027-01-02T10:09:40.603428",
   "editorial": {
     "texto": "A virada do ano deve manter o cenário de juro alto e crescimento fraco. A projeção da semana passada se confirmou: o IPCA-15, prévia da inflação oficial, subiu 0,67% em dezembro e chegou a 5,08% em 12 meses, acima do teto de 4,5%. Com isso, o cenário mais provável é de Selic, o juro básico, parada em 13,75% na reunião do Copom de 26 e 27 de janeiro. A pressão externa reforça essa leitura: o Fed, banco central americano, subiu os juros a 4,00%-4,25% em 9 de dezembro, e o mercado vê 85% de chance de nova alta em janeiro, o que tende a sustentar o dólar perto de R$ 5,68. A semana é curta, com IGP-M e PNAD na terça, dia 29, Caged na quarta, dia 30, e B3 fechada em 31 de dezembro e 1º de janeiro. Em 1º de janeiro, entram em vigor o mínimo de R$ 1.743 e a remissão de dívidas de cerca de 4 milhões de MEIs. O principal risco é o petróleo: o Irã ameaça parar a produção do Oriente Médio, e o Brent passou de US$ 93 em 22 de dezembro. Em janeiro, a agenda traz IPP em 6, produção industrial em 7, IPCA em 12 e varejo em 15.\n\nPor setor: na indústria, com a produção em queda de 0,2% em outubro e o minério na mínima de quatro anos, a tendência é de atividade fraca no 1º trimestre; adie expansões. No comércio e nos serviços, a CNC prevê Natal com alta real de só 0,4%, e o mínimo maior deve elevar a folha; planeje liquidações com margem. No agro, a seca obrigou replantio de soja no Piauí, com safra 2,1% menor (Conab); se o clima seguir irregular, escalone as vendas. Na construção, sem notícias novas, a demanda deve seguir apoiada no MCMV. No e-commerce, o ritmo forte do Natal tende a continuar nas trocas e liquidações; reforce a logística reversa.\n\nNa semana, o e-commerce faturou R$ 8,96 bilhões entre 17 e 23 de dezembro (+23,5%, Neotrust), o Ibovespa subiu 1,17%, a 166.987 pontos, e o Brasil caiu para 10º no ranking global do PIB.",
     "gerado_em": "2026-12-28T10:10:50.679238",
@@ -500,6 +500,76 @@
           "url": "https://agazeta.com.br/imoveis/inovacao/construtoras-planejam-lancar-mais-de-3-1-mil-imoveis-no-es-em-1226"
         }
       ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "comercio",
+        "servicos"
+      ],
+      "titulo": "Salário mínimo de R$ 1.743 entra em vigor em 1º de janeiro, alta de 7,53%",
+      "texto": "Decreto nº 13.219 fixa o piso de 2027 em R$ 1.743 (+R$ 122 sobre R$ 1.621, alta de 7,53%), diária de R$ 58,10 e hora de R$ 8,30; vale desde 1º/1.",
+      "fontes": [
+        {
+          "nome": "Mix Vale",
+          "url": "https://www.mixvale.com.br/2027/01/01/governo-fixa-salario-minimo-de-r-1-743-em-2027-por-decreto/"
+        },
+        {
+          "nome": "BNT Online",
+          "url": "https://bntonline.com.br/salario-minimo-2027-sobe-para-1743-partir-de-sexta/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "construcao",
+        "agro"
+      ],
+      "titulo": "Ajuste fiscal entra em vigor: IR de 5% em novas LCI/LCA e corte de 20% em incentivos",
+      "texto": "Desde 1º/1, novas LCI, LCA, CRI, CRA e LIG pagam 5% de IR; grandes empresas perdem 20% dos incentivos federais de IR (fora Simples e ZFM); teto Lei Kandir cai a R$ 2 bi.",
+      "fontes": [
+        {
+          "nome": "Revista Fórum",
+          "url": "https://revistaforum.com.br/economia/ajuste-fiscal-1-de-janeiro/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "EUA e Israel retomam ataques ao Irã e Trump descarta acordo, sem prazo para ofensiva",
+      "texto": "Bombardeios retomados em 1º/1 em Teerã, Mashhad, Isfahan e Bandar Abbas; Trump disse ao NYT que não busca acordo; Brent parado em US$ 90,33 até reabertura no domingo (3).",
+      "fontes": [
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/trump-descarta-acordo-com-o-ira-e-diz-que-ofensiva-nao-tem-prazo-para-acabar/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/"
+        }
+      ]
+    },
+    {
+      "setores": [
+        "transversal",
+        "industria"
+      ],
+      "titulo": "Guarda Revolucionária proíbe atracação de petroleiros no Golfo Pérsico e de Omã",
+      "texto": "A partir das 17h (local) de 2/1, terminais que receberem petroleiros podem ser destruídos; fluxo em Ormuz era de 11,8 mi barris/dia em novembro, ante cerca de 20 mi antes da guerra (AIE).",
+      "fontes": [
+        {
+          "nome": "Brasil em Folhas",
+          "url": "https://brasilemfolhas.com.br/2027/01/ira-proibe-atracacao-de-petroleiros-no-golfo-persico-e-de-oma/"
+        },
+        {
+          "nome": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/"
+        }
+      ]
     }
   ],
   "pestel": [
@@ -576,7 +646,7 @@
       "label": "SELIC",
       "valor": "13,75% a.a.",
       "cor": "neutral",
-      "sub": "Taxa básica de juros · BCB/SGS · 01/01/2027",
+      "sub": "Taxa básica de juros · BCB/SGS · 02/01/2027",
       "fonte": "BCB/SGS"
     },
     {
@@ -794,131 +864,131 @@
     "panorama": {
       "acoes": [
         {
-          "ico": "⛽",
-          "txt": "Brent fechou 2026 a US$ 90,33 (+48,4% no ano) com tensão EUA–Irã: revise custos de energia e frete."
+          "ico": "👷",
+          "txt": "Salário mínimo de R$ 1.743 (+7,53%) vale desde 1º/1: atualize folha e preços de serviços."
         },
         {
           "ico": "🧾",
-          "txt": "Desconto federal na gasolina cai a R$ 0,79/litro até 31/1 e o ICMS sobe em fevereiro: planeje o repasse."
+          "txt": "Ajuste fiscal vigora: IR de 5% em novas LCI/LCA/CRI/CRA e corte de 20% em incentivos de IR de grandes empresas."
         },
         {
-          "ico": "👷",
-          "txt": "Mínimo de R$ 1.743 vale desde 1º/1 e o Caged fechou 12.751 vagas em novembro: contrate com cautela."
+          "ico": "⛽",
+          "txt": "EUA e Israel retomaram ataques ao Irã e o Golfo fechou terminais a petroleiros: prepare-se para petróleo em alta no domingo (3)."
         },
         {
           "ico": "🏦",
-          "txt": "Selic em 13,75% e dólar Ptax a R$ 5,68: priorize reduzir dívida cara e mantenha hedge de importações."
+          "txt": "Selic em 13,75% até o Copom de 26–27/1: priorize reduzir dívida cara."
         }
       ]
     },
     "setores": {
       "industria": {
-        "prov": "Brent a US$ 90 e folha mais cara em janeiro: a indústria começa 2027 espremida nos custos?",
-        "quote": "O Brent fechou 2026 a US$ 90,33 o barril, com alta de 7,13% em 31/12 e de 48,4% no ano.",
+        "prov": "Folha 7,53% mais cara e risco no Golfo: a indústria abre 2027 com custo em alta?",
+        "quote": "A Guarda Revolucionária do Irã proibiu a atracação de petroleiros em terminais do Golfo Pérsico e de Omã a partir de 2 de janeiro.",
         "edi": [
-          "A tensão entre EUA e Irã levou o petróleo ao maior salto do ano no último pregão: Brent a US$ 90,33 e WTI a US$ 80,87 (+5,9%). Para a indústria, isso chega via energia, frete e insumos petroquímicos, num momento em que o Caged de novembro já mostrou corte de 36.691 vagas no setor e o ICI da FGV caiu a 91,1 pontos em dezembro.",
-          "O governo prorrogou a desoneração da gasolina até 31/1, mas com desconto menor, de R$ 0,79 por litro (era R$ 0,89). O mínimo de R$ 1.743 vale desde 1º/1, o IGP-M fechou 2026 em 6,73% e a Selic segue em 13,75%, com dólar Ptax a R$ 5,68."
+          "A ofensiva retomada por EUA e Israel em 1º/1, com Trump descartando acordo e sem prazo para os ataques, ameaça um fluxo em Ormuz que já era de 11,8 milhões de barris/dia em novembro, ante cerca de 20 milhões antes da guerra. O Brent fechou 2026 a US$ 90,33 (+48,4%) e volta a negociar no domingo (3).",
+          "Internamente, o mínimo de R$ 1.743 vale desde 1º/1 e grandes empresas perdem 20% dos incentivos federais de IR com o ajuste fiscal. O Caged de novembro cortou 36.691 vagas na indústria, o ICI ficou em 91,1 e a Selic está em 13,75%."
         ],
         "acoes": [
           {
             "ico": "⛽",
-            "txt": "Brent subiu 48,4% em 2026: revise já os custos de energia e frete nos preços de janeiro."
+            "txt": "Simule o custo de energia e frete com Brent acima de US$ 100 antes da reabertura de domingo."
           },
           {
-            "ico": "📑",
-            "txt": "Inclua cláusula de repasse de combustível nos contratos de logística renovados em 2027."
+            "ico": "🧾",
+            "txt": "Recalcule o IR de 2027 com o corte de 20% nos incentivos federais e ajuste o fluxo de caixa."
           },
           {
             "ico": "📦",
-            "txt": "Com ICI em 91,1 e estoques altos, ajuste a produção de janeiro ao giro real de pedidos."
+            "txt": "Priorize estoque de insumos petroquímicos críticos para o 1º trimestre."
           }
         ]
       },
       "comercio": {
-        "prov": "Desconto menor na gasolina e petróleo em alta: o frete vai pesar na margem do varejo em janeiro?",
-        "quote": "Decreto de 31/12 reduz o desconto federal sobre a gasolina A de R$ 0,89 para R$ 0,79 por litro a partir de 1º de janeiro.",
+        "prov": "Mínimo maior no bolso e petróleo em alta: o que pesa mais no varejo em janeiro?",
+        "quote": "O piso nacional subiu R$ 122, para R$ 1.743, em 1º de janeiro; aposentados que recebem o mínimo terão o novo valor a partir de 25/1.",
         "edi": [
-          "A prorrogação da desoneração até 31/1 evita um salto maior na bomba, mas o benefício cai R$ 0,10 por litro, e o Brent fechou 2026 a US$ 90,33 (+7,13% em 31/12). Em fevereiro, o ICMS da gasolina sobe de R$ 1,57 para R$ 1,64 por litro, o que pressiona fretes e o orçamento do consumidor.",
-          "Do lado da demanda, o mínimo de R$ 1.743 entrou em vigor em 1º/1, mas o ICVA caiu 3,2% reais em novembro, 18ª queda seguida, enquanto o comércio abriu 55.969 vagas no Caged. O IGP-M de 6,73% corrige aluguéis e a Selic de 13,75% mantém o crédito caro."
+          "O reajuste de 7,53% reforça a renda de base no fim de janeiro, mas chega depois de um ICVA com queda real de 3,2% em novembro, 18ª seguida. Na folha do varejo, que abriu 55.969 vagas no Caged de novembro, o novo piso eleva custos justamente no mês de menor venda.",
+          "No custo logístico, EUA e Israel retomaram ataques ao Irã em 1º/1 e a Guarda Revolucionária proibiu petroleiros em terminais do Golfo a partir de 2/1; o Brent, a US$ 90,33, volta a negociar no domingo (3). O desconto federal na gasolina caiu a R$ 0,79/litro até 31/1."
         ],
         "acoes": [
           {
+            "ico": "📅",
+            "txt": "Programe ofertas para a última semana de janeiro, quando o novo mínimo chega a salários e benefícios."
+          },
+          {
             "ico": "🚚",
-            "txt": "Renegocie tabelas de frete antes de fevereiro, quando o ICMS da gasolina sobe a R$ 1,64/litro."
+            "txt": "Petróleo pode reabrir em alta no domingo: trave fretes de fevereiro nesta semana."
           },
           {
-            "ico": "📱",
-            "txt": "Ofereça desconto no Pix para reduzir custo de cartão num janeiro de margem apertada."
-          },
-          {
-            "ico": "🏬",
-            "txt": "Renegocie aluguéis reajustados pelo IGP-M de 6,73%, propondo IPCA como indexador."
+            "ico": "👥",
+            "txt": "Ajuste escalas de janeiro ao movimento real para absorver o piso de R$ 1.743."
           }
         ]
       },
       "servicos": {
-        "prov": "Desemprego de 5,0% e mínimo de R$ 1.743: os serviços conseguem contratar e repassar custos em 2027?",
-        "quote": "O IBGE registrou desocupação de 5,0% no trimestre até novembro e renda média real recorde de R$ 3.843.",
+        "prov": "Mínimo de R$ 1.743 em vigor e desemprego de 5,0%: os serviços conseguem repassar a folha em janeiro?",
+        "quote": "O salário mínimo de R$ 1.743, alta de 7,53% sobre os R$ 1.621 de 2026, vale desde 1º de janeiro.",
         "edi": [
-          "Serviços intensivos em mão de obra enfrentam o mercado mais apertado da série: 5,5 milhões de desocupados, queda de 279 mil no trimestre, e informalidade em 37,4%. O mínimo sobe a R$ 1.743 em 1º/1/2027 e a jornada já caiu para 42 horas, o que pressiona escalas em bares, hotelaria e varejo de serviços na alta temporada.",
-          "Do lado da demanda, a massa de renda recorde de R$ 394 bilhões (+3,5%) sustenta o consumo de serviços. O IGP-M de 6,73% em 2026 encarece aluguéis comerciais, e o déficit do Governo Central caiu a R$ 9,06 bilhões em novembro."
+          "O novo piso, com diária de R$ 58,10 e hora de R$ 8,30, chega quando o mercado de trabalho está no ponto mais apertado da série: desocupação de 5,0% no trimestre até novembro e renda média real de R$ 3.843. Bares, hotelaria e serviços pessoais, intensivos em mão de obra, sentem primeiro o custo na alta temporada.",
+          "O ajuste fiscal também vigora desde 1º/1: grandes empresas perdem 20% dos incentivos federais de IR, com Simples Nacional preservado. A Selic segue em 13,75% e o IGP-M de 6,73% em 2026 reajusta aluguéis comerciais."
         ],
         "acoes": [
           {
-            "ico": "🧑‍🍳",
-            "txt": "Monte o quadro do verão agora: com desemprego a 5,0%, contratar temporários ficará mais difícil."
-          },
-          {
             "ico": "💲",
-            "txt": "Reprecifique cardápios e pacotes de janeiro com o mínimo de R$ 1.743 e a jornada de 42 horas."
+            "txt": "Reprecifique serviços de janeiro considerando o piso de R$ 1.743 (+7,53%) na folha."
           },
           {
-            "ico": "🏢",
-            "txt": "Revise contratos de aluguel pelo IGP-M de 6,73% antes do vencimento."
+            "ico": "🧾",
+            "txt": "Empresa fora do Simples com incentivo de IR: recalcule o imposto de 2027 com o corte de 20%."
+          },
+          {
+            "ico": "🧑‍🍳",
+            "txt": "Com desemprego a 5,0%, feche agora as escalas do verão e retenha quem já está treinado."
           }
         ]
       },
       "agro": {
-        "prov": "Arroba recorde e soja exportada em máximo histórico: o agro fecha 2026 como o setor vencedor?",
-        "quote": "O Cepea fechou 2026 com o boi gordo a R$ 400,90 por arroba, alta de 25,6% e a maior média real da série iniciada em 1994.",
+        "prov": "LCA tributada e diesel sob risco do Golfo: o crédito e o custo da safra encarecem?",
+        "quote": "As novas LCA emitidas a partir de 1º de janeiro pagam 5% de IR, e títulos emitidos até 31/12/2026 seguem isentos.",
         "edi": [
-          "A pecuária foi o destaque do ano: a arroba saiu de R$ 319,20 no fim de 2025 para R$ 400,90, e a ocupação dos confinamentos caiu de 74% para 58% em dezembro, sinal de oferta mais curta no início de 2027. O milho foi a exceção, fechando a R$ 65,90 por saca, queda de 5,2% no ano. A Anec projeta exportação recorde de 113,91 milhões de toneladas de soja em 2026.",
-          "No custo, o Brent terminou 2026 a US$ 90,33, após subir 7,13% em 31/12, o que pressiona o diesel da colheita; a desoneração federal da gasolina foi prorrogada até 31/1 com desconto menor. O dólar Ptax fechou o ano a R$ 5,68, e o Caged de novembro mostrou corte de 19.323 vagas na agropecuária."
+          "A LCA é lastro relevante do crédito rural com recursos livres; com IR de 5%, a captação tende a ficar mais cara ao longo de 2027 (projeção). Fiagros mantêm a isenção nas distribuições. O mínimo de R$ 1.743 vale desde 1º/1 e eleva o custo de mão de obra no campo, que cortou 19.323 vagas no Caged de novembro.",
+          "No custo, a retomada dos ataques ao Irã e a proibição de petroleiros no Golfo a partir de 2/1 mantêm o diesel da colheita sob risco, com o Brent a US$ 90,33. A arroba fechou 2026 a R$ 400,90, recorde real do Cepea."
         ],
         "acoes": [
           {
-            "ico": "🐂",
-            "txt": "Arroba a R$ 400,90 e confinamento a 58%: negocie escalas de janeiro com prazo curto e preço firme."
+            "ico": "💳",
+            "txt": "Feche o custeio da safrinha cedo: LCA nova com IR de 5% deve encarecer o crédito livre."
           },
           {
             "ico": "⛽",
-            "txt": "Brent a US$ 90,33: antecipe a compra de diesel da colheita da soja, se houver caixa."
+            "txt": "Antecipe a compra de diesel da colheita da soja antes da reabertura do petróleo no domingo."
           },
           {
-            "ico": "🌽",
-            "txt": "Milho caiu 5,2% no ano: avalie armazenar e vender na entressafra em vez de no pico da colheita."
+            "ico": "🐂",
+            "txt": "Com arroba a R$ 400,90, avalie travar parte das vendas de boi na B3 para o 1º trimestre."
           }
         ]
       },
       "construcao": {
-        "prov": "Mínimo de R$ 1.743 encarece a obra: dá para segurar o orçamento de 2027?",
-        "quote": "O salário mínimo sobe 7,5% em 1º/1/2027 e a Selic segue em 13,75%, com IPCA-15 de 5,08% em 12 meses.",
+        "prov": "IR de 5% nas novas LCI e CRI: o funding imobiliário fica mais caro em 2027?",
+        "quote": "Desde 1º de janeiro, novas LCI, LCA, CRI, CRA e LIG passam a pagar 5% de imposto de renda; títulos emitidos até 31/12/2026 seguem isentos.",
         "edi": [
-          "A mão de obra pesa nos custos da construção, e o reajuste do mínimo, com ganho real de 2,5%, tende a pressionar pisos e dissídios de 2027. O custo do metro quadrado (SINAPI) chegou a R$ 2.010 em novembro, com alta de 6,27% no ano.",
-          "Com a inflação acima do teto, o Focus de 21/12 projetava Selic de 12,75% só no fim de 2027. A renda maior das faixas do MCMV ajuda a demanda, mas a nova equipe do Tesouro, sob Felipe Salto, deve priorizar o ajuste fiscal."
+          "A tributação das letras e certificados imobiliários, principal fonte de funding fora da poupança, tende a elevar o custo de captação de bancos e incorporadoras em 2027 (projeção). FIIs mantêm a isenção nas distribuições. O setor já vinha de corte de 41.933 vagas no Caged de novembro.",
+          "O mínimo de R$ 1.743 (+7,53%) reajusta a base salarial dos canteiros desde 1º/1, e o IGP-M de 6,73% corrige aluguéis e contratos. Do lado da oferta, construtoras do ES planejam mais de 3,1 mil unidades em 2027, com Selic em 13,75%."
         ],
         "acoes": [
           {
-            "ico": "🏗️",
-            "txt": "Reajuste orçamentos de 2027 incluindo o mínimo de R$ 1.743 nos custos de mão de obra."
+            "ico": "🏦",
+            "txt": "Compare o custo de CRI com o crédito associativo antes de estruturar o funding dos lançamentos de 2027."
           },
           {
-            "ico": "🏠",
-            "txt": "Reavalie o enquadramento de compradores no MCMV com a renda corrigida pelo novo mínimo."
+            "ico": "👷",
+            "txt": "Atualize o orçamento de mão de obra das obras com o piso de R$ 1.743."
           },
           {
-            "ico": "🏛️",
-            "txt": "Obras públicas: acompanhe o orçamento de 2027 sob a nova equipe do Tesouro."
+            "ico": "📑",
+            "txt": "Revise contratos indexados ao IGP-M (6,73% em 2026) com fornecedores e locatários."
           }
         ]
       },
@@ -965,6 +1035,28 @@
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W01",
       "origem": "real",
+      "direcao": "estável",
+      "noticias_semana": 6
+    },
+    {
+      "id": "tema-combustiveis",
+      "tipo": "risco",
+      "titulo": "Combustíveis, petróleo e geopolítica",
+      "dimensao": "E",
+      "setores": [
+        "transversal",
+        "industria",
+        "comercio",
+        "agro"
+      ],
+      "status": "materializado",
+      "relevancia": 96.9,
+      "severidade": 5.5,
+      "iminencia": 10.0,
+      "ultima_observacao": "EUA e Israel retomam ataques ao Irã (1º/1) e Irã proíbe petroleiros em terminais do Golfo a partir de 2/1; Brent em US$ 90,33 (+48,4% em 2026).",
+      "periodo_observacao": "2026-W53",
+      "data_identificacao": "2026-W15",
+      "origem": "real",
       "direcao": "esquentando",
       "noticias_semana": 6
     },
@@ -984,30 +1076,8 @@
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W01",
       "origem": "real",
-      "direcao": "estável",
+      "direcao": "esfriando",
       "noticias_semana": 3
-    },
-    {
-      "id": "tema-combustiveis",
-      "tipo": "risco",
-      "titulo": "Combustíveis, petróleo e geopolítica",
-      "dimensao": "E",
-      "setores": [
-        "transversal",
-        "industria",
-        "comercio",
-        "agro"
-      ],
-      "status": "materializado",
-      "relevancia": 70.0,
-      "severidade": 4.5,
-      "iminencia": 6.7,
-      "ultima_observacao": "Brent fecha 2026 a US$ 90,33 (+7,13% em 31/12; +48,4% no ano) com tensão EUA–Irã; desconto federal na gasolina cai a R$ 0,79/litro em janeiro.",
-      "periodo_observacao": "2026-W53",
-      "data_identificacao": "2026-W15",
-      "origem": "real",
-      "direcao": "esquentando",
-      "noticias_semana": 4
     },
     {
       "id": "tema-fiscal",
@@ -1017,19 +1087,44 @@
       "setores": [
         "transversal",
         "agro",
+        "construcao",
         "comercio",
         "servicos"
       ],
-      "status": "em_curso",
-      "relevancia": 50.5,
-      "severidade": 6.8,
-      "iminencia": 3.3,
-      "ultima_observacao": "Dívida pública federal sobe 1,82% em novembro, a R$ 9,67 tri (30/12); custo médio em 12 meses vai a 12,87% ao ano.",
+      "status": "materializado",
+      "relevancia": 76.9,
+      "severidade": 7.3,
+      "iminencia": 5.0,
+      "ultima_observacao": "Ajuste fiscal vigora desde 1º/1: IR de 5% em novas LCI/LCA/CRI/CRA e corte de 20% em incentivos de IR de grandes empresas.",
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W14",
       "origem": "real",
-      "direcao": "esfriando",
-      "noticias_semana": 2
+      "direcao": "estável",
+      "noticias_semana": 3
+    },
+    {
+      "id": "tema-trabalho",
+      "tipo": "oportunidade",
+      "titulo": "Emprego e trabalho",
+      "dimensao": "S",
+      "setores": [
+        "transversal",
+        "servicos",
+        "comercio",
+        "industria",
+        "construcao",
+        "agro"
+      ],
+      "status": "materializado",
+      "relevancia": 56.9,
+      "severidade": 4.1,
+      "iminencia": 5.0,
+      "ultima_observacao": "Salário mínimo de R$ 1.743 (+7,53%) vale desde 1º/1, com desemprego em 5,0%, mínima da série, apesar do Caged negativo de novembro.",
+      "periodo_observacao": "2026-W53",
+      "data_identificacao": "2026-W05",
+      "origem": "real",
+      "direcao": "esquentando",
+      "noticias_semana": 3
     },
     {
       "id": "tema-consumo",
@@ -1050,31 +1145,7 @@
       "periodo_observacao": "2026-W53",
       "data_identificacao": "2026-W03",
       "origem": "real",
-      "direcao": "estável",
-      "noticias_semana": 2
-    },
-    {
-      "id": "tema-trabalho",
-      "tipo": "risco",
-      "titulo": "Emprego e trabalho",
-      "dimensao": "S",
-      "setores": [
-        "transversal",
-        "servicos",
-        "industria",
-        "comercio",
-        "construcao",
-        "agro"
-      ],
-      "status": "materializado",
-      "relevancia": 43.1,
-      "severidade": 3.6,
-      "iminencia": 3.3,
-      "ultima_observacao": "Caged de novembro (30/12) fecha 12.751 vagas, pior novembro desde 2020, com cortes em construção, indústria e agro; Pnad mostra desemprego de 5,0%.",
-      "periodo_observacao": "2026-W53",
-      "data_identificacao": "2026-W05",
-      "origem": "real",
-      "direcao": "estável",
+      "direcao": "esfriando",
       "noticias_semana": 2
     },
     {
